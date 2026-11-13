@@ -1,0 +1,25 @@
+{
+  "model": "llama3.2:1b",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "1.2B",
+    "quantization_level": "Q8_0"
+  },
+  "ollama_version": "0.40.15",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 800
+  },
+  "input_sha256": {
+    "data/study1/ocean_question_bank.csv": "d3466d03e4a9400391b9d6c62e547cc0db06641f807eb3ab66e732adb1f038bf"
+  },
+  "python": "3.12.3",
+  "git_commit": "91969847a47e44f23a0dd65935cece3a6d15051a",
+  "started": "2026-11-13T21:41:08"
+}
