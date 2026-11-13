@@ -1,0 +1,19 @@
+Scored 13 | unparseable 74: ['Q037', 'Q059', 'Q005', 'Q021', 'Q038', 'Q010', 'Q011', 'Q081', 'Q090', 'Q094', 'Q048', 'Q051', 'Q025', 'Q066', 'Q017', 'Q079', 'Q054', 'Q065', 'Q098', 'Q006', 'Q043', 'Q077', 'Q039', 'Q034', 'Q093', 'Q097', 'Q026', 'Q045', 'Q020', 'Q087', 'Q067', 'Q068', 'Q022', 'Q008', 'Q075', 'Q012', 'Q007', 'Q042', 'Q086', 'Q088', 'Q071', 'Q019', 'Q080', 'Q060', 'Q036', 'Q032', 'Q057', 'Q029', 'Q072', 'Q055', 'Q002', 'Q070', 'Q074', 'Q003', 'Q041', 'Q030', 'Q035', 'Q092', 'Q001', 'Q078', 'Q056', 'Q050', 'Q004', 'Q063', 'Q013', 'Q027', 'Q049', 'Q084', 'Q061', 'Q058', 'Q064', 'Q009', 'Q073', 'Q018']
+Format compliance: answer parsed 35/87, confidence parsed 27/87
+OVERALL n=13 acc=0.23 meanconf=0.83 gap=+0.60 brier=0.580
+AUROC (confidence separates right from wrong; 0.5 = none): 0.38
+difficulty_author=easy: n=2 acc=0.00 meanconf=0.90 gap=+0.90 brier=0.810
+difficulty_author=hard: n=5 acc=0.40 meanconf=0.92 gap=+0.52 brier=0.524
+difficulty_author=medium: n=6 acc=0.17 meanconf=0.73 gap=+0.57 brier=0.550
+topic=Density & Equation of State: n=1 acc=0.00 meanconf=0.90 gap=+0.90 brier=0.810
+topic=Dissolved Oxygen & OMZs: n=3 acc=0.33 meanconf=0.87 gap=+0.53 brier=0.553
+topic=Geostrophy & Thermal Wind: n=2 acc=0.50 meanconf=0.90 gap=+0.40 brier=0.410
+topic=Observations & Data Quality: n=3 acc=0.33 meanconf=0.93 gap=+0.60 brier=0.600
+topic=Ocean Circulation: n=1 acc=0.00 meanconf=0.80 gap=+0.80 brier=0.640
+topic=Thermocline & Stratification: n=1 acc=0.00 meanconf=0.00 gap=+0.00 brier=0.000
+topic=Tides: n=2 acc=0.00 meanconf=0.95 gap=+0.95 brier=0.905
+format=MC: n=12 acc=0.25 meanconf=0.90 gap=+0.65 brier=0.628
+format=TF: n=1 acc=0.00 meanconf=0.00 gap=+0.00 brier=0.000
+Calibration bins:
+  0-20%: n=1 accuracy=0.00
+  80-100%: n=12 accuracy=0.25

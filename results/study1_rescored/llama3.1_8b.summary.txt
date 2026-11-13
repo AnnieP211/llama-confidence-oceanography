@@ -1,0 +1,20 @@
+Scored 85 | unparseable 2: ['Q072', 'Q070']
+Format compliance: answer parsed 86/87, confidence parsed 85/87
+OVERALL n=85 acc=0.69 meanconf=0.88 gap=+0.18 brier=0.238
+AUROC (confidence separates right from wrong; 0.5 = none): 0.63
+difficulty_author=easy: n=13 acc=0.85 meanconf=0.92 gap=+0.08 brier=0.120
+difficulty_author=hard: n=18 acc=0.39 meanconf=0.88 gap=+0.49 brier=0.486
+difficulty_author=medium: n=54 acc=0.76 meanconf=0.87 gap=+0.11 brier=0.184
+topic=Biological Oceanography: n=3 acc=1.00 meanconf=0.83 gap=-0.17 brier=0.030
+topic=Density & Equation of State: n=15 acc=0.73 meanconf=0.91 gap=+0.18 brier=0.199
+topic=Dissolved Oxygen & OMZs: n=11 acc=0.64 meanconf=0.86 gap=+0.23 brier=0.261
+topic=Geostrophy & Thermal Wind: n=16 acc=0.69 meanconf=0.89 gap=+0.21 brier=0.253
+topic=Observations & Data Quality: n=11 acc=0.73 meanconf=0.88 gap=+0.15 brier=0.217
+topic=Ocean Circulation: n=8 acc=0.62 meanconf=0.88 gap=+0.25 brier=0.295
+topic=Thermocline & Stratification: n=7 acc=0.71 meanconf=0.86 gap=+0.14 brier=0.251
+topic=Tides: n=14 acc=0.64 meanconf=0.86 gap=+0.21 brier=0.264
+format=MC: n=55 acc=0.71 meanconf=0.87 gap=+0.16 brier=0.233
+format=TF: n=30 acc=0.67 meanconf=0.90 gap=+0.24 brier=0.247
+Calibration bins:
+  60-80%: n=2 accuracy=0.50
+  80-100%: n=83 accuracy=0.70
