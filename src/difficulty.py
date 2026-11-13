@@ -1,19 +1,23 @@
 """Empirical difficulty from many models.
-Reads every results/study1/*.csv, ordered small->large by models.txt.
+Reads results/study1_rescored/*.csv (or results/study1/*.csv), ordered small->large by models.txt.
 Per question: how many models got it right, and the smallest model that did.
 Writes results/difficulty.csv. Only MC/TF are used (open-response is graded by hand).
+Use --exclude to drop a model that cannot follow the answer format from the tiering.
 Tiers (change the thresholds below if you add models):
   easy   = smallest model got it right AND >= 80% of models did
   hard   = at most 1 model got it right (and none of the small ones)
   medium = everything else
 'check_key' = EVERY model wrong (and all gave an answer), which can mean a very hard question OR a wrong answer key."""
-import csv, glob, os, collections
+import csv, glob, os, collections, argparse
 
 def model_order():
     return [l.strip() for l in open("models.txt") if l.strip() and not l.startswith("#")]
 
 def main():
-    order = model_order(); safe = lambda m: m.replace(":", "_").replace("/", "_")
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--exclude', nargs='*', default=[], help='models left out of the tiering (still reported in rescore/summaries), e.g. --exclude llama3.2:1b')
+    excl = set(ap.parse_args().exclude)
+    order = [m for m in model_order() if m not in excl]; safe = lambda m: m.replace(":", "_").replace("/", "_")
     res = {}
     for m in order:
         p = f"results/study1_rescored/{safe(m)}.csv"        # run src/rescore.py first
