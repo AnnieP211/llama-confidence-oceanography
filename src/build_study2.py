@@ -104,6 +104,8 @@ if __name__ == "__main__":
     ap.add_argument("--max-real", type=int, default=6)
     ap.add_argument("--types", default=",".join(TYPES))
     ap.add_argument("--seed", type=int, default=11)
+    ap.add_argument("--extra-clean", type=int, default=0,
+                    help="add this many extra CLEAN synthetic series (no corruption) so false alarms can be measured. Added last, so earlier ids and prompts do not change")
     a = ap.parse_args()
     rng = random.Random(a.seed); types = a.types.split(",")
     base = [("synthetic", *synthetic(rng)) for _ in range(a.series)]
@@ -125,6 +127,9 @@ if __name__ == "__main__":
             for sev in SEVS:
                 t2, tp, s2, loc = corrupt(times, temp, sal, kind, sev, rng)
                 add(src, sid, t2, tp, s2, kind, sev, loc)
+    for k in range(a.extra_clean):               # generated after everything else: earlier ids unchanged
+        t_, tp_, sl_ = synthetic(rng)
+        add("synthetic", len(base) + k + 1, t_, tp_, sl_, "none", "none", "")
     rng.shuffle(P)  # prompts file in random order; key stays matched by id
     for fn, rows in (("study2_prompts.csv", P), ("study2_key.csv", K)):
         w = csv.DictWriter(open(fn, "w", newline="", encoding="utf-8"), fieldnames=list(rows[0].keys()))
