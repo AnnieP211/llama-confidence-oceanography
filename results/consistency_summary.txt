@@ -1,0 +1,14 @@
+Flag rule: agreement < 0.8 or confidence SD >= 10.0
+
+llama2:13b: 87 questions, 26 flagged inconsistent, mean agreement 0.87, mean conf SD 4.4
+   by difficulty_author: easy: n=13 agree=0.87 confSD=2.1 | hard: n=19 agree=0.85 confSD=5.1 | medium: n=55 agree=0.87 confSD=4.6
+   by difficulty_empirical: easy: n=22 agree=0.86 confSD=3.7 | hard: n=34 agree=0.85 confSD=6.0 | medium: n=31 agree=0.89 confSD=3.1
+   flagged: ['Q043', 'Q011', 'Q059', 'Q045', 'Q092', 'Q093', 'Q019', 'Q097', 'Q012', 'Q054', 'Q078', 'Q061', 'Q058', 'Q017', 'Q052', 'Q075', 'Q063', 'Q079', 'Q046', 'Q034', 'Q039', 'Q090', 'Q001', 'Q013', 'Q064', 'Q071']
+llama3.1:8b: 87 questions, 23 flagged inconsistent, mean agreement 0.85, mean conf SD 5.3
+   by difficulty_author: easy: n=13 agree=0.89 confSD=4.4 | hard: n=19 agree=0.83 confSD=5.2 | medium: n=55 agree=0.84 confSD=5.6
+   by difficulty_empirical: easy: n=22 agree=0.93 confSD=4.9 | hard: n=34 agree=0.79 confSD=5.8 | medium: n=31 agree=0.85 confSD=5.1
+   flagged: ['Q029', 'Q048', 'Q006', 'Q072', 'Q081', 'Q045', 'Q068', 'Q085', 'Q019', 'Q008', 'Q054', 'Q076', 'Q026', 'Q032', 'Q038', 'Q028', 'Q063', 'Q015', 'Q090', 'Q056', 'Q013', 'Q067', 'Q037']
+llama3.2:3b: 87 questions, 38 flagged inconsistent, mean agreement 0.82, mean conf SD 11.3
+   by difficulty_author: easy: n=13 agree=0.85 confSD=7.3 | hard: n=19 agree=0.78 confSD=13.9 | medium: n=55 agree=0.83 confSD=11.3
+   by difficulty_empirical: easy: n=22 agree=0.91 confSD=7.3 | hard: n=34 agree=0.77 confSD=12.4 | medium: n=31 agree=0.82 confSD=12.9
+   flagged: ['Q091', 'Q043', 'Q029', 'Q022', 'Q051', 'Q048', 'Q072', 'Q011', 'Q066', 'Q081', 'Q027', 'Q065', 'Q086', 'Q092', 'Q010', 'Q019', 'Q074', 'Q012', 'Q054', 'Q050', 'Q078', 'Q061', 'Q026', 'Q088', 'Q017', 'Q038', 'Q075', 'Q049', 'Q079', 'Q039', 'Q090', 'Q062', 'Q056', 'Q070', 'Q013', 'Q030', 'Q055', 'Q064']
