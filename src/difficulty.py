@@ -1,0 +1,51 @@
+"""Empirical difficulty from many models.
+Reads every results/study1/*.csv, ordered small->large by models.txt.
+Per question: how many models got it right, and the smallest model that did.
+Writes results/difficulty.csv. Only MC/TF are used (open-response is graded by hand).
+Tiers (change the thresholds below if you add models):
+  easy   = smallest model got it right AND >= 80% of models did
+  hard   = at most 1 model got it right (and none of the small ones)
+  medium = everything else
+'check_key' = EVERY model wrong, which can mean a very hard question OR a wrong answer key."""
+import csv, glob, os, collections
+
+def model_order():
+    return [l.strip() for l in open("models.txt") if l.strip() and not l.startswith("#")]
+
+def main():
+    order = model_order(); safe = lambda m: m.replace(":", "_").replace("/", "_")
+    res = {}
+    for m in order:
+        p = f"results/study1/{safe(m)}.csv"
+        if os.path.exists(p):
+            res[m] = {r["id"]: r for r in csv.DictReader(open(p, encoding="utf-8"))}
+    models = [m for m in order if m in res]
+    if len(models) < 2: raise SystemExit("Need results from at least 2 models in models.txt")
+    ids = sorted(set.intersection(*[set(res[m]) for m in models]))
+    out = []
+    for i in ids:
+        r0 = res[models[0]][i]
+        if r0["format"] not in ("MC", "TF"): continue
+        marks = [res[m][i]["correct"] for m in models]
+        if any(x == "" for x in marks): continue           # skip unparseable for any model
+        c = [int(x) for x in marks]; k = sum(c); frac = k / len(c)
+        first = next((models[j] for j, x in enumerate(c) if x), "none")
+        if c[0] == 1 and frac >= 0.8: tier = "easy"
+        elif k <= 1 and not c[0]: tier = "hard"
+        else: tier = "medium"
+        out.append({"id": i, "format": r0["format"], "topic": r0["topic"], "difficulty_author": r0["difficulty_author"],
+                    "n_models": len(c), "n_correct": k, "frac_correct": round(frac, 2), "smallest_correct_model": first,
+                    "difficulty_empirical": tier, "check_key": int(k == 0), **{f"correct_{m}": x for m, x in zip(models, c)}})
+    with open("results/difficulty.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
+    print(f"{len(out)} questions, {len(models)} models: {models}")
+    print("\nAuthor label vs empirical tier (rows = author):")
+    ct = collections.Counter((o["difficulty_author"], o["difficulty_empirical"]) for o in out)
+    tiers = ["easy", "medium", "hard"]
+    print("            " + "  ".join(f"{t:>7}" for t in tiers))
+    for a in tiers: print(f"{a:>10}  " + "  ".join(f"{ct[(a,t)]:>7}" for t in tiers))
+    ck = [o["id"] for o in out if o["check_key"]]
+    print(f"\nWrong for ALL models (verify the answer key by hand): {ck}")
+
+if __name__ == "__main__":
+    main()

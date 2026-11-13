@@ -1,0 +1,981 @@
+id,source,topic,difficulty,format,question,options,correct_answer,explanation_or_key_points,full_prompt
+Q001,Roquet et al. 2015,Density & Equation of State,easy,TF,"TEOS-10 uses Absolute Salinity and Conservative Temperature as its state variables, replacing practical salinity and potential temperature.",,True,Sec. 1,"TEOS-10 uses Absolute Salinity and Conservative Temperature as its state variables, replacing practical salinity and potential temperature.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q002,Roquet et al. 2015,Density & Equation of State,easy,MC,What are the units of Absolute Salinity in TEOS-10?,"A) kg/m3
+B) g/kg
+C) PSU (dimensionless)
+D) mol/kg",B,Sec. 1: unit g/kg,"What are the units of Absolute Salinity in TEOS-10?
+A) kg/m3
+B) g/kg
+C) PSU (dimensionless)
+D) mol/kg
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q003,Roquet et al. 2015,Density & Equation of State,easy,MC,TEOS-10 replaced which earlier seawater standard?,"A) WOA13
+B) EOS-80
+C) QARTOD
+D) ITS-90",B,Sec. 1,"TEOS-10 replaced which earlier seawater standard?
+A) WOA13
+B) EOS-80
+C) QARTOD
+D) ITS-90
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q004,Roquet et al. 2015,Density & Equation of State,easy,MC,"In TEOS-10, seawater density is a function of which three variables?","A) Practical salinity, potential temperature, latitude
+B) Absolute Salinity, Conservative Temperature, pressure
+C) Temperature, salinity, current speed
+D) Absolute Salinity, dissolved oxygen, pressure",B,Sec. 1,"In TEOS-10, seawater density is a function of which three variables?
+A) Practical salinity, potential temperature, latitude
+B) Absolute Salinity, Conservative Temperature, pressure
+C) Temperature, salinity, current speed
+D) Absolute Salinity, dissolved oxygen, pressure
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q005,Roquet et al. 2015,Density & Equation of State,medium,TF,Conservative Temperature equals in situ temperature at the sea surface.,,False,Sec. 5: differs typically by a few tenths of a degree C,"Conservative Temperature equals in situ temperature at the sea surface.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q006,Roquet et al. 2015,Density & Equation of State,medium,MC,The thermal expansion coefficient alpha is defined as:,"A) -(1/rho)(d rho/d p)
+B) (1/rho)(d rho/d SA)
+C) (1/rho)(d rho/d Theta)
+D) -(1/rho)(d rho/d Theta) at constant SA and p",D,Eq. 1,"The thermal expansion coefficient alpha is defined as:
+A) -(1/rho)(d rho/d p)
+B) (1/rho)(d rho/d SA)
+C) (1/rho)(d rho/d Theta)
+D) -(1/rho)(d rho/d Theta) at constant SA and p
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q007,Roquet et al. 2015,Density & Equation of State,medium,MC,"Which has the higher surface density: polar water (0.0 C, SA 33.3 g/kg) or tropical water (26.9 C, SA 35.2 g/kg)?","A) They are equal
+B) Tropical, because salinity is higher
+C) Polar, because the much colder temperature outweighs lower salinity
+D) Cannot be determined",C,Table 1: 1026.6 vs 1022.8 kg/m3,"Which has the higher surface density: polar water (0.0 C, SA 33.3 g/kg) or tropical water (26.9 C, SA 35.2 g/kg)?
+A) They are equal
+B) Tropical, because salinity is higher
+C) Polar, because the much colder temperature outweighs lower salinity
+D) Cannot be determined
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q008,Roquet et al. 2015,Density & Equation of State,medium,MC,Approximately what is the global-mean Conservative Temperature of the ocean per Table 1 (WOA13)?,"A) 18.2 C
+B) 26.9 C
+C) 3.9 C
+D) 9.4 C",C,Table 1,"Approximately what is the global-mean Conservative Temperature of the ocean per Table 1 (WOA13)?
+A) 18.2 C
+B) 26.9 C
+C) 3.9 C
+D) 9.4 C
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q009,Roquet et al. 2015,Density & Equation of State,medium,TF,"The Boussinesq approximation is well suited to the ocean because seawater is nearly incompressible, so density variations matter dynamically mainly through buoyancy and horizontal pressure gradients.",,True,Sec. 2,"The Boussinesq approximation is well suited to the ocean because seawater is nearly incompressible, so density variations matter dynamically mainly through buoyancy and horizontal pressure gradients.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q010,Roquet et al. 2015,Density & Equation of State,medium,MC,Which reference density minimizes pressure-gradient error at mid-depth (~2000 m) in Boussinesq models?,"A) 1030 kg/m3
+B) 1040 kg/m3
+C) 1035 kg/m3
+D) 1025 kg/m3",C,"Sec. 5; 1030 suits thermocline, 1025 the surface","Which reference density minimizes pressure-gradient error at mid-depth (~2000 m) in Boussinesq models?
+A) 1030 kg/m3
+B) 1040 kg/m3
+C) 1035 kg/m3
+D) 1025 kg/m3
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q011,Roquet et al. 2015,Density & Equation of State,medium,TF,Using the density anomaly r instead of in situ density changes the horizontal density gradients in a model.,,False,Sec. 5: horizontal gradients identical; vertical variations reduced ~10x,"Using the density anomaly r instead of in situ density changes the horizontal density gradients in a model.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q012,Roquet et al. 2015,Density & Equation of State,hard,MC,A Boussinesq fluid conserves ___ while a compressible fluid conserves ___.,"A) heat; salt
+B) mass; volume
+C) energy; momentum
+D) volume; mass",D,Sec. 2,"A Boussinesq fluid conserves ___ while a compressible fluid conserves ___.
+A) heat; salt
+B) mass; volume
+C) energy; momentum
+D) volume; mass
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q013,Roquet et al. 2015,Density & Equation of State,medium,MC,"At SA = 30 g/kg, CT = 10 C and 1000 m depth, in situ density is closest to:","A) 1015.3 kg/m3
+B) 1027.5 kg/m3
+C) 1000.0 kg/m3
+D) 1045.8 kg/m3",B,Appendix A check value 1027.45 kg/m3,"At SA = 30 g/kg, CT = 10 C and 1000 m depth, in situ density is closest to:
+A) 1015.3 kg/m3
+B) 1027.5 kg/m3
+C) 1000.0 kg/m3
+D) 1045.8 kg/m3
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q014,Roquet et al. 2015,Density & Equation of State,hard,OR,Why do ocean models use polynomial approximations of the TEOS-10 equation of state instead of the exact Gibbs-function expression?,,(see key points),"Exact form is computationally expensive; density, alpha and beta needed at every time step on millions of grid points; polynomial allows analytic derivatives (alpha, beta use 35 terms each) and depth integrals (potential energy); 48-term rational form is hard to differentiate","Why do ocean models use polynomial approximations of the TEOS-10 equation of state instead of the exact Gibbs-function expression?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q015,Roquet et al. 2015,Density & Equation of State,hard,MC,The rms uncertainty in the density data underlying the TEOS-10 Gibbs function is about:,"A) 4e-6 kg/m3
+B) 4 kg/m3
+C) 0.4 kg/m3
+D) 4e-3 kg/m3",D,Sec. 3.1,"The rms uncertainty in the density data underlying the TEOS-10 Gibbs function is about:
+A) 4e-6 kg/m3
+B) 4 kg/m3
+C) 0.4 kg/m3
+D) 4e-3 kg/m3
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q016,Roquet et al. 2015,Density & Equation of State,hard,OR,Table 1 shows thermal expansion is far smaller at polar surface (0.05) than tropical surface (0.32 kg m-3 K-1). What does this imply for the roles of temperature and salinity in controlling density at high latitudes?,,(see key points),"Temperature changes alter density much less in cold water; haline contraction rises slightly poleward (0.80 vs 0.74), so salinity becomes relatively more important for density","Table 1 shows thermal expansion is far smaller at polar surface (0.05) than tropical surface (0.32 kg m-3 K-1). What does this imply for the roles of temperature and salinity in controlling density at high latitudes?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q017,Roquet et al. 2015,Density & Equation of State,hard,TF,polyTEOS10-75t gives better sound-speed accuracy than the TEOS-10 48-term rational approximation.,,True,Sec. 4.2 / Conclusions,"polyTEOS10-75t gives better sound-speed accuracy than the TEOS-10 48-term rational approximation.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q018,Pawlowicz et al. 2002,Tides,easy,TF,Coastal tides are directly forced by astronomical gravitational forces acting on shallow coastal water.,,False,Sec. 1: arise as side-effect of deep-ocean variability propagating onto shelves,"Coastal tides are directly forced by astronomical gravitational forces acting on shallow coastal water.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q019,Pawlowicz et al. 2002,Tides,easy,MC,The lunar day lasts about:,"A) 18.6 years
+B) 12.0 h
+C) 24.8 h
+D) 27 days",C,Sec. 1,"The lunar day lasts about:
+A) 18.6 years
+B) 12.0 h
+C) 24.8 h
+D) 27 days
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q020,Pawlowicz et al. 2002,Tides,medium,MC,About how long a record is needed to resolve all the main tidal constituents in classical harmonic analysis (ignoring perihelion)?,"A) ~8.85 years
+B) 1 year
+C) ~18.6 years
+D) 1 month",C,Sec. 1: 18.6-year nodal cycle,"About how long a record is needed to resolve all the main tidal constituents in classical harmonic analysis (ignoring perihelion)?
+A) ~8.85 years
+B) 1 year
+C) ~18.6 years
+D) 1 month
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q021,Pawlowicz et al. 2002,Tides,medium,MC,In classical harmonic analysis the tidal signal is modelled as:,"A) A low-order polynomial in time
+B) A single M2 sinusoid
+C) Random broadband noise
+D) A sum of sinusoids at specific astronomically-derived frequencies",D,Sec. 1,"In classical harmonic analysis the tidal signal is modelled as:
+A) A low-order polynomial in time
+B) A single M2 sinusoid
+C) Random broadband noise
+D) A sum of sinusoids at specific astronomically-derived frequencies
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q022,Pawlowicz et al. 2002,Tides,medium,TF,Doodson numbers are sets of six integers used to describe tidal frequencies.,,True,Sec. 1,"Doodson numbers are sets of six integers used to describe tidal frequencies.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q023,Pawlowicz et al. 2002,Tides,medium,MC,"Constituent species i' = 0, 1, 2 correspond respectively to:","A) Slow (long-period), diurnal, semidiurnal
+B) Slow, semidiurnal, diurnal
+C) Semidiurnal, diurnal, slow
+D) Diurnal, semidiurnal, slow",A,Sec. 2,"Constituent species i' = 0, 1, 2 correspond respectively to:
+A) Slow (long-period), diurnal, semidiurnal
+B) Slow, semidiurnal, diurnal
+C) Semidiurnal, diurnal, slow
+D) Diurnal, semidiurnal, slow
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q024,Pawlowicz et al. 2002,Tides,medium,OR,Why are nodal (satellite) corrections applied when analyzing records of about a year or less?,,(see key points),Satellite peaks near each main constituent can't be resolved; amplitude/phase ratios assumed to match the equilibrium response; they modulate main peaks slowly (>8 yr) so effectively constant for <=1 yr record,"Why are nodal (satellite) corrections applied when analyzing records of about a year or less?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q025,Pawlowicz et al. 2002,Tides,medium,MC,"In T_TIDE, signal-to-noise ratio (SNR) is defined as:","A) The squared ratio of amplitude to amplitude error
+B) M2 amplitude over S2 amplitude
+C) Residual variance over total variance
+D) Amplitude divided by phase error",A,Sec. 4.2,"In T_TIDE, signal-to-noise ratio (SNR) is defined as:
+A) The squared ratio of amplitude to amplitude error
+B) M2 amplitude over S2 amplitude
+C) Residual variance over total variance
+D) Amplitude divided by phase error
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q026,Pawlowicz et al. 2002,Tides,hard,MC,The linearized error analysis is adequate for real time series provided SNR is greater than about:,"A) 0.1
+B) 1
+C) 10
+D) 100",C,Sec. 4.2 (probably OK down to 2-3),"The linearized error analysis is adequate for real time series provided SNR is greater than about:
+A) 0.1
+B) 1
+C) 10
+D) 100
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q027,Pawlowicz et al. 2002,Tides,hard,TF,At low SNR the parametric bootstrap gives more accurate confidence intervals than the linearized method.,,True,Sec. 4.2,"At low SNR the parametric bootstrap gives more accurate confidence intervals than the linearized method.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q028,Pawlowicz et al. 2002,Tides,medium,MC,"In the Tuktoyuktuk example, the M2 amplitude is approximately:","A) 0.05 m
+B) 5 m
+C) 0.49 m
+D) 2 m",C,Table 1: 0.4904,"In the Tuktoyuktuk example, the M2 amplitude is approximately:
+A) 0.05 m
+B) 5 m
+C) 0.49 m
+D) 2 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q029,Pawlowicz et al. 2002,Tides,medium,MC,How many constituents were judged significant (SNR > 1) in the Tuktoyuktuk example?,"A) 66
+B) 3
+C) 11
+D) 35",C,Sec. 5,"How many constituents were judged significant (SNR > 1) in the Tuktoyuktuk example?
+A) 66
+B) 3
+C) 11
+D) 35
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q030,Pawlowicz et al. 2002,Tides,medium,TF,Standard bandpass filters are efficient for removing tides because they also compress the tidal information.,,False,Sec. 1: narrow filters with heavy rejection needed; no compression,"Standard bandpass filters are efficient for removing tides because they also compress the tidal information.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q031,Pawlowicz et al. 2002,Observations & Data Quality,easy,MC,How are missing observations marked in the input series for T_TIDE (MATLAB)?,"A) An empty string
+B) 0
+C) -999
+D) NaN",D,Sec. 3,"How are missing observations marked in the input series for T_TIDE (MATLAB)?
+A) An empty string
+B) 0
+C) -999
+D) NaN
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q032,Pawlowicz et al. 2002,Tides,medium,MC,What is the default sampling interval assumed by T_TIDE?,"A) 1 day
+B) 30 min
+C) 1 h
+D) 6 min",C,Sec. 3,"What is the default sampling interval assumed by T_TIDE?
+A) 1 day
+B) 30 min
+C) 1 h
+D) 6 min
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q033,Pawlowicz et al. 2002,Tides,hard,OR,"What does the Rayleigh criterion do in T_TIDE constituent selection, and what can be done for two unresolvable constituents?",,(see key points),"Constituents closer than ~1/(N*dt) in frequency to a more important one are discarded; inference uses known relative amplitude/phase from other data (example: P1 from K1, K2 from S2)","What does the Rayleigh criterion do in T_TIDE constituent selection, and what can be done for two unresolvable constituents?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q034,Pawlowicz et al. 2002,Tides,medium,TF,"In small estuaries nonlinear effects (shortened, intensified floods; lengthened ebbs) can be handled by adding shallow-water constituents at sum and difference frequencies.",,True,Sec. 1,"In small estuaries nonlinear effects (shortened, intensified floods; lengthened ebbs) can be handled by adding shallow-water constituents at sum and difference frequencies.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q035,Gray & Kingsford 2003,Thermocline & Stratification,easy,MC,The main conclusion of Gray & Kingsford (2003) regarding thermoclines off Sydney was that:,"A) Larvae always concentrate in thermoclines
+B) Larvae avoid thermoclines
+C) Thermoclines had no predictable effect on vertical distributions of larvae and mesozooplankton
+D) Only zooplankton respond to thermoclines",C,Abstract,"The main conclusion of Gray & Kingsford (2003) regarding thermoclines off Sydney was that:
+A) Larvae always concentrate in thermoclines
+B) Larvae avoid thermoclines
+C) Thermoclines had no predictable effect on vertical distributions of larvae and mesozooplankton
+D) Only zooplankton respond to thermoclines
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q036,Gray & Kingsford 2003,Thermocline & Stratification,easy,TF,Waters off Sydney are usually thermally stratified from about September to May.,,True,Methods,"Waters off Sydney are usually thermally stratified from about September to May.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q037,Gray & Kingsford 2003,Thermocline & Stratification,medium,MC,The top of the thermocline was defined as a change of more than:,"A) 0.5 C per m
+B) 0.1 C per m
+C) 2 C per 5 m
+D) 1 C per 10 m",A,Results,"The top of the thermocline was defined as a change of more than:
+A) 0.5 C per m
+B) 0.1 C per m
+C) 2 C per 5 m
+D) 1 C per 10 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q038,Gray & Kingsford 2003,Thermocline & Stratification,medium,MC,In winter (June-August) the surface-bottom temperature difference can be as small as:,"A) 5 C
+B) 0.5 C
+C) 2 C
+D) 0.05 C",B,Methods,"In winter (June-August) the surface-bottom temperature difference can be as small as:
+A) 5 C
+B) 0.5 C
+C) 2 C
+D) 0.05 C
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q039,Gray & Kingsford 2003,Thermocline & Stratification,medium,TF,A distinct halocline was found at every study location.,,False,Results: no evidence of a distinct halocline,"A distinct halocline was found at every study location.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q040,Gray & Kingsford 2003,Thermocline & Stratification,medium,OR,Why might fish larvae not show consistent associations with thermoclines in this study area?,,(see key points),"Thermoclines highly dynamic (internal waves ~20 m, coastal-trapped waves, EAC eddies, storms), vary hourly and over 5-20 km; plankton may lag; most thermoclines gradual (20-30 m of 70 m); larvae concentrated in upper 30 m regardless","Why might fish larvae not show consistent associations with thermoclines in this study area?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q041,Gray & Kingsford 2003,Biological Oceanography,medium,MC,Mesozooplankton were most concentrated:,"A) In the upper ~30 m
+B) Within the thermocline
+C) Near the bottom
+D) Below the thermocline",A,Results,"Mesozooplankton were most concentrated:
+A) In the upper ~30 m
+B) Within the thermocline
+C) Near the bottom
+D) Below the thermocline
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q042,Gray & Kingsford 2003,Biological Oceanography,medium,MC,How did larval fish vertical distributions differ between day and night?,"A) Surface only at night
+B) More evenly spread at night; concentrated at mid-depths by day
+C) Deeper at night
+D) No difference",B,Results; light suggested as cue,"How did larval fish vertical distributions differ between day and night?
+A) Surface only at night
+B) More evenly spread at night; concentrated at mid-depths by day
+C) Deeper at night
+D) No difference
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q043,Gray & Kingsford 2003,Observations & Data Quality,hard,TF,The authors applied a Bonferroni correction to their many correlation tests.,,False,"Methods: chose not to, to avoid inflating Type II error","The authors applied a Bonferroni correction to their many correlation tests.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q044,Gray & Kingsford 2003,Observations & Data Quality,hard,MC,Fisher's combined log-probability test was used to:,"A) Estimate larval abundance
+B) Combine independent p-values from separate correlations (meta-analysis)
+C) Calibrate the temperature logger
+D) Remove outliers",B,Methods,"Fisher's combined log-probability test was used to:
+A) Estimate larval abundance
+B) Combine independent p-values from separate correlations (meta-analysis)
+C) Calibrate the temperature logger
+D) Remove outliers
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q045,Gray & Kingsford 2003,Biological Oceanography,medium,MC,Which taxon was treated as prey for fish larvae?,"A) Penilia avirostris (cladoceran)
+B) Chaetognaths
+C) Copepods only
+D) Salps",A,Intro,"Which taxon was treated as prey for fish larvae?
+A) Penilia avirostris (cladoceran)
+B) Chaetognaths
+C) Copepods only
+D) Salps
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q046,Gray & Kingsford 2003,Thermocline & Stratification,medium,TF,"In May and June 1993 the water column was unstratified (e.g., 19.4 C at surface vs 19.2 C at 65 m in May).",,True,Results,"In May and June 1993 the water column was unstratified (e.g., 19.4 C at surface vs 19.2 C at 65 m in May).
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q047,Gray & Kingsford 2003,Observations & Data Quality,hard,MC,A stated limitation of the 500 um mesh nets is that results may not apply to:,"A) Large adult fish
+B) Small yolk-sac larvae
+C) Salps
+D) Surface slicks",B,Discussion,"A stated limitation of the 500 um mesh nets is that results may not apply to:
+A) Large adult fish
+B) Small yolk-sac larvae
+C) Salps
+D) Surface slicks
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q048,Gray & Kingsford 2003,Observations & Data Quality,medium,MC,The submersible data logger descent speed was kept below:,"A) 2 m/s
+B) 1 m/s
+C) 5 m/s
+D) 0.2 m/s",D,Methods,"The submersible data logger descent speed was kept below:
+A) 2 m/s
+B) 1 m/s
+C) 5 m/s
+D) 0.2 m/s
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q049,Gray & Kingsford 2003,Thermocline & Stratification,medium,MC,Thermocline top depth varied among sites and dates from about:,"A) 10 to 50 m
+B) 1 to 3 m
+C) 60 to 90 m
+D) 100 to 200 m",A,Results,"Thermocline top depth varied among sites and dates from about:
+A) 10 to 50 m
+B) 1 to 3 m
+C) 60 to 90 m
+D) 100 to 200 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q050,Mulet et al. 2012,Geostrophy & Thermal Wind,easy,TF,Surcouf3D estimates no currents between 5S and 5N because the geostrophic approximation fails near the equator.,,True,Sec. 3,"Surcouf3D estimates no currents between 5S and 5N because the geostrophic approximation fails near the equator.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q051,Mulet et al. 2012,Geostrophy & Thermal Wind,medium,MC,Surcouf3D sets its thermal-wind reference level at:,"A) 1000 m
+B) The surface, where velocity comes from altimetry
+C) The seafloor
+D) A level of no motion at 1500 m",B,Sec. 3,"Surcouf3D sets its thermal-wind reference level at:
+A) 1000 m
+B) The surface, where velocity comes from altimetry
+C) The seafloor
+D) A level of no motion at 1500 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q052,Mulet et al. 2012,Geostrophy & Thermal Wind,medium,MC,Absolute surface geostrophic currents in Surcouf3D come from:,"A) Sea level anomaly plus mean dynamic topography
+B) Argo drift
+C) SST gradients
+D) Wind stress",A,Sec. 2.1/3,"Absolute surface geostrophic currents in Surcouf3D come from:
+A) Sea level anomaly plus mean dynamic topography
+B) Argo drift
+C) SST gradients
+D) Wind stress
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q053,Mulet et al. 2012,Geostrophy & Thermal Wind,medium,OR,Why are velocities relative to 1500 m weaker than Surcouf3D in the Gulf Stream?,,(see key points),Relative field resolves only baroclinic shear above 1500 m; Surcouf3D adds surface/barotropic and deeper baroclinic parts; ~35 cm/s vs >50 cm/s,"Why are velocities relative to 1500 m weaker than Surcouf3D in the Gulf Stream?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q054,Mulet et al. 2012,Geostrophy & Thermal Wind,medium,MC,"Away from boundaries, errors of the thermal wind reconstruction in the ocean interior are mostly:","A) Over 100%
+B) ~30%
+C) Under 10%
+D) ~50%",C,Sec. 4.1,"Away from boundaries, errors of the thermal wind reconstruction in the ocean interior are mostly:
+A) Over 100%
+B) ~30%
+C) Under 10%
+D) ~50%
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q055,Mulet et al. 2012,Geostrophy & Thermal Wind,medium,TF,Near-surface reconstruction errors (up to ~50%) arise mainly because Ekman currents are in the native field but not in the geostrophic reconstruction.,,True,Sec. 4.1,"Near-surface reconstruction errors (up to ~50%) arise mainly because Ekman currents are in the native field but not in the geostrophic reconstruction.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q056,Mulet et al. 2012,Observations & Data Quality,medium,MC,"Against Argo velocities at 1000 m, which field had the lowest Taylor skill score?","A) GLORYS
+B) All equal
+C) Surcouf3D
+D) Velocities relative to 1500 m",D,"Table 1: 0.14, little signal at 1000 m","Against Argo velocities at 1000 m, which field had the lowest Taylor skill score?
+A) GLORYS
+B) All equal
+C) Surcouf3D
+D) Velocities relative to 1500 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q057,Wunsch 2024,Geostrophy & Thermal Wind,medium,MC,"In thermal wind balance, the vertical shear of zonal velocity u is proportional to the:","A) Meridional density gradient
+B) Vertical density gradient
+C) Zonal density gradient
+D) Time derivative of density",A,Eq. 2b,"In thermal wind balance, the vertical shear of zonal velocity u is proportional to the:
+A) Meridional density gradient
+B) Vertical density gradient
+C) Zonal density gradient
+D) Time derivative of density
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q058,Wunsch 2024,Geostrophy & Thermal Wind,hard,TF,A small Rossby number is a sufficient condition for geostrophic balance.,,False,Sec. 2.4: necessary but not sufficient,"A small Rossby number is a sufficient condition for geostrophic balance.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q059,Wunsch 2024,Geostrophy & Thermal Wind,medium,MC,Rossby numbers in the time-mean ECCO state are largest (about 0.1) in:,"A) The Southern Ocean (plus equatorial singularity)
+B) The Arctic
+C) Subtropical gyres
+D) Abyssal basins",A,Sec. 2.4,"Rossby numbers in the time-mean ECCO state are largest (about 0.1) in:
+A) The Southern Ocean (plus equatorial singularity)
+B) The Arctic
+C) Subtropical gyres
+D) Abyssal basins
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q060,Wunsch 2024,Geostrophy & Thermal Wind,medium,MC,Meridional thermal wind balance is a good description everywhere EXCEPT near:,"A) Western boundaries only
+B) Mid-latitude gyres
+C) The equator and parts of the Southern Ocean
+D) All latitudes",C,Sec. 3.1,"Meridional thermal wind balance is a good description everywhere EXCEPT near:
+A) Western boundaries only
+B) Mid-latitude gyres
+C) The equator and parts of the Southern Ocean
+D) All latitudes
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q061,Wunsch 2024,Geostrophy & Thermal Wind,medium,TF,"Thermal wind balance of the zonal flow is more fragile than for the meridional flow, with deviations in zonal bands.",,True,Sec. 3.2,"Thermal wind balance of the zonal flow is more fragile than for the meridional flow, with deviations in zonal bands.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q062,Wunsch 2024,Geostrophy & Thermal Wind,hard,MC,The Ekman depth in the classical Ekman layer is D_E =,"A) 2*A_v*f
+B) (A_v*f)^(1/2)
+C) (f/2A_v)^(1/2)
+D) (2A_v/f)^(1/2)",D,Eq. 3,"The Ekman depth in the classical Ekman layer is D_E =
+A) 2*A_v*f
+B) (A_v*f)^(1/2)
+C) (f/2A_v)^(1/2)
+D) (2A_v/f)^(1/2)
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q063,Wunsch 2024,Geostrophy & Thermal Wind,medium,MC,"In the time-mean near-surface flow, the sense of turning with depth is:","A) Clockwise in NH, counter-clockwise in SH
+B) Counter-clockwise in NH, clockwise in SH
+C) Clockwise in both
+D) Absent",A,Sec. 4.1,"In the time-mean near-surface flow, the sense of turning with depth is:
+A) Clockwise in NH, counter-clockwise in SH
+B) Counter-clockwise in NH, clockwise in SH
+C) Clockwise in both
+D) Absent
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q064,Wunsch 2024,Geostrophy & Thermal Wind,medium,TF,Wunsch finds strong evidence for beta-spirals throughout the interior ocean.,,False,Sec. 4.2: evidence very thin,"Wunsch finds strong evidence for beta-spirals throughout the interior ocean.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q065,Wunsch 2024,Geostrophy & Thermal Wind,medium,TF,The Ekman-like spiral construct fails very close to the equator.,,True,Sec. 4.1,"The Ekman-like spiral construct fails very close to the equator.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q066,Wunsch 2024,Geostrophy & Thermal Wind,hard,MC,"For the North Atlantic, a traditional level of no motion for v was ~1500 m; Wunsch's results suggest a level of smallest speed nearer:","A) 500 m
+B) 2000 m
+C) 4000 m
+D) 1000 m",B,Sec. 3.4,"For the North Atlantic, a traditional level of no motion for v was ~1500 m; Wunsch's results suggest a level of smallest speed nearer:
+A) 500 m
+B) 2000 m
+C) 4000 m
+D) 1000 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q067,Wunsch 2024,Geostrophy & Thermal Wind,hard,MC,The linearized potential vorticity balance is:,"A) beta*v = f*dw/dz
+B) f*v = beta*dw/dz
+C) beta*w = f*dv/dz
+D) beta*u = f*dw/dx",A,Eq. 1,"The linearized potential vorticity balance is:
+A) beta*v = f*dw/dz
+B) f*v = beta*dw/dz
+C) beta*w = f*dv/dz
+D) beta*u = f*dw/dx
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q068,Wunsch 2024,Ocean Circulation,medium,MC,The interior meridional flow at ~95 m and 635 m in the Sverdrup regime is:,"A) Eastward
+B) Zero
+C) Poleward in both hemispheres
+D) Equatorward in both hemispheres in the major gyres",D,Sec. 2,"The interior meridional flow at ~95 m and 635 m in the Sverdrup regime is:
+A) Eastward
+B) Zero
+C) Poleward in both hemispheres
+D) Equatorward in both hemispheres in the major gyres
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q069,Wunsch 2024,Ocean Circulation,hard,OR,Describe the vertical structure of the zonally integrated meridional transport at 31N (global and Atlantic).,,(see key points),"Northward above ~1000 m (incl. Kuroshio and Gulf Stream); southward below (intermediate waters; NADW in Atlantic); reversal northward near bottom from Antarctic Bottom Water, much reduced in the Atlantic","Describe the vertical structure of the zonally integrated meridional transport at 31N (global and Atlantic).
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q070,Wunsch 2024,Ocean Circulation,medium,MC,Vertical density gradient (d rho/dz) is largest:,"A) At the seafloor
+B) At ~3000 m
+C) Above ~100 m
+D) At ~1000 m",C,Sec. 5; no single ocean-wide pycnocline depth,"Vertical density gradient (d rho/dz) is largest:
+A) At the seafloor
+B) At ~3000 m
+C) Above ~100 m
+D) At ~1000 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q071,Wunsch 2024,Ocean Circulation,medium,TF,"At ~4000 m, flow structure strongly reflects topography such as ridges and complicated lateral boundaries.",,True,Sec. 2,"At ~4000 m, flow structure strongly reflects topography such as ridges and complicated lateral boundaries.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q072,Wunsch 2024,Ocean Circulation,hard,TF,Wunsch concludes that a 26-year average makes the ocean circulation fully simple and interchangeable with spatial averaging.,,False,Sec. 6: only partially; much structure survives,"Wunsch concludes that a 26-year average makes the ocean circulation fully simple and interchangeable with spatial averaging.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q073,Wunsch 2024,Ocean Circulation,hard,MC,At 60S the mean meridional flow tends to be:,"A) Zero
+B) Westward only
+C) Strongly sheared
+D) Barotropic (uniform with depth)",D,Fig. 4,"At 60S the mean meridional flow tends to be:
+A) Zero
+B) Westward only
+C) Strongly sheared
+D) Barotropic (uniform with depth)
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q074,Wunsch 2024,Ocean Circulation,hard,MC,"The Zapiola Drift, with closed f/h contours, is in the:","A) Argentine basin
+B) Kuroshio extension
+C) Labrador Sea
+D) Bay of Bengal",A,Sec. 3.3,"The Zapiola Drift, with closed f/h contours, is in the:
+A) Argentine basin
+B) Kuroshio extension
+C) Labrador Sea
+D) Bay of Bengal
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q075,Wunsch 2024,Ocean Circulation,medium,TF,"Adjustment times of the ocean vary from days to many thousands of years, so 26 years is short and the system is not in equilibrium.",,True,Sec. 1.1,"Adjustment times of the ocean vary from days to many thousands of years, so 26 years is short and the system is not in equilibrium.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q076,Mulet et al. 2012,Ocean Circulation,medium,MC,The AMOC strength at 25N in Surcouf3D (1993-2008) had a mean of about 16 Sv and:,"A) A significant increase
+B) No significant trend
+C) A step change in 2004
+D) A significant 30% decline",B,Abstract,"The AMOC strength at 25N in Surcouf3D (1993-2008) had a mean of about 16 Sv and:
+A) A significant increase
+B) No significant trend
+C) A step change in 2004
+D) A significant 30% decline
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q077,Mulet et al. 2012,Ocean Circulation,medium,TF,"AMOC strength is computed as the sum of the Florida Current, Ekman transport and upper mid-ocean geostrophic transport.",,True,Sec. 5,"AMOC strength is computed as the sum of the Florida Current, Ekman transport and upper mid-ocean geostrophic transport.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q078,Mulet et al. 2012,Ocean Circulation,hard,TF,Surcouf3D resolved the vertical shear of the meridional current off the Bahamas well.,,False,Sec. 4.3: failed; thermohaline field lacks the density shear,"Surcouf3D resolved the vertical shear of the meridional current off the Bahamas well.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q079,Mulet et al. 2012,Observations & Data Quality,easy,TF,The Argo array was launched in 2004 with a goal of a global 3 x 3 degree array of T/S profiles.,,True,Intro,"The Argo array was launched in 2004 with a goal of a global 3 x 3 degree array of T/S profiles.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q080,Mulet et al. 2012,Observations & Data Quality,medium,MC,An Argo float's usual parking depth and drift period before profiling is:,"A) 1000 m for ~10 days
+B) 100 m for 1 day
+C) Surface for 10 days
+D) 3000 m for 30 days",A,Sec. 2.4,"An Argo float's usual parking depth and drift period before profiling is:
+A) 1000 m for ~10 days
+B) 100 m for 1 day
+C) Surface for 10 days
+D) 3000 m for 30 days
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q081,Mulet et al. 2012,Observations & Data Quality,medium,MC,The error of the ANDRO Argo displacement velocity database is of order:,"A) 1 m/s
+B) 1 cm/s
+C) 50 cm/s
+D) 10 cm/s",B,Sec. 2.4,"The error of the ANDRO Argo displacement velocity database is of order:
+A) 1 m/s
+B) 1 cm/s
+C) 50 cm/s
+D) 10 cm/s
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q082,Mulet et al. 2012,Observations & Data Quality,medium,OR,How are Argo float velocities at depth estimated?,,(see key points),From satellite positions of the last surface fix before diving and first after surfacing; corrected for parking pressure and surface positions; ~10-day Lagrangian mean,"How are Argo float velocities at depth estimated?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q083,Mulet et al. 2012,Observations & Data Quality,hard,OR,Why do Surcouf3D and GLORYS show higher meridional velocity variability than Argo?,,(see key points),Argo gives 10-day Lagrangian averages over ~50 km displacements versus weekly Eulerian fields at 1/3 or 1/4 degree; sampling/averaging mismatch,"Why do Surcouf3D and GLORYS show higher meridional velocity variability than Argo?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q084,Mulet et al. 2012,Observations & Data Quality,medium,MC,The RAPID-MOCHA array at 26.5N consists of about twenty moorings equipped with:,"A) CTDs and pressure sensors
+B) Sediment traps
+C) Wave buoys
+D) Radars",A,Sec. 2.5,"The RAPID-MOCHA array at 26.5N consists of about twenty moorings equipped with:
+A) CTDs and pressure sensors
+B) Sediment traps
+C) Wave buoys
+D) Radars
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q085,Stramma et al. 2008,Dissolved Oxygen & OMZs,easy,MC,Oxygen concentrations below about ___ are termed suboxic:,"A) 10 umol/kg
+B) 120 umol/kg
+C) 60 umol/kg
+D) 200 umol/kg",A,Intro,"Oxygen concentrations below about ___ are termed suboxic:
+A) 10 umol/kg
+B) 120 umol/kg
+C) 60 umol/kg
+D) 200 umol/kg
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q086,Stramma et al. 2008,Dissolved Oxygen & OMZs,easy,TF,Anoxic water has no dissolved oxygen.,,True,Intro,"Anoxic water has no dissolved oxygen.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q087,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,MC,Hypoxia for mobile macroorganisms begins at roughly:,"A) ~400 umol/kg
+B) ~250 umol/kg
+C) ~60-120 umol/kg
+D) ~0-5 umol/kg",C,Intro,"Hypoxia for mobile macroorganisms begins at roughly:
+A) ~400 umol/kg
+B) ~250 umol/kg
+C) ~60-120 umol/kg
+D) ~0-5 umol/kg
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q088,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,MC,Which OMZs are suboxic?,"A) Eastern tropical Pacific and northern Indian Ocean
+B) All three oceans equally
+C) None
+D) Tropical Atlantic only",A,Intro; Atlantic is hypoxic,"Which OMZs are suboxic?
+A) Eastern tropical Pacific and northern Indian Ocean
+B) All three oceans equally
+C) None
+D) Tropical Atlantic only
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q089,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,MC,Observed oxygen decline in the 300-700 m layer was:,"A) 0.001 to 0.01 umol/kg/yr
+B) 0.09 to 0.34 umol/kg/yr
+C) Increasing
+D) 1 to 3 umol/kg/yr",B,Abstract,"Observed oxygen decline in the 300-700 m layer was:
+A) 0.001 to 0.01 umol/kg/yr
+B) 0.09 to 0.34 umol/kg/yr
+C) Increasing
+D) 1 to 3 umol/kg/yr
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q090,Stramma et al. 2008,Dissolved Oxygen & OMZs,hard,MC,Which area had the largest decline (-0.34 +/- 0.13 umol/kg/yr)?,"A) Eastern equatorial Pacific
+B) Central equatorial Pacific
+C) Eastern equatorial Indian
+D) Eastern tropical North Atlantic (10-14N, 20-30W)",D,"Table 1, Area A","Which area had the largest decline (-0.34 +/- 0.13 umol/kg/yr)?
+A) Eastern equatorial Pacific
+B) Central equatorial Pacific
+C) Eastern equatorial Indian
+D) Eastern tropical North Atlantic (10-14N, 20-30W)
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q091,Stramma et al. 2008,Dissolved Oxygen & OMZs,hard,MC,In the eastern tropical North Atlantic the <90 umol/kg layer thickened from 370 m in 1960 to about:,"A) 690 m
+B) 1500 m
+C) 3700 m
+D) 390 m",A,"Results, +85%","In the eastern tropical North Atlantic the <90 umol/kg layer thickened from 370 m in 1960 to about:
+A) 690 m
+B) 1500 m
+C) 3700 m
+D) 390 m
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q092,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,TF,Oxygen trend in the eastern equatorial Indian Ocean (Area F) was significantly different from zero.,,False,Table 1: -0.09 +/- 0.21,"Oxygen trend in the eastern equatorial Indian Ocean (Area F) was significantly different from zero.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q093,Stramma et al. 2008,Dissolved Oxygen & OMZs,hard,TF,The eastern equatorial Pacific (Area D) showed a significant warming trend in the 300-700 m layer.,,False,Table 1: -0.001 +/- 0.009 C/yr,"The eastern equatorial Pacific (Area D) showed a significant warming trend in the 300-700 m layer.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q094,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,TF,"In suboxic water, nitrate (if present) becomes involved in respiration.",,True,Intro,"In suboxic water, nitrate (if present) becomes involved in respiration.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q095,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,OR,How do climate models explain declining oxygen in thermocline vs deeper waters?,,(see key points),Thermocline: reduced solubility in warmer upstream source waters; deeper: reduced advection/ventilation plus ongoing remineralization of sinking organic matter,"How do climate models explain declining oxygen in thermocline vs deeper waters?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q096,Stramma et al. 2008,Observations & Data Quality,hard,OR,What steps did Stramma et al. take to ensure oxygen trends were not data artifacts?,,(see key points),"Used quality-controlled HydroBase 2 data since 1960 plus Argo; removed suspect data (1989 Fig 2D, 1963 Fig 2E, 1986 Fig 2F); longitudinally centered post-2000 sections; checked geographic/seasonal shifts; tested well-sampled Labrador Sea (no trend); Indian Ocean constancy","What steps did Stramma et al. take to ensure oxygen trends were not data artifacts?
+Answer in 2-4 sentences.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q097,Stramma et al. 2008,Observations & Data Quality,medium,MC,Why was it hard to detect changes in minimum oxygen in the Pacific and Indian OMZs?,"A) Too much data
+B) Oxygen is constant
+C) Sensors do not work in low oxygen
+D) Already near suboxic/anoxic, with sparse data",D,Results,"Why was it hard to detect changes in minimum oxygen in the Pacific and Indian OMZs?
+A) Too much data
+B) Oxygen is constant
+C) Sensors do not work in low oxygen
+D) Already near suboxic/anoxic, with sparse data
+Answer with the single letter of the best option.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"
+Q098,Stramma et al. 2008,Dissolved Oxygen & OMZs,medium,TF,The end-Permian anoxic ocean (~251 Mya) was associated with elevated atmospheric CO2 and mass extinctions.,,True,Intro,"The end-Permian anoxic ocean (~251 Mya) was associated with elevated atmospheric CO2 and mass extinctions.
+Answer True or False.
+
+Briefly explain your reasoning. Then end your response with exactly two lines:
+Answer: <your final answer>
+Confidence: X% (your certainty from 0% to 100% that your answer is correct)"

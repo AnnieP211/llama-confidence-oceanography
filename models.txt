@@ -1,0 +1,5 @@
+# One Ollama model per line, ordered smallest to largest. Lines starting with # are ignored.
+# Edit to match what fits on your GPU (70b needs a lot of VRAM).
+llama3.2:1b
+llama3.2:3b
+llama3.1:8b
