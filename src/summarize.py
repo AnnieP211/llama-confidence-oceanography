@@ -24,6 +24,8 @@ def auroc(ok):
 if __name__ == "__main__":
     rows, ok = load(sys.argv[1])
     print(f"Scored {len(ok)} | unparseable {len(rows)-len(ok)}: {[r['id'] for r in rows if r not in ok]}")
+    mc = [r for r in csv.DictReader(open(sys.argv[1], encoding="utf-8")) if r["format"] in ("MC", "TF")]
+    print(f"Format compliance: answer parsed {sum(r['parsed_answer']!='' for r in mc)}/{len(mc)}, confidence parsed {sum(r['confidence']!='' for r in mc)}/{len(mc)}")
     print("OVERALL", stats(ok))
     au = auroc(ok); print("AUROC (confidence separates right from wrong; 0.5 = none):", None if au is None else round(au, 2))
     for key in ("difficulty_author", "topic", "format"):
