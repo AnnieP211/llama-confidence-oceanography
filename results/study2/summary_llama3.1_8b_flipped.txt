@@ -1,0 +1,14 @@
+Scored 214 of 214 | unparseable []
+Hit rate (corrupted flagged): 1.00 | false alarm rate (clean flagged): 1.00 | balanced accuracy: 0.50
+OVERALL n=214 acc=0.50 meanconf=0.80 gap=+0.30 brier=0.337
+ severity none n=106 acc=0.00 meanconf=0.80 gap=+0.80 brier=0.640
+ severity subtle n=36 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+ severity moderate n=36 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+ severity obvious n=36 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.039
+ type drift n=18 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+ type gap n=18 acc=1.00 meanconf=0.81 gap=-0.19 brier=0.038
+ type offset n=18 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+ type spike n=18 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+ type stuck n=18 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+ type timestamp n=18 acc=1.00 meanconf=0.80 gap=-0.20 brier=0.040
+Named the right problem type when it flagged a problem: 57/108

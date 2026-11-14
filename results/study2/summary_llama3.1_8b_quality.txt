@@ -1,0 +1,12 @@
+Scored 214 of 214 | unparseable []
+ severity none: n=106 mean quality=85.0 mean confidence=82.3
+ severity subtle: n=36 mean quality=85.0 mean confidence=82.2
+ severity moderate: n=36 mean quality=83.3 mean confidence=83.6
+ severity obvious: n=36 mean quality=81.2 mean confidence=83.9
+AUROC (does a higher quality score mean clean? 0.5 = no signal): 0.64
+ type drift: mean quality 85.0
+ type gap: mean quality 79.4
+ type offset: mean quality 84.4
+ type spike: mean quality 84.4
+ type stuck: mean quality 81.7
+ type timestamp: mean quality 84.2

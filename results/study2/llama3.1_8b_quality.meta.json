@@ -1,0 +1,27 @@
+{
+  "model": "llama3.1:8b",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "8.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "ollama_version": "0.40.15",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 800
+  },
+  "input_sha256": {
+    "data/study2/study2_quality_prompts.csv": "d9f67bdf718b417f998084b8e4a62dc0940f2da3faf7576aa8b27e4ad3920375",
+    "data/study2/study2_key.csv": "7ac433764ee19f161dd2bde96d5468ef0bf0e97d53dbacd0ef474cd6edd6f6b0"
+  },
+  "python": "3.12.3",
+  "git_commit": "9dbdc30b5d10e066032946a79031a90dcc90d906",
+  "started": "2026-11-14T00:06:42",
+  "style": "quality"
+}
