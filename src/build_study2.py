@@ -85,15 +85,22 @@ def fmt(times, temp, sal):
             lines.append(f"{times[i]},{t}")
     return "\n".join(lines)
 
-def prompt(table, has_sal):
+def prompt(table, has_sal, style="list"):
     vars_ = "hourly temperature (degrees C) and salinity (PSU)" if has_sal else "hourly temperature (degrees C)"
-    return (f"Below is a record from a moored ocean sensor: {vars_}. NaN means no value was recorded.\n\n"
-            f"{table}\n\n"
-            "Is there a problem with this data? Answer Yes or No. If Yes, name the type of problem "
-            "(spike, gap, offset, drift, stuck value, or timestamp error). If No, write none.\n\n"
-            "Briefly explain your reasoning. Then end your response with exactly three lines:\n"
-            "Answer: <Yes or No>\nProblem: <type or none>\n"
-            "Confidence: X% (your certainty from 0% to 100% that your Yes/No answer is correct)")
+    head = (f"Below is a record from a moored ocean sensor: {vars_}. NaN means no value was recorded.\n\n{table}\n\n")
+    tail3 = ("Briefly explain your reasoning. Then end your response with exactly three lines:\n"
+             "Answer: <Yes or No>\nProblem: <type or none>\n"
+             "Confidence: X% (your certainty from 0% to 100% that your Yes/No answer is correct)")
+    if style == "flipped":     # polarity reversed: Yes means CLEAN
+        return head + ("Is this a clean, reliable record with no data problems? Answer Yes or No. If No, name the type of "
+                       "problem (spike, gap, offset, drift, stuck value, or timestamp error). If Yes, write none.\n\n") + tail3
+    if style == "quality":     # continuous rating, no problem types listed
+        return head + ("Rate the overall quality of this record from 0 (unusable) to 100 (perfect, nothing wrong).\n\n"
+                       "Briefly explain your reasoning. Then end your response with exactly two lines:\n"
+                       "Quality: <number from 0 to 100>\n"
+                       "Confidence: X% (your certainty from 0% to 100% that your quality rating is right)")
+    return head + ("Is there a problem with this data? Answer Yes or No. If Yes, name the type of problem "
+                   "(spike, gap, offset, drift, stuck value, or timestamp error). If No, write none.\n\n") + tail3
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
@@ -104,6 +111,8 @@ if __name__ == "__main__":
     ap.add_argument("--max-real", type=int, default=6)
     ap.add_argument("--types", default=",".join(TYPES))
     ap.add_argument("--seed", type=int, default=11)
+    ap.add_argument("--style", default="list", choices=["list", "flipped", "quality"],
+                    help="list = original 'is there a problem?'; flipped = 'is it clean?'; quality = rate 0-100. Same records and ids in every style")
     ap.add_argument("--extra-clean", type=int, default=0,
                     help="add this many extra CLEAN synthetic series (no corruption) so false alarms can be measured. Added last, so earlier ids and prompts do not change")
     a = ap.parse_args()
@@ -118,7 +127,7 @@ if __name__ == "__main__":
     def add(src, sid, times, temp, sal, kind, sev, loc):
         global n
         n += 1; i = f"S2-{n:03d}"
-        P.append({"id": i, "full_prompt": prompt(fmt(times, temp, sal), sal is not None)})
+        P.append({"id": i, "full_prompt": prompt(fmt(times, temp, sal), sal is not None, a.style)})
         K.append({"id": i, "series_id": sid, "source": src, "corruption": kind, "severity": sev,
                   "has_problem": int(kind != "none"), "location": loc})
     for sid, (src, times, temp, sal) in enumerate(base, 1):
@@ -131,7 +140,8 @@ if __name__ == "__main__":
         t_, tp_, sl_ = synthetic(rng)
         add("synthetic", len(base) + k + 1, t_, tp_, sl_, "none", "none", "")
     rng.shuffle(P)  # prompts file in random order; key stays matched by id
-    for fn, rows in (("study2_prompts.csv", P), ("study2_key.csv", K)):
+    pfile = "study2_prompts.csv" if a.style == "list" else f"study2_{a.style}_prompts.csv"
+    for fn, rows in ((pfile, P), ("study2_key.csv", K)):
         w = csv.DictWriter(open(fn, "w", newline="", encoding="utf-8"), fieldnames=list(rows[0].keys()))
         w.writeheader(); w.writerows(rows)
-    print(f"{len(P)} prompts from {len(base)} series -> study2_prompts.csv, study2_key.csv")
+    print(f"{len(P)} prompts from {len(base)} series -> {pfile}, study2_key.csv")
