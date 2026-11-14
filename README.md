@@ -12,9 +12,17 @@ Sources: Roquet et al. 2015; Pawlowicz et al. 2002; Gray & Kingsford 2003; Mulet
 ```
 data/study1/ocean_question_bank.csv           questions + answer key (do NOT show the key to a model)
 data/study1/ocean_questions_for_ai_no_answers.csv   id + full_prompt only, for other AI platforms
-data/study2/study2_prompts.csv, study2_key.csv      Study 2 prompts and key
+data/study2/study2_prompts.csv                      Study 2 prompts, original question ("is there a problem?")
+data/study2/study2_flipped_prompts.csv              control: "is the data clean?" (Yes = clean)
+data/study2/study2_quality_prompts.csv              control: rate data quality 0 to 100
+data/study2/study2_key.csv                          hidden answer key (never shown to a model)
 src/            all code (Python 3, standard library only)
-results/        outputs, one CSV + one .meta.json per model per study
+results/study1/            raw Study 1 output, one CSV + .meta.json per model
+results/study1_rescored/   same responses re-read with the lenient answer parser
+results/consistency/       repeated runs at temperature 0.7
+results/study2/            Study 2 output and summary_*.txt files
+results/archive/           earlier runs kept for the record
+failure_log.md             every failure, its type and cause (for the paper)
 models.txt      models to test, smallest to largest
 run_all.sh      runs Study 1 for every model, then computes difficulty
 ```
@@ -34,13 +42,34 @@ python3 src/run_study1.py --model llama3.1:8b              # full run (resumes i
 python3 src/summarize.py results/study1/llama3.1_8b.csv
 ```
 
+## Rescoring (lenient answer parser)
+Small models often write "the best answer is B" instead of the required `Answer:` line. `rescore.py` re-reads the saved responses and recovers those answers without touching the raw files. Each row is labelled `strict`, `lenient` or `none`. Confidence is never guessed.
+```bash
+mkdir -p results/study1_rescored results/consistency
+python3 src/rescore.py
+python3 src/difficulty.py --exclude llama3.2:1b     # 1B excluded: it followed the format on 15% of questions
+```
+
+## Consistency test
+Asks every multiple-choice and true/false question 5 times per model at temperature 0.7 with fixed seeds 100 to 104. Reports agreement (share of runs giving the most common answer) and confidence spread, flags questions with agreement below 0.8 or confidence SD of 10 or more, and compares across difficulty. Thresholds were chosen by us and not tuned.
+```bash
+python3 src/run_repeats.py --model llama3.1:8b      # slow: 87 questions x 5 repeats per model
+python3 src/consistency.py > results/consistency_summary.txt
+```
+
 ## Reproduce Study 2
 ```bash
-python3 src/build_study2.py          # regenerate synthetic prompts (seed 11)
+python3 src/build_study2.py                                  # regenerate synthetic prompts (seed 11)
+python3 src/build_study2.py --extra-clean 100                # add 100 clean series so false alarms can be measured (214 prompts)
+python3 src/build_study2.py --extra-clean 100 --style flipped   # control: "is the data clean?"
+python3 src/build_study2.py --extra-clean 100 --style quality   # control: rate quality 0 to 100
 python3 src/build_study2.py --real my_clean_data.csv --time-col time --temp-col temp --sal-col sal   # add real data
-python3 src/run_study2.py --model llama3.1:8b
-python3 src/run_study2.py --model llama3.1:8b --summary
+python3 src/run_study2.py --model llama3.1:8b                # original question
+python3 src/run_study2.py --model llama3.1:8b --style flipped
+python3 src/run_study2.py --model llama3.1:8b --style quality
+python3 src/run_study2.py --model llama3.1:8b --style flipped --summary
 ```
+Use the same `--extra-clean` value for every style so the prompt ids match. Summaries report hit rate (corrupted flagged), false alarm rate (clean flagged), balanced accuracy, and for the quality style the AUROC of the 0 to 100 rating. Report hit rate and false alarm rate separately, not raw accuracy.
 Synthetic data are generated from chosen ranges (surface temperature 24-27 C, salinity 34.6-35.2 PSU, daily cycle plus noise); they are not fitted to a real instrument.
 
 ## Empirical difficulty
@@ -61,7 +90,13 @@ Per question: how many models answered correctly and the smallest model that did
 - A response without a parseable `Answer:` and `Confidence: X%` line is counted as unparseable and reported, not guessed.
 - Author difficulty labels (`difficulty_author`) were assigned by the question writer and are not validated.
 
+## Failures
+Every failure, its type and cause is logged in `failure_log.md` (format failures, truncation, bugs, key checks, platform problems). Add an entry whenever something fails.
+
 ## Known limitations
 - 98 questions is small. Per-topic results are noisy.
+- Llama states only 80% or 90% confidence, so calibration bins are sparse. Use gap, Brier score and AUROC.
+- Study 2 uses synthetic data not fitted to a real instrument. Real clean data is still needed.
+- Eleven open-response questions are not yet graded.
 - Chance level is 50% for true/false and 25% for multiple choice.
 - Do not commit VM usernames, IP addresses or passwords.
