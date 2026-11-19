@@ -1,0 +1,5 @@
+# Mentor's "same size, different Llama version" set (added 2026-11-18). Run Study 1 on each.
+# llama3.1:8b is already done. Old runs have no timing columns; new runs do.
+llama2:7b
+llama3:8b
+llama3.1:8b
