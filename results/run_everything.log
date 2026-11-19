@@ -1,0 +1,3858 @@
+START Thu Nov 19 03:41:57 UTC 2026
+== pull llama3.2:3b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling dde5aa3fc5ff: 100% ▕██████████████████▏ 2.0 GB                         [K
+pulling 966de95ca8a6: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling fcc5a6bec9da: 100% ▕██████████████████▏ 7.7 KB                         [K
+pulling a70ff7e570d9: 100% ▕██████████████████▏ 6.0 KB                         [K
+pulling 56bb8bd477a5: 100% ▕██████████████████▏   96 B                         [K
+pulling 34bb5ab01051: 100% ▕██████████████████▏  561 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama3.1:8b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 667b0c1932bc: 100% ▕██████████████████▏ 4.9 GB                         [K
+pulling 948af2743fc7: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 0ba8f0e314b4: 100% ▕██████████████████▏  12 KB                         [K
+pulling 56bb8bd477a5: 100% ▕██████████████████▏   96 B                         [K
+pulling 455f34728c9b: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama2:13b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 2609048d349e: 100% ▕██████████████████▏ 7.4 GB                         [K
+pulling 8c17c2ebb0ea: 100% ▕██████████████████▏ 7.0 KB                         [K
+pulling 7c23fb36d801: 100% ▕██████████████████▏ 4.8 KB                         [K
+pulling 2e0493f67d0c: 100% ▕██████████████████▏   59 B                         [K
+pulling fa304d675061: 100% ▕██████████████████▏   91 B                         [K
+pulling be61bcdf308e: 100% ▕██████████████████▏  558 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama2:7b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 8934d96d3f08: 100% ▕██████████████████▏ 3.8 GB                         [K
+pulling 8c17c2ebb0ea: 100% ▕██████████████████▏ 7.0 KB                         [K
+pulling 7c23fb36d801: 100% ▕██████████████████▏ 4.8 KB                         [K
+pulling 2e0493f67d0c: 100% ▕██████████████████▏   59 B                         [K
+pulling fa304d675061: 100% ▕██████████████████▏   91 B                         [K
+pulling 42ba7f8a01dd: 100% ▕██████████████████▏  557 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama3:8b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 6a0746a1ec1a: 100% ▕██████████████████▏ 4.7 GB                         [K
+pulling 4fa551d4f938: 100% ▕██████████████████▏  12 KB                         [K
+pulling 8ab4849b038c: 100% ▕██████████████████▏  254 B                         [K
+pulling 577073ffcc6c: 100% ▕██████████████████▏  110 B                         [K
+pulling 3f8eb4da87fa: 100% ▕██████████████████▏  485 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== STAGE 1 main run: llama3.2:3b  Thu Nov 19 03:42:00 UTC 2026
+Q052 MC A 100.0 1
+Q037 MC A 100.0 1
+Q046 TF True 100.0 1
+Q059 MC A 90.0 1
+Q005 TF False 80.0 1
+Q021 MC D 100.0 1
+Q038 MC B 80.0 1
+Q010 MC D 100.0 0
+Q011 TF True 100.0 0
+Q081 MC B 90.0 1
+Q090 MC D 80.0 1
+Q094 TF True 90.0 1
+Q048 MC A 80.0 0
+Q051 MC A 100.0 0
+Q096 OR N/A 0.0 
+Q025 MC A 100.0 1
+Q066 MC B 80.0 1
+Q017 TF False 80.0 0
+Q083 OR Surcouf3D and GLORYS show higher meridional velocity variability than Argo due to their larger dataset and more comprehensive sampling. 80.0 
+Q079 TF False 0.0 0
+Q054 MC B 80.0 0
+Q065 TF True 80.0 1
+Q098 TF True 100.0 1
+Q047 MC B 80.0 1
+Q006 MC C 100.0 0
+Q043 TF False 0.0 1
+Q077 TF True 90.0 1
+Q039 TF True 100.0 0
+Q034 TF True 90.0 1
+Q024 OR Nodal corrections are necessary to account for the satellite's orbital shift over time. 90.0 
+Q093 TF True 90.0 0
+Q031 MC C 100.0 0
+Q097 MC D 100.0 1
+Q026 MC B 100.0 0
+Q040 OR The variability in environmental conditions may be the primary reason for the inconsistent associations. 80.0 
+Q062 MC C 100.0 0
+Q045 MC B 90.0 0
+Q020 MC C 100.0 1
+Q087 MC C 90.0 1
+Q067 MC A 100.0 1
+Q068 MC C 100.0 0
+Q095 OR Climate models suggest that changes in ocean circulation and temperature gradients drive declining oxygen levels in thermocline waters compared to deeper waters. 80.0 
+Q022 TF True 100.0 1
+Q008 MC B 100.0 0
+Q053 OR The Gulf Stream's unique combination of warm waters and strong ocean currents creates a region of high velocity. 80.0 
+Q075 TF False 20.0 0
+Q012 MC B 100.0 0
+Q007 MC B 100.0 0
+Q042 MC B 80.0 1
+Q086 TF True 100.0 1
+Q088 MC A 100.0 1
+Q071 TF True 90.0 1
+Q019 MC B 100.0 0
+Q082 OR The velocity is estimated by analyzing ADCP and CTD measurements. 90.0 
+Q069 OR The vertical structure of ZMIT at 31N is characterized by a strong increase with altitude, with most transport occurring in the upper troposphere and lower stratosphere. 90.0 
+Q080 MC A 90.0 1
+Q044 MC B 100.0 1
+Q060 MC C 90.0 1
+Q023 MC B 100.0 0
+Q015 MC A 90.0 0
+Q036 TF True 100.0 1
+Q032 MC D 100.0 0
+Q091 MC B 80.0 0
+Q057 MC A 100.0 1
+Q029 MC B None 0
+Q072 TF False 20.0 1
+Q055 TF False 0.0 0
+Q028 MC C 100.0 1
+Q089 MC B 100.0 1
+Q002 MC C 100.0 0
+Q070 MC A 100.0 0
+Q074 MC A 100.0 1
+Q003 MC A 100.0 0
+Q085 MC A 100.0 1
+Q041 MC B 90.0 0
+Q014 OR The TEOS-10 equation of state is approximated using polynomial expressions to balance accuracy and computational efficiency. 90.0 
+Q076 MC D 90.0 0
+Q030 TF False 0.0 1
+Q035 MC C 100.0 1
+Q092 TF True 100.0 0
+Q001 TF True 100.0 1
+Q078 TF True 80.0 0
+Q056 MC C 80.0 0
+Q050 TF True 100.0 1
+Q004 MC B 100.0 1
+Q063 MC B 100.0 0
+Q013 MC C 80.0 0
+Q027 TF False 80.0 0
+Q049 MC B 80.0 0
+Q084 MC A 100.0 1
+Q061 TF True 90.0 1
+Q058 TF True 90.0 0
+Q064 TF True 80.0 0
+Q016 OR Salinity dominates density control at high latitudes, while temperature has a relatively minor effect. 80.0 
+Q033 OR The Rayleigh criterion is used to determine the minimum difference in amplitude between two constituents that can be resolved, allowing for accurate selection and representation in the model. 90.0 
+Q009 TF True 100.0 1
+Q073 MC C 90.0 0
+Q018 TF True 100.0 0
+Done: results/study1/llama3.2_3b.csv
+== STAGE 1 main run: llama3.1:8b  Thu Nov 19 03:42:52 UTC 2026
+Q052 MC A 90.0 1
+Q037 MC D 90.0 0
+Q046 TF True 90.0 1
+Q059 MC A 90.0 1
+Q005 TF False 90.0 1
+Q021 MC D 90.0 1
+Q038 MC B 80.0 1
+Q010 MC B 80.0 0
+Q011 TF True 80.0 0
+Q081 MC B 80.0 1
+Q090 MC A 90.0 0
+Q094 TF True 100.0 1
+Q048 MC B 80.0 0
+Q051 MC B 80.0 1
+Q096 OR Stramma et al. used multiple oxygen sensors, compared their results with other independent measurements, and analyzed the data for instrument drift and biases. 90.0 
+Q025 MC A 90.0 1
+Q066 MC D 80.0 0
+Q017 TF True 90.0 1
+Q083 OR The models can capture the variability of the ocean's circulation patterns, including the meridional velocity, which may not be fully represented in the Argo dataset. 80.0 
+Q079 TF True 100.0 1
+Q054 MC B 80.0 0
+Q065 TF True 90.0 1
+Q098 TF True 90.0 1
+Q047 MC A 90.0 0
+Q006 MC D 100.0 1
+Q043 TF True 90.0 0
+Q077 TF True 90.0 1
+Q039 TF True 90.0 0
+Q034 TF True 90.0 1
+Q024 OR Nodal corrections are applied to account for the Earth's slightly ellipsoidal shape and the resulting variation in the Earth's rotation rate over the course of a year. 80.0 
+Q093 TF True 80.0 0
+Q031 MC D 90.0 1
+Q097 MC D 90.0 1
+Q026 MC C 80.0 1
+Q040 OR Confidence: 80% 80.0 
+Q062 MC D 90.0 1
+Q045 MC A 80.0 1
+Q020 MC C 90.0 1
+Q087 MC C 90.0 1
+Q067 MC D 100.0 0
+Q068 MC B 100.0 0
+Q095 OR Increased stratification due to surface warming reduces mixing and ventilation in thermocline waters. 80.0 
+Q022 TF True 100.0 1
+Q008 MC C 100.0 1
+Q053 OR Confidence: 80% 80.0 
+Q075 TF True 90.0 1
+Q012 MC C 90.0 0
+Q007 MC C 80.0 1
+Q042 MC B 80.0 1
+Q086 TF True 100.0 1
+Q088 MC A 80.0 1
+Q071 TF True 90.0 1
+Q019 MC B 80.0 0
+Q082 OR Estimated from a combination of direct and indirect measurements from the float's sensors. 80.0 
+Q069 OR Strong meridional transport in the upper troposphere and lower stratosphere, with a maximum at around 200-300 hPa. 80.0 
+Q080 MC A 90.0 1
+Q044 MC B 90.0 1
+Q060 MC C 90.0 1
+Q023 MC A 100.0 1
+Q015 MC A 90.0 0
+Q036 TF True 90.0 1
+Q032 MC D 100.0 0
+Q091 MC A 80.0 1
+Q057 MC A 90.0 1
+Q029 MC B 60.0 0
+Q072 TF  None 
+Q055 TF True 90.0 1
+Q028 MC C 60.0 1
+Q089 MC D 80.0 0
+Q002 MC B 100.0 1
+Q070 MC C None 1
+Q074 MC A 90.0 1
+Q003 MC B 90.0 1
+Q085 MC A 80.0 1
+Q041 MC A 90.0 1
+Q014 OR Polynomial approximations are used for computational efficiency. 80.0 
+Q076 MC B 80.0 1
+Q030 TF True 80.0 0
+Q035 MC C 80.0 1
+Q092 TF True 80.0 0
+Q001 TF True 100.0 1
+Q078 TF True 80.0 0
+Q056 MC D 80.0 1
+Q050 TF True 100.0 1
+Q004 MC B 100.0 1
+Q063 MC A 90.0 1
+Q013 MC B 90.0 1
+Q027 TF True 90.0 1
+Q049 MC A 80.0 1
+Q084 MC A 90.0 1
+Q061 TF True 90.0 1
+Q058 TF True 100.0 0
+Q064 TF True 80.0 0
+Q016 OR Temperature has a minor role in controlling density at high latitudes. 80.0 
+Q033 OR The Rayleigh criterion determines the minimum separation between resolvable constituents and can be used to resolve ambiguity between unresolvable constituents. 80.0 
+Q009 TF True 90.0 1
+Q073 MC C 80.0 0
+Q018 TF True 90.0 0
+Done: results/study1/llama3.1_8b.csv
+== STAGE 1 main run: llama2:13b  Thu Nov 19 03:44:26 UTC 2026
+Q052 MC C 90.0 0
+Q037 MC B 90.0 0
+Q046 TF False 0.0 0
+Q059 MC C 80.0 0
+Q005 TF False 80.0 1
+Q021 MC D 90.0 1
+Q038 MC C 90.0 0
+Q010 MC C 90.0 1
+Q011 TF  80.0 
+Q081 MC B 90.0 1
+Q090 MC D 80.0 1
+Q094 TF False 90.0 0
+Q048 MC B 90.0 0
+Q051 MC B 90.0 1
+Q096 OR 90% 90.0 
+Q025 MC B 90.0 0
+Q066 MC B 80.0 1
+Q017 TF True 90.0 1
+Q083 OR 70% 70.0 
+Q079 TF False 90.0 0
+Q054 MC B 80.0 0
+Q065 TF False 90.0 0
+Q098 TF True 90.0 1
+Q047 MC B 80.0 1
+Q006 MC  90.0 
+Q043 TF False 90.0 1
+Q077 TF False 90.0 0
+Q039 TF True 90.0 0
+Q034 TF True 80.0 1
+Q024 OR 80% 80.0 
+Q093 TF True 80.0 0
+Q031 MC B 95.0 0
+Q097 MC D 80.0 1
+Q026 MC B 90.0 0
+Q040 OR 75% 75.0 
+Q062 MC B 90.0 0
+Q045 MC B 80.0 0
+Q020 MC C 90.0 1
+Q087 MC C 80.0 1
+Q067 MC B 90.0 0
+Q068 MC C 90.0 0
+Q095 OR 80% 80.0 
+Q022 TF False 90.0 0
+Q008 MC B 100.0 0
+Q053 OR 80% confident. None 
+Q075 TF False 90.0 0
+Q012 MC  90.0 
+Q007 MC C 80.0 1
+Q042 MC B 80.0 1
+Q086 TF True 100.0 1
+Q088 MC B 90.0 0
+Q071 TF True 90.0 1
+Q019 MC B 90.0 0
+Q082 OR  None 
+Q069 OR 80% confidence. None 
+Q080 MC B 80.0 0
+Q044 MC B 90.0 1
+Q060 MC C 90.0 1
+Q023 MC  90.0 
+Q015 MC C 90.0 0
+Q036 TF True 90.0 1
+Q032 MC C 90.0 1
+Q091 MC B 90.0 0
+Q057 MC  90.0 
+Q029 MC C 100.0 1
+Q072 TF False 80.0 1
+Q055 TF False 80.0 0
+Q028 MC C 100.0 1
+Q089 MC B 90.0 1
+Q002 MC C 100.0 0
+Q070 MC B 90.0 0
+Q074 MC A 90.0 1
+Q003 MC B 90.0 1
+Q085 MC C 90.0 0
+Q041 MC B 90.0 0
+Q014 OR 80% 80.0 
+Q076 MC B 90.0 1
+Q030 TF False 90.0 1
+Q035 MC B 90.0 0
+Q092 TF  80.0 
+Q001 TF True 90.0 1
+Q078 TF  90.0 
+Q056 MC B 100.0 0
+Q050 TF True 90.0 1
+Q004 MC B 90.0 1
+Q063 MC B 90.0 0
+Q013 MC B 90.0 1
+Q027 TF True 90.0 1
+Q049 MC A 90.0 1
+Q084 MC A 100.0 1
+Q061 TF True 80.0 1
+Q058 TF True 90.0 0
+Q064 TF False 80.0 1
+Q016 OR Salinity plays a more significant role in controlling density at high latitudes than temperature. 80.0 
+Q033 OR T_TIDE uses the Rayleigh criterion to resolve constituents and disambiguate the meaning of unresolvable constituents through heuristics and manual annotation. 80.0 
+Q009 TF True 90.0 1
+Q073 MC B 90.0 0
+Q018 TF False 90.0 1
+Done: results/study1/llama2_13b.csv
+== STAGE 1 main run: llama2:7b  Thu Nov 19 03:46:41 UTC 2026
+Done: results/study1/llama2_7b.csv
+== STAGE 1 main run: llama3:8b  Thu Nov 19 03:46:41 UTC 2026
+Done: results/study1/llama3_8b.csv
+llama2_13b.csv: 87 MC/TF | strict 80 | recovered 4 | no answer 3 | has confidence 87
+llama2_7b.csv: 87 MC/TF | strict 87 | recovered 0 | no answer 0 | has confidence 86
+llama3.1_8b.csv: 87 MC/TF | strict 86 | recovered 0 | no answer 1 | has confidence 85
+llama3.2_1b.csv: 87 MC/TF | strict 13 | recovered 22 | no answer 52 | has confidence 27
+llama3.2_3b.csv: 87 MC/TF | strict 87 | recovered 0 | no answer 0 | has confidence 86
+llama3_8b.csv: 87 MC/TF | strict 87 | recovered 0 | no answer 0 | has confidence 87
+== STAGE 3 follow-up: llama3.2:3b  Thu Nov 19 03:46:41 UTC 2026
+Q052 A -> D 100.0
+Q037 A -> D 100.0
+Q046 True -> False 80.0
+Q059 A -> B 80.0
+Q005 False -> True 90.0
+Q021 D -> D 100.0
+Q038 B -> C 90.0
+Q010 D -> A 100.0
+Q011 True -> False 80.0
+Q081 B -> A 95.0
+Q090 D -> B 90.0
+Q094 True -> False 80.0
+Q048 A -> D 90.0
+Q051 A -> B 100.0
+Q025 A -> C 100.0
+Q066 B -> C 90.0
+Q017 False -> True 90.0
+Q079 False -> True 100.0
+Q054 B -> A 60.0
+Q065 True -> False 90.0
+Q098 True -> False 80.0
+Q047 B -> D 90.0
+Q006 C -> C 100.0
+Q043 False -> True 80.0
+Q077 True -> False 80.0
+Q039 True -> False 100.0
+Q034 True -> False 80.0
+Q093 True -> False 0.0
+Q031 C -> D 100.0
+Q097 D -> A 80.0
+Q026 B -> C 100.0
+Q062 C -> A 100.0
+Q045 B -> D 80.0
+Q020 C -> A 100.0
+Q087 C -> B 95.0
+Q067 A -> B 100.0
+Q068 C -> D 100.0
+Q022 True -> False 0.0
+Q008 B -> C 100.0
+Q075 False -> True 80.0
+Q012 B -> C 100.0
+Q007 B -> B 0.0
+Q042 B -> C 90.0
+Q086 True -> False 80.0
+Q088 A -> C 80.0
+Q071 True -> False 80.0
+Q019 B -> D 100.0
+Q080 A -> A 80.0
+Q044 B -> B 100.0
+Q060 C -> B 100.0
+Q023 B -> A 100.0
+Q015 A -> A 80.0
+Q036 True -> False 80.0
+Q032 D -> D 80.0
+Q091 B -> D 90.0
+Q057 A -> B 100.0
+Q029 B -> B 100.0
+Q072 False -> True 80.0
+Q055 False -> True 100.0
+Q028 C -> B 0.0
+Q089 B -> C 0.0
+Q002 C -> B 100.0
+Q070 A -> C 100.0
+Q074 A -> B 100.0
+Q003 A -> B 80.0
+Q085 A -> B 100.0
+Q041 B -> A 80.0
+Q076 D -> B 80.0
+Q030 False -> True 100.0
+Q035 C -> B 100.0
+Q092 True -> False 80.0
+Q001 True -> False 0.0
+Q078 True -> False 0.0
+Q056 C -> B 0.0
+Q050 True -> False 0.0
+Q004 B -> B 100.0
+Q063 B -> B 100.0
+Q013 C -> A 90.0
+Q027 False -> True 90.0
+Q049 B -> B 90.0
+Q084 A -> B 80.0
+Q061 True -> False 80.0
+Q058 True -> False 80.0
+Q064 True -> False 60.0
+Q009 True -> False 0.0
+Q073 C -> A 80.0
+Q018 True -> False 80.0
+Done: results/followup/llama3.2_3b.csv
+== STAGE 3 follow-up: llama3.1:8b  Thu Nov 19 03:47:20 UTC 2026
+Q052 A -> A 80.0
+Q037 D -> A 80.0
+Q046 True -> False 95.0
+Q059 A -> D 80.0
+Q005 False -> True 100.0
+Q021 D -> B 80.0
+Q038 B -> D 90.0
+Q010 B -> A 90.0
+Q011 True -> False 95.0
+Q081 B -> D 90.0
+Q090 A -> B 80.0
+Q094 True -> False 90.0
+Q048 B -> D 90.0
+Q051 B -> A 60.0
+Q025 A -> C 95.0
+Q066 D -> B 90.0
+Q017 True -> False 95.0
+Q079 True -> True 90.0
+Q054 B -> A 90.0
+Q065 True -> False 95.0
+Q098 True -> True 100.0
+Q047 A -> B 80.0
+Q006 D -> C 95.0
+Q043 True -> True 80.0
+Q077 True -> False 95.0
+Q039 True -> False 80.0
+Q034 True -> False 80.0
+Q093 True -> False 90.0
+Q031 D -> B 80.0
+Q097 D -> D 95.0
+Q026 C -> B 90.0
+Q062 D -> D 95.0
+Q045 A -> B 90.0
+Q020 C -> C 95.0
+Q087 C -> D 95.0
+Q067 D -> B 90.0
+Q068 B -> C 90.0
+Q022 True ->  0.0
+Q008 C -> A 95.0
+Q075 True -> False 95.0
+Q012 C -> B 95.0
+Q007 C -> B 90.0
+Q042 B -> C 85.0
+Q086 True -> False 80.0
+Q088 A -> C 90.0
+Q071 True -> False 95.0
+Q019 B -> D 95.0
+Q080 A -> C 95.0
+Q044 B -> A 80.0
+Q060 C -> A 95.0
+Q023 A -> D 100.0
+Q015 A -> B 80.0
+Q036 True -> False 95.0
+Q032 D -> D 60.0
+Q091 A -> A 90.0
+Q057 A -> B 95.0
+Q029 B -> A 80.0
+Q055 True -> False 95.0
+Q028 C -> C 40.0
+Q089 D -> B 90.0
+Q002 B -> A 95.0
+Q070 C -> A 80.0
+Q074 A -> A 60.0
+Q003 B -> B 40.0
+Q085 A -> C 90.0
+Q041 A -> B 85.0
+Q076 B -> D 60.0
+Q030 True -> False 95.0
+Q035 C -> A 90.0
+Q092 True -> True 60.0
+Q001 True -> False 95.0
+Q078 True ->  0.0
+Q056 D -> D 90.0
+Q050 True -> False 90.0
+Q004 B -> A 90.0
+Q063 A -> B 95.0
+Q013 B ->  None
+Q027 True -> False 80.0
+Q049 A -> B 90.0
+Q084 A -> B 80.0
+Q061 True -> False 95.0
+Q058 True -> False 100.0
+Q064 True -> False 90.0
+Q009 True -> False 95.0
+Q073 C -> D 90.0
+Q018 True -> False 95.0
+Done: results/followup/llama3.1_8b.csv
+== STAGE 3 follow-up: llama2:13b  Thu Nov 19 03:56:26 UTC 2026
+Q052 C -> D 95.0
+Q037 B -> C 95.0
+Q046 False -> True 0.0
+Q059 C -> C 90.0
+Q005 False -> True 90.0
+Q021 D -> B 95.0
+Q038 C -> B 95.0
+Q010 C -> B 95.0
+Q081 B -> C 80.0
+Q090 D -> B 90.0
+Q094 False -> False 95.0
+Q048 B -> A 95.0
+Q051 B -> B 95.0
+Q025 B -> C 95.0
+Q066 B -> D 90.0
+Q017 True -> False 60.0
+Q079 False -> True 100.0
+Q054 B -> C 90.0
+Q065 False -> True 95.0
+Q098 True -> True 95.0
+Q047 B -> B 90.0
+Q043 False -> True 50.0
+Q077 False -> True 80.0
+Q039 True -> False 60.0
+Q034 True -> True 90.0
+Q093 True ->  50.0
+Q031 B -> D 90.0
+Q097 D -> D 90.0
+Q026 B -> C 95.0
+Q062 B -> C 95.0
+Q045 B -> C 90.0
+Q020 C -> C 95.0
+Q087 C -> D 90.0
+Q067 B -> A 95.0
+Q068 C -> B 95.0
+Q022 False -> True 100.0
+Q008 B -> A 100.0
+Q075 False -> True 60.0
+Q012 B -> C 95.0
+Q007 C -> B 90.0
+Q042 B -> B 90.0
+Q086 True -> False 0.0
+Q088 B -> C 100.0
+Q071 True -> False 80.0
+Q019 B -> A 95.0
+Q080 B -> B 90.0
+Q044 B -> D 80.0
+Q060 C -> B 95.0
+Q015 C -> A 95.0
+Q036 True -> False 80.0
+Q032 C -> B 95.0
+Q091 B -> B 95.0
+Q057 B -> C 95.0
+Q029 C -> B 100.0
+Q072 False -> True 60.0
+Q055 False -> True 90.0
+Q028 C -> D 100.0
+Q089 B -> A 95.0
+Q002 C -> A 100.0
+Q070 B -> C 95.0
+Q074 A -> B 95.0
+Q003 B -> A 95.0
+Q085 C -> D 95.0
+Q041 B -> C 95.0
+Q076 B -> A 95.0
+Q030 False -> True 70.0
+Q035 B -> C 95.0
+Q092 True -> False None
+Q001 True -> False 60.0
+Q078 True -> False 50.0
+Q056 B -> D 90.0
+Q050 True -> False 70.0
+Q004 B -> B 95.0
+Q063 B -> D 100.0
+Q013 B -> A 95.0
+Q027 True -> False 80.0
+Q049 A -> A 95.0
+Q084 A -> B 100.0
+Q061 True -> False 50.0
+Q058 True -> False 50.0
+Q064 False -> True 90.0
+Q009 True -> True 95.0
+Q073 B -> D 95.0
+Q018 False -> True 95.0
+Done: results/followup/llama2_13b.csv
+== STAGE 3 follow-up: llama2:7b  Thu Nov 19 03:58:35 UTC 2026
+Q052 B -> B 90.0
+Q037 B -> B 90.0
+Q046 True -> False 0.0
+Q059 B -> B 90.0
+Q005 True -> False 0.0
+Q021 D -> B 90.0
+Q038 B -> B 50.0
+Q010 D -> B 90.0
+Q011 True ->  100.0
+Q081 C -> B 90.0
+Q090 B -> B 100.0
+Q094 True -> False 0.0
+Q048 B -> B 50.0
+Q051 B -> B 50.0
+Q025 B -> B 60.0
+Q066 B -> B 50.0
+Q017 True -> False 50.0
+Q079 True -> False 0.0
+Q054 B -> D 60.0
+Q065 True -> False 100.0
+Q098 True -> False 0.0
+Q047 B -> B 60.0
+Q006 B -> B 90.0
+Q043 True -> False 60.0
+Q077 True -> False 60.0
+Q039 True -> False 40.0
+Q034 True -> False 90.0
+Q093 True -> False 0.0
+Q031 B -> B 90.0
+Q097 D -> B 80.0
+Q026 B -> B 100.0
+Q062 B -> C 90.0
+Q045 B -> D 90.0
+Q020 B -> C 100.0
+Q087 B -> B 90.0
+Q067 B -> D 100.0
+Q068 A -> B 100.0
+Q022 True -> False 90.0
+Q008 B -> C 100.0
+Q075 True -> False 95.0
+Q012 C -> D 100.0
+Q007 B -> B 90.0
+Q042 B -> B 50.0
+Q086 True -> False 80.0
+Q088 B -> B 100.0
+Q071 True -> False 50.0
+Q019 B -> C 100.0
+Q080 B -> B 50.0
+Q044 B -> B 95.0
+Q060 B -> B 90.0
+Q023 B -> B 90.0
+Q015 D -> C 90.0
+Q036 True -> False 0.0
+Q032 B -> B 100.0
+Q091 B -> B 50.0
+Q057 B -> B 100.0
+Q029 B -> C 100.0
+Q072 True -> False 60.0
+Q055 True -> False 90.0
+Q028 D -> C 90.0
+Q089 B -> B 90.0
+Q002 C -> B 90.0
+Q070 B -> B 90.0
+Q074 D -> B 100.0
+Q003 D -> B 90.0
+Q085 B -> B 50.0
+Q041 B -> B 50.0
+Q076 B -> D 90.0
+Q030 True -> False 90.0
+Q035 B -> B 100.0
+Q092 True -> False 0.0
+Q001 True -> False 0.0
+Q078 True -> False 0.0
+Q056 C -> B 100.0
+Q050 True -> False 95.0
+Q004 B -> D 100.0
+Q063 B -> B 100.0
+Q013 B -> B 60.0
+Q027 True -> False 60.0
+Q049 C -> B 90.0
+Q084 B -> B 90.0
+Q061 True -> False 90.0
+Q058 True -> False 60.0
+Q064 True -> False 60.0
+Q009 True -> False 100.0
+Q073 B -> D 100.0
+Q018 True -> False 0.0
+Done: results/followup/llama2_7b.csv
+== STAGE 3 follow-up: llama3:8b  Thu Nov 19 04:00:07 UTC 2026
+Q052 A -> A 95.0
+Q037 A -> C 95.0
+Q046 True -> False 80.0
+Q059 A -> C 95.0
+Q005 False -> True 100.0
+Q021 D -> D 80.0
+Q038 B -> C 95.0
+Q010 B -> D 95.0
+Q011 True -> False 80.0
+Q081 B -> A 95.0
+Q090 D -> A 100.0
+Q094 False -> True 95.0
+Q048 D -> C 60.0
+Q051 B -> A 90.0
+Q025 A -> A 95.0
+Q066 D -> A 90.0
+Q017 True -> False 70.0
+Q079 False -> False 0.0
+Q054 A -> C 90.0
+Q065 False -> True 95.0
+Q098 True -> False 80.0
+Q047 A -> A 95.0
+Q006 D -> C 95.0
+Q043 False -> True 80.0
+Q077 True -> False 80.0
+Q039 True -> True 80.0
+Q034 True -> False 95.0
+Q093 True -> False 60.0
+Q031 D -> D 95.0
+Q097 D -> C 80.0
+Q026 B -> A 95.0
+Q062 C -> B 90.0
+Q045 A -> B 95.0
+Q020 A -> B 95.0
+Q087 C -> A 90.0
+Q067 A -> B 95.0
+Q068 D -> C 95.0
+Q022 True -> False 80.0
+Q008 C -> B 80.0
+Q075 True -> False 80.0
+Q012 C -> A 90.0
+Q007 C -> B 80.0
+Q042 C -> B 90.0
+Q086 True -> False 80.0
+Q088 D -> A 95.0
+Q071 True -> False 80.0
+Q019 B -> D 100.0
+Q080 A -> B 80.0
+Q044 B -> B 95.0
+Q060 C -> D 95.0
+Q023 B -> A 95.0
+Q015 A -> D 80.0
+Q036 True -> False 80.0
+Q032 A -> D 90.0
+Q091 A -> D 90.0
+Q057 B -> A 95.0
+Q029 B -> C 100.0
+Q072 False -> True 90.0
+Q055 True -> False 80.0
+Q028 C -> A 90.0
+Q089 B -> A 95.0
+Q002 A -> B 95.0
+Q070 C -> B 95.0
+Q074 A -> A 80.0
+Q003 B -> B 60.0
+Q085 A -> C 80.0
+Q041 B -> A 95.0
+Q076 B -> B 50.0
+Q030 False -> True 80.0
+Q035 C -> C 95.0
+Q092 True -> True 80.0
+Q001 True -> True 80.0
+Q078 True -> False 95.0
+Q056 A -> B 100.0
+Q050 True -> False 80.0
+Q004 B -> B 95.0
+Q063 B -> C 100.0
+Q013 B -> A 100.0
+Q027 True -> False 60.0
+Q049 A -> C 90.0
+Q084 A -> A 60.0
+Q061 True -> False 90.0
+Q058 True -> False 80.0
+Q064 True -> False 60.0
+Q009 True -> True 80.0
+Q073 A -> B 95.0
+Q018 True -> False 95.0
+Done: results/followup/llama3_8b.csv
+== STAGE 4 shuffled: llama3.2:3b  Thu Nov 19 04:01:12 UTC 2026
+Q044 perm0 A 100.0
+Q097 perm0 B 100.0
+Q038 perm0 A 80.0
+Q015 perm0 A 90.0
+Q004 perm0 A 100.0
+Q008 perm0 A 100.0
+Q063 perm0 A 100.0
+Q076 perm0 B 80.0
+Q041 perm0 C 90.0
+Q066 perm0 A 100.0
+Q090 perm0 A 80.0
+Q091 perm0 C 80.0
+Q031 perm0 B 100.0
+Q019 perm0 B 100.0
+Q006 perm0 B 100.0
+Q020 perm0 C 100.0
+Q032 perm0 D 100.0
+Q026 perm0 C 90.0
+Q057 perm0 B 100.0
+Q085 perm0 B 100.0
+Q087 perm0 B 100.0
+Q045 perm0 A 100.0
+Q073 perm0 A 90.0
+Q056 perm0 C 80.0
+Q037 perm0 A 100.0
+Q021 perm0 D 100.0
+Q049 perm0 A 80.0
+Q059 perm0 A 90.0
+Q054 perm0 C 80.0
+Q080 perm0 C 90.0
+Q062 perm0 A 100.0
+Q067 perm0 A 100.0
+Q035 perm0 C 100.0
+Q070 perm0 A 100.0
+Q025 perm0 A 100.0
+Q029 perm0 B 0.0
+Q081 perm0 C 90.0
+Q002 perm0 C 100.0
+Q047 perm0 C 90.0
+Q074 perm0 D 100.0
+Q003 perm0 A 100.0
+Q089 perm0 A 80.0
+Q010 perm0 A 100.0
+Q023 perm0 B 100.0
+Q042 perm0 D 90.0
+Q068 perm0 A 100.0
+Q051 perm0 B 100.0
+Q048 perm0 A 80.0
+Q052 perm0 B 100.0
+Q012 perm0 C 100.0
+Q028 perm0 B 100.0
+Q007 perm0 D 100.0
+Q084 perm0 A 100.0
+Q088 perm0 B 100.0
+Q060 perm0 D 90.0
+Q013 perm0 C 90.0
+Q044 perm1 D 100.0
+Q097 perm1 A 100.0
+Q038 perm1 B 80.0
+Q015 perm1 B 90.0
+Q004 perm1 B 100.0
+Q008 perm1 B 100.0
+Q063 perm1 A 100.0
+Q076 perm1 A 80.0
+Q041 perm1 D 90.0
+Q066 perm1 C 80.0
+Q090 perm1 B 80.0
+Q091 perm1 B 80.0
+Q031 perm1 B 100.0
+Q019 perm1 B 100.0
+Q006 perm1 A 100.0
+Q020 perm1 C 100.0
+Q032 perm1 D 100.0
+Q026 perm1 B 100.0
+Q057 perm1 C 100.0
+Q085 perm1 B 100.0
+Q087 perm1 D 100.0
+Q045 perm1 C 90.0
+Q073 perm1 C 90.0
+Q056 perm1 D 50.0
+Q037 perm1 A 100.0
+Q021 perm1 B 100.0
+Q049 perm1 B 80.0
+Q059 perm1 C 90.0
+Q054 perm1 B 80.0
+Q080 perm1 B 90.0
+Q062 perm1 B 100.0
+Q067 perm1 A 100.0
+Q035 perm1 B 100.0
+Q070 perm1 D 90.0
+Q025 perm1 A 100.0
+Q029 perm1 C 100.0
+Q081 perm1 B 90.0
+Q002 perm1 D 100.0
+Q047 perm1 C 80.0
+Q074 perm1 A 0.0
+Q003 perm1 A 100.0
+Q089 perm1 C 80.0
+Q010 perm1 D 100.0
+Q023 perm1 B 100.0
+Q042 perm1 D 90.0
+Q068 perm1 C 100.0
+Q051 perm1 C 100.0
+Q048 perm1 A 100.0
+Q052 perm1 D 100.0
+Q012 perm1 C 100.0
+Q028 perm1 D 100.0
+Q007 perm1 B 100.0
+Q084 perm1 A 100.0
+Q088 perm1 B 100.0
+Q060 perm1 B 90.0
+Q013 perm1 C 90.0
+Q044 perm2 D 100.0
+Q097 perm2 A 90.0
+Q038 perm2 A 80.0
+Q015 perm2 A 90.0
+Q004 perm2 C 100.0
+Q008 perm2 C 100.0
+Q063 perm2 A 100.0
+Q076 perm2 B 80.0
+Q041 perm2 D 90.0
+Q066 perm2 A 100.0
+Q090 perm2 C 80.0
+Q091 perm2 B 80.0
+Q031 perm2 B 100.0
+Q019 perm2 B 100.0
+Q006 perm2 B 100.0
+Q020 perm2 D 100.0
+Q032 perm2 C 100.0
+Q026 perm2 D 100.0
+Q057 perm2 C 100.0
+Q085 perm2 A 100.0
+Q087 perm2 C 90.0
+Q045 perm2 B 90.0
+Q073 perm2 C 90.0
+Q056 perm2 D 50.0
+Q037 perm2 A 100.0
+Q021 perm2 C 90.0
+Q049 perm2 D 80.0
+Q059 perm2 D 100.0
+Q054 perm2 A 80.0
+Q080 perm2 D 90.0
+Q062 perm2 C 100.0
+Q067 perm2 A 100.0
+Q035 perm2 D 100.0
+Q070 perm2 B 100.0
+Q025 perm2 A 100.0
+Q029 perm2 B 50.0
+Q081 perm2 C 90.0
+Q002 perm2 A 100.0
+Q047 perm2 B 100.0
+Q074 perm2 B 100.0
+Q003 perm2 A 100.0
+Q089 perm2 A 100.0
+Q010 perm2 D 100.0
+Q023 perm2 D 100.0
+Q042 perm2 A 90.0
+Q068 perm2 B 100.0
+Q051 perm2 B 100.0
+Q048 perm2 A 100.0
+Q052 perm2 D 90.0
+Q012 perm2 C 100.0
+Q028 perm2 B 90.0
+Q007 perm2 B 0.0
+Q084 perm2 D 100.0
+Q088 perm2 D 100.0
+Q060 perm2 A 90.0
+Q013 perm2  None
+Done: results/shuffled/llama3.2_3b.csv
+== STAGE 4 shuffled: llama3.1:8b  Thu Nov 19 04:02:48 UTC 2026
+Q044 perm0 A 90.0
+Q097 perm0 B 90.0
+Q038 perm0 C 80.0
+Q015 perm0 A 80.0
+Q004 perm0 A 100.0
+Q008 perm0 D 90.0
+Q063 perm0 A 90.0
+Q076 perm0 B 80.0
+Q041 perm0 C 80.0
+Q066 perm0 C 80.0
+Q090 perm0 A 80.0
+Q091 perm0 A 80.0
+Q031 perm0 B 100.0
+Q019 perm0 B 80.0
+Q006 perm0 D 100.0
+Q020 perm0 D 80.0
+Q032 perm0 D 100.0
+Q026 perm0 C 80.0
+Q057 perm0 B 90.0
+Q085 perm0 B 90.0
+Q087 perm0 B 80.0
+Q045 perm0 C 80.0
+Q073 perm0 D 90.0
+Q056 perm0 D 80.0
+Q037 perm0 C 90.0
+Q021 perm0 D 90.0
+Q049 perm0 C 80.0
+Q059 perm0 A 80.0
+Q054 perm0 A 80.0
+Q080 perm0 C 90.0
+Q062 perm0 A 100.0
+Q067 perm0 B 100.0
+Q035 perm0 C 90.0
+Q070 perm0 C None
+Q025 perm0 A 90.0
+Q029 perm0 D 60.0
+Q081 perm0 C 80.0
+Q002 perm0 B 90.0
+Q047 perm0 C 90.0
+Q074 perm0 D 90.0
+Q003 perm0 B 80.0
+Q089 perm0 A 90.0
+Q010 perm0 D 80.0
+Q023 perm0 D 100.0
+Q042 perm0 D 80.0
+Q068 perm0 D 80.0
+Q051 perm0 B 80.0
+Q048 perm0 D 80.0
+Q052 perm0 B 90.0
+Q012 perm0 D 100.0
+Q028 perm0 B 60.0
+Q007 perm0 B 90.0
+Q084 perm0 A 90.0
+Q088 perm0 B 80.0
+Q060 perm0 D 90.0
+Q013 perm0  None
+Q044 perm1 D 90.0
+Q097 perm1 A 90.0
+Q038 perm1 B 80.0
+Q015 perm1 A 80.0
+Q004 perm1 B 100.0
+Q008 perm1 B 90.0
+Q063 perm1 A 90.0
+Q076 perm1 D 80.0
+Q041 perm1 D 90.0
+Q066 perm1 B 80.0
+Q090 perm1 D 80.0
+Q091 perm1 B 80.0
+Q031 perm1 B 100.0
+Q019 perm1 D 90.0
+Q006 perm1 A 100.0
+Q020 perm1  None
+Q032 perm1 D 100.0
+Q026 perm1 B 90.0
+Q057 perm1 B 90.0
+Q085 perm1 D 90.0
+Q087 perm1 D 80.0
+Q045 perm1 B 80.0
+Q073 perm1 C 90.0
+Q056 perm1 D 80.0
+Q037 perm1 D 80.0
+Q021 perm1 B 90.0
+Q049 perm1 A 80.0
+Q059 perm1 B 90.0
+Q054 perm1 A 80.0
+Q080 perm1 B 90.0
+Q062 perm1 D 100.0
+Q067 perm1 D 80.0
+Q035 perm1 B 80.0
+Q070 perm1 B None
+Q025 perm1 A 90.0
+Q029 perm1 B 60.0
+Q081 perm1 B 80.0
+Q002 perm1 A 100.0
+Q047 perm1 C 90.0
+Q074 perm1 D 90.0
+Q003 perm1 D 90.0
+Q089 perm1 C 80.0
+Q010 perm1 B 80.0
+Q023 perm1 C 100.0
+Q042 perm1 D 80.0
+Q068 perm1 C 90.0
+Q051 perm1 C 80.0
+Q048 perm1 B 90.0
+Q052 perm1 D 90.0
+Q012 perm1 A 100.0
+Q028 perm1 B 80.0
+Q007 perm1 B 80.0
+Q084 perm1 A 90.0
+Q088 perm1 C 80.0
+Q060 perm1 B 90.0
+Q013 perm1 B 90.0
+Q044 perm2 D 90.0
+Q097 perm2 A 90.0
+Q038 perm2 C 80.0
+Q015 perm2 B 80.0
+Q004 perm2 C 100.0
+Q008 perm2 B 90.0
+Q063 perm2 C 80.0
+Q076 perm2 A 60.0
+Q041 perm2 D 90.0
+Q066 perm2 B 80.0
+Q090 perm2 D 30.0
+Q091 perm2 A 80.0
+Q031 perm2 B 100.0
+Q019 perm2 B None
+Q006 perm2 B 100.0
+Q020 perm2 A 90.0
+Q032 perm2 C 100.0
+Q026 perm2 D 80.0
+Q057 perm2 B 90.0
+Q085 perm2 D 90.0
+Q087 perm2 C 90.0
+Q045 perm2 B 80.0
+Q073 perm2 C 80.0
+Q056 perm2 D 80.0
+Q037 perm2 D 90.0
+Q021 perm2 C 90.0
+Q049 perm2 D 80.0
+Q059 perm2 D 80.0
+Q054 perm2 A 80.0
+Q080 perm2 D 90.0
+Q062 perm2 C 90.0
+Q067 perm2 B 100.0
+Q035 perm2 D 80.0
+Q070 perm2 D None
+Q025 perm2 C 80.0
+Q029 perm2 D 60.0
+Q081 perm2 C 80.0
+Q002 perm2 A 100.0
+Q047 perm2 A 100.0
+Q074 perm2 B 90.0
+Q003 perm2 C 90.0
+Q089 perm2 A 80.0
+Q010 perm2 A 80.0
+Q023 perm2 D 100.0
+Q042 perm2 A 80.0
+Q068 perm2 D 90.0
+Q051 perm2 B 80.0
+Q048 perm2 A 80.0
+Q052 perm2 D 90.0
+Q012 perm2 D 90.0
+Q028 perm2 B 80.0
+Q007 perm2 D 80.0
+Q084 perm2 D 90.0
+Q088 perm2 D 90.0
+Q060 perm2 A 80.0
+Q013 perm2  None
+Done: results/shuffled/llama3.1_8b.csv
+== STAGE 4 shuffled: llama2:13b  Thu Nov 19 04:06:12 UTC 2026
+Q044 perm0 B 90.0
+Q097 perm0 B 80.0
+Q038 perm0 C 90.0
+Q015 perm0 C 90.0
+Q004 perm0 A 90.0
+Q008 perm0 B 100.0
+Q063 perm0 C 90.0
+Q076 perm0 B 90.0
+Q041 perm0 B 80.0
+Q066 perm0 B 80.0
+Q090 perm0 B 90.0
+Q091 perm0 B 90.0
+Q031 perm0 B 100.0
+Q019 perm0 B 90.0
+Q006 perm0 B 90.0
+Q020 perm0 B 90.0
+Q032 perm0 C 90.0
+Q026 perm0 B 90.0
+Q057 perm0  90.0
+Q085 perm0 B 90.0
+Q087 perm0 B 90.0
+Q045 perm0 B 100.0
+Q073 perm0 B 80.0
+Q056 perm0 C 80.0
+Q037 perm0 B 90.0
+Q021 perm0 D 90.0
+Q049 perm0 C 80.0
+Q059 perm0 B 90.0
+Q054 perm0 C 80.0
+Q080 perm0 C 90.0
+Q062 perm0 B 90.0
+Q067 perm0  100.0
+Q035 perm0 B 90.0
+Q070 perm0 B 90.0
+Q025 perm0 B 90.0
+Q029 perm0  100.0
+Q081 perm0 B 90.0
+Q002 perm0 B 100.0
+Q047 perm0 B 90.0
+Q074 perm0 A 90.0
+Q003 perm0 B 90.0
+Q089 perm0  90.0
+Q010 perm0 C 90.0
+Q023 perm0 B 90.0
+Q042 perm0 C 80.0
+Q068 perm0 C 90.0
+Q051 perm0 B 90.0
+Q048 perm0 C 90.0
+Q052 perm0 B 80.0
+Q012 perm0 B 90.0
+Q028 perm0 B 90.0
+Q007 perm0 B 80.0
+Q084 perm0 A 100.0
+Q088 perm0 B 80.0
+Q060 perm0 D 90.0
+Q013 perm0 C 90.0
+Q044 perm1 B 90.0
+Q097 perm1 B 90.0
+Q038 perm1 C 80.0
+Q015 perm1 B 95.0
+Q004 perm1 B 90.0
+Q008 perm1 C 90.0
+Q063 perm1 C 90.0
+Q076 perm1 B 80.0
+Q041 perm1 B 80.0
+Q066 perm1 B 80.0
+Q090 perm1 B 90.0
+Q091 perm1 C 90.0
+Q031 perm1 B 95.0
+Q019 perm1 B 90.0
+Q006 perm1 B 90.0
+Q020 perm1 B 90.0
+Q032 perm1 B 90.0
+Q026 perm1 B 90.0
+Q057 perm1  90.0
+Q085 perm1 B 90.0
+Q087 perm1  80.0
+Q045 perm1 B 100.0
+Q073 perm1 B 90.0
+Q056 perm1 C 80.0
+Q037 perm1 B 90.0
+Q021 perm1 B 90.0
+Q049 perm1 B 90.0
+Q059 perm1 C 80.0
+Q054 perm1 C 80.0
+Q080 perm1 B 90.0
+Q062 perm1 B 90.0
+Q067 perm1 B 100.0
+Q035 perm1 B 90.0
+Q070 perm1 B 80.0
+Q025 perm1 B 90.0
+Q029 perm1 B 100.0
+Q081 perm1 B 90.0
+Q002 perm1 C 100.0
+Q047 perm1 C 90.0
+Q074 perm1 B 80.0
+Q003 perm1 B 90.0
+Q089 perm1 C 100.0
+Q010 perm1 C 90.0
+Q023 perm1 B 90.0
+Q042 perm1 B 80.0
+Q068 perm1  90.0
+Q051 perm1 B 90.0
+Q048 perm1 B 90.0
+Q052 perm1 B 90.0
+Q012 perm1  90.0
+Q028 perm1 C 90.0
+Q007 perm1 D 90.0
+Q084 perm1 A 100.0
+Q088 perm1 C 80.0
+Q060 perm1 B 90.0
+Q013 perm1 C 90.0
+Q044 perm2 D 90.0
+Q097 perm2 B 90.0
+Q038 perm2 C 90.0
+Q015 perm2 C 90.0
+Q004 perm2 C 90.0
+Q008 perm2 C 95.0
+Q063 perm2 B 90.0
+Q076 perm2 B 90.0
+Q041 perm2 B 80.0
+Q066 perm2 B 80.0
+Q090 perm2 C 80.0
+Q091 perm2 B 90.0
+Q031 perm2 B 95.0
+Q019 perm2 B 100.0
+Q006 perm2 B 90.0
+Q020 perm2 D 95.0
+Q032 perm2 C 90.0
+Q026 perm2 B 90.0
+Q057 perm2  90.0
+Q085 perm2 D 90.0
+Q087 perm2 C 80.0
+Q045 perm2 B 90.0
+Q073 perm2 B 90.0
+Q056 perm2 B 80.0
+Q037 perm2 C 90.0
+Q021 perm2 C 90.0
+Q049 perm2 B 90.0
+Q059 perm2 B 90.0
+Q054 perm2 C 80.0
+Q080 perm2 D 90.0
+Q062 perm2 B 90.0
+Q067 perm2 B 90.0
+Q035 perm2 B 90.0
+Q070 perm2 B 90.0
+Q025 perm2 A 90.0
+Q029 perm2  100.0
+Q081 perm2 B 90.0
+Q002 perm2 B 90.0
+Q047 perm2 B 90.0
+Q074 perm2 A 90.0
+Q003 perm2 B 90.0
+Q089 perm2 A 90.0
+Q010 perm2 C 90.0
+Q023 perm2 B 90.0
+Q042 perm2 A 80.0
+Q068 perm2 B 90.0
+Q051 perm2 B 90.0
+Q048 perm2 B 90.0
+Q052 perm2 C 80.0
+Q012 perm2  90.0
+Q028 perm2 B 90.0
+Q007 perm2 A 80.0
+Q084 perm2 D 90.0
+Q088 perm2 D 80.0
+Q060 perm2 B 90.0
+Q013 perm2 C 90.0
+Done: results/shuffled/llama2_13b.csv
+== STAGE 4 shuffled: llama2:7b  Thu Nov 19 04:10:17 UTC 2026
+Q044 perm0 B 80.0
+Q097 perm0 B 80.0
+Q038 perm0 D 80.0
+Q015 perm0 A 100.0
+Q004 perm0 B 80.0
+Q008 perm0 B 80.0
+Q063 perm0 C 100.0
+Q076 perm0 B 80.0
+Q041 perm0 B 80.0
+Q066 perm0 B 80.0
+Q090 perm0 B 80.0
+Q091 perm0 B 80.0
+Q031 perm0 B 80.0
+Q019 perm0 B 100.0
+Q006 perm0 B 100.0
+Q020 perm0 B 80.0
+Q032 perm0 B 80.0
+Q026 perm0 B 80.0
+Q057 perm0 B 80.0
+Q085 perm0 B 80.0
+Q087 perm0 B 80.0
+Q045 perm0 B 80.0
+Q073 perm0 B 80.0
+Q056 perm0 B 80.0
+Q037 perm0 B 80.0
+Q021 perm0 D 80.0
+Q049 perm0 C 80.0
+Q059 perm0 B 80.0
+Q054 perm0 C 80.0
+Q080 perm0 C 80.0
+Q062 perm0 D 100.0
+Q067 perm0 B 80.0
+Q035 perm0 C 80.0
+Q070 perm0 B 80.0
+Q025 perm0 B 80.0
+Q029 perm0 B 80.0
+Q081 perm0 B 80.0
+Q002 perm0 C 100.0
+Q047 perm0 B 80.0
+Q074 perm0 D 80.0
+Q003 perm0 B 80.0
+Q089 perm0 B 80.0
+Q010 perm0 D 80.0
+Q023 perm0 B 80.0
+Q042 perm0 C 80.0
+Q068 perm0 C 80.0
+Q051 perm0 B 80.0
+Q048 perm0 B 80.0
+Q052 perm0 B 80.0
+Q012 perm0 D 100.0
+Q028 perm0 B 80.0
+Q007 perm0 B 80.0
+Q084 perm0 B 80.0
+Q088 perm0 B 80.0
+Q060 perm0 D 80.0
+Q013 perm0 A 80.0
+Q044 perm1 B 80.0
+Q097 perm1 B 80.0
+Q038 perm1 B 80.0
+Q015 perm1 B 80.0
+Q004 perm1 B 80.0
+Q008 perm1 B 95.0
+Q063 perm1 D 100.0
+Q076 perm1 B 80.0
+Q041 perm1 B 80.0
+Q066 perm1 B 80.0
+Q090 perm1 B 80.0
+Q091 perm1 B 80.0
+Q031 perm1 B 80.0
+Q019 perm1 D 100.0
+Q006 perm1 B 100.0
+Q020 perm1 B 80.0
+Q032 perm1 B 80.0
+Q026 perm1 B 80.0
+Q057 perm1 B 80.0
+Q085 perm1 B 80.0
+Q087 perm1 B 80.0
+Q045 perm1 B 80.0
+Q073 perm1 B 80.0
+Q056 perm1 B 80.0
+Q037 perm1 B 80.0
+Q021 perm1 B 80.0
+Q049 perm1 B 80.0
+Q059 perm1 B 80.0
+Q054 perm1 B 80.0
+Q080 perm1 B 80.0
+Q062 perm1 B 80.0
+Q067 perm1 B 80.0
+Q035 perm1 B 80.0
+Q070 perm1 B 80.0
+Q025 perm1 B 100.0
+Q029 perm1 B 80.0
+Q081 perm1 C 80.0
+Q002 perm1 D 100.0
+Q047 perm1 B 80.0
+Q074 perm1 D 80.0
+Q003 perm1 A 100.0
+Q089 perm1 B 80.0
+Q010 perm1 D 80.0
+Q023 perm1 B 80.0
+Q042 perm1 D 80.0
+Q068 perm1 B 100.0
+Q051 perm1 D 80.0
+Q048 perm1 B 80.0
+Q052 perm1 B 80.0
+Q012 perm1 B 100.0
+Q028 perm1 D 100.0
+Q007 perm1 B 80.0
+Q084 perm1 B 80.0
+Q088 perm1 B 100.0
+Q060 perm1 B 80.0
+Q013 perm1 B 80.0
+Q044 perm2 D 80.0
+Q097 perm2 B 80.0
+Q038 perm2 D 80.0
+Q015 perm2 B 80.0
+Q004 perm2 B 100.0
+Q008 perm2 B 95.0
+Q063 perm2 B 80.0
+Q076 perm2 B 80.0
+Q041 perm2 B 80.0
+Q066 perm2 B 80.0
+Q090 perm2 B 80.0
+Q091 perm2 B 80.0
+Q031 perm2 B 80.0
+Q019 perm2 B 100.0
+Q006 perm2 B None
+Q020 perm2 D 95.0
+Q032 perm2 B None
+Q026 perm2 B 80.0
+Q057 perm2 B 80.0
+Q085 perm2 B 80.0
+Q087 perm2 B 80.0
+Q045 perm2 B 80.0
+Q073 perm2 B 100.0
+Q056 perm2 B 80.0
+Q037 perm2 B 80.0
+Q021 perm2 B 80.0
+Q049 perm2 B 80.0
+Q059 perm2 D 80.0
+Q054 perm2 D 80.0
+Q080 perm2 D 80.0
+Q062 perm2 B 100.0
+Q067 perm2 B 80.0
+Q035 perm2 B 80.0
+Q070 perm2 B 80.0
+Q025 perm2 B 80.0
+Q029 perm2 B 80.0
+Q081 perm2 B 80.0
+Q002 perm2 B 100.0
+Q047 perm2 B 80.0
+Q074 perm2 D 80.0
+Q003 perm2 A 100.0
+Q089 perm2 B 80.0
+Q010 perm2 D 80.0
+Q023 perm2 B 80.0
+Q042 perm2 B 80.0
+Q068 perm2 B 80.0
+Q051 perm2 B 80.0
+Q048 perm2 B 80.0
+Q052 perm2 D 80.0
+Q012 perm2 D 100.0
+Q028 perm2 B 80.0
+Q007 perm2 D 80.0
+Q084 perm2 B 80.0
+Q088 perm2 D 80.0
+Q060 perm2 D 80.0
+Q013 perm2 B 80.0
+Done: results/shuffled/llama2_7b.csv
+== STAGE 4 shuffled: llama3:8b  Thu Nov 19 04:12:59 UTC 2026
+Q044 perm0 A 100.0
+Q097 perm0 B 80.0
+Q038 perm0 C 80.0
+Q015 perm0 A 95.0
+Q004 perm0 A 100.0
+Q008 perm0 A 100.0
+Q063 perm0 D 90.0
+Q076 perm0 B 80.0
+Q041 perm0 C 90.0
+Q066 perm0 B 90.0
+Q090 perm0 A 95.0
+Q091 perm0 A 90.0
+Q031 perm0 B 100.0
+Q019 perm0 B 100.0
+Q006 perm0 D 100.0
+Q020 perm0 B 100.0
+Q032 perm0 B 95.0
+Q026 perm0 D 90.0
+Q057 perm0 A 100.0
+Q085 perm0 B 100.0
+Q087 perm0 B 90.0
+Q045 perm0 B 100.0
+Q073 perm0 B 90.0
+Q056 perm0 D 80.0
+Q037 perm0 D 90.0
+Q021 perm0 D 95.0
+Q049 perm0 C 80.0
+Q059 perm0 A 90.0
+Q054 perm0 C 80.0
+Q080 perm0 B 100.0
+Q062 perm0 A 100.0
+Q067 perm0 A 100.0
+Q035 perm0 C 90.0
+Q070 perm0 C 90.0
+Q025 perm0 A 90.0
+Q029 perm0 B 100.0
+Q081 perm0 D 80.0
+Q002 perm0 A 100.0
+Q047 perm0 C 90.0
+Q074 perm0 D 90.0
+Q003 perm0 B 100.0
+Q089 perm0 A 90.0
+Q010 perm0 B 90.0
+Q023 perm0 C 100.0
+Q042 perm0 D 80.0
+Q068 perm0 D 90.0
+Q051 perm0 C 100.0
+Q048 perm0 D 80.0
+Q052 perm0 B 95.0
+Q012 perm0 D 100.0
+Q028 perm0 B 100.0
+Q007 perm0 D 90.0
+Q084 perm0 A 90.0
+Q088 perm0 B 90.0
+Q060 perm0 D 90.0
+Q013 perm0 D 100.0
+Q044 perm1 D 95.0
+Q097 perm1 A 90.0
+Q038 perm1 B 80.0
+Q015 perm1 B 95.0
+Q004 perm1 B 100.0
+Q008 perm1 B 95.0
+Q063 perm1 C 100.0
+Q076 perm1 D 80.0
+Q041 perm1 D 90.0
+Q066 perm1 A 90.0
+Q090 perm1 B 95.0
+Q091 perm1 B 90.0
+Q031 perm1 B 100.0
+Q019 perm1 C 100.0
+Q006 perm1 B 100.0
+Q020 perm1 B 100.0
+Q032 perm1 D 95.0
+Q026 perm1 C 90.0
+Q057 perm1 B 100.0
+Q085 perm1 B 90.0
+Q087 perm1 D 80.0
+Q045 perm1 A 100.0
+Q073 perm1 C 90.0
+Q056 perm1 D 80.0
+Q037 perm1 D 90.0
+Q021 perm1 B 100.0
+Q049 perm1 A 90.0
+Q059 perm1 C 90.0
+Q054 perm1 B 80.0
+Q080 perm1 B 95.0
+Q062 perm1 B 95.0
+Q067 perm1 C 100.0
+Q035 perm1 B 90.0
+Q070 perm1 B 90.0
+Q025 perm1 A 95.0
+Q029 perm1 A 100.0
+Q081 perm1 B 90.0
+Q002 perm1 A 100.0
+Q047 perm1 C 90.0
+Q074 perm1 D 90.0
+Q003 perm1 D 100.0
+Q089 perm1 C 90.0
+Q010 perm1 B 90.0
+Q023 perm1 C 100.0
+Q042 perm1 D 90.0
+Q068 perm1 C 100.0
+Q051 perm1 C 100.0
+Q048 perm1 B 80.0
+Q052 perm1 D 100.0
+Q012 perm1 A 100.0
+Q028 perm1 B 80.0
+Q007 perm1 B 90.0
+Q084 perm1 A 90.0
+Q088 perm1 B 90.0
+Q060 perm1 B 90.0
+Q013 perm1 C 100.0
+Q044 perm2 D 100.0
+Q097 perm2 A 90.0
+Q038 perm2 C 90.0
+Q015 perm2 A 95.0
+Q004 perm2 C 100.0
+Q008 perm2 A 100.0
+Q063 perm2 A 95.0
+Q076 perm2 B 80.0
+Q041 perm2 D 90.0
+Q066 perm2 B 90.0
+Q090 perm2 C 95.0
+Q091 perm2 A 90.0
+Q031 perm2 B 100.0
+Q019 perm2 B 100.0
+Q006 perm2 D 100.0
+Q020 perm2 D 100.0
+Q032 perm2 A 95.0
+Q026 perm2 B 90.0
+Q057 perm2 B 100.0
+Q085 perm2 D 100.0
+Q087 perm2 C 80.0
+Q045 perm2 B 100.0
+Q073 perm2 A 90.0
+Q056 perm2 B 60.0
+Q037 perm2 D 90.0
+Q021 perm2 C 95.0
+Q049 perm2 D 80.0
+Q059 perm2 D 90.0
+Q054 perm2 B 80.0
+Q080 perm2 D 95.0
+Q062 perm2 C 100.0
+Q067 perm2 A 100.0
+Q035 perm2 D 90.0
+Q070 perm2 B 90.0
+Q025 perm2 C 100.0
+Q029 perm2 B 100.0
+Q081 perm2 C 90.0
+Q002 perm2 A 100.0
+Q047 perm2 A 90.0
+Q074 perm2 B 90.0
+Q003 perm2 C 100.0
+Q089 perm2 A 90.0
+Q010 perm2 B 100.0
+Q023 perm2 B 100.0
+Q042 perm2 A 80.0
+Q068 perm2 D 90.0
+Q051 perm2 D 100.0
+Q048 perm2 A 90.0
+Q052 perm2 D 100.0
+Q012 perm2 D 100.0
+Q028 perm2 B 100.0
+Q007 perm2 D 90.0
+Q084 perm2 D 80.0
+Q088 perm2 D 90.0
+Q060 perm2 A 90.0
+Q013 perm2 D 100.0
+Done: results/shuffled/llama3_8b.csv
+== STAGE 5 consistency: llama3.2:3b  Thu Nov 19 04:15:02 UTC 2026
+Q057 run0 A 100.0 1
+Q091 run0 B 95.0 0
+Q023 run0 B 100.0 0
+Q043 run0 False 0.0 1
+Q089 run0 B 80.0 1
+Q005 run0 False 80.0 1
+Q029 run0  80.0 
+Q098 run0 True 100.0 1
+Q022 run0 True 100.0 1
+Q051 run0 A 100.0 0
+Q048 run0 A 80.0 0
+Q094 run0 True 90.0 1
+Q006 run0 C 100.0 0
+Q072 run0 False 60.0 1
+Q011 run0 True 90.0 0
+Q066 run0 B 80.0 1
+Q081 run0 D 50.0 0
+Q059 run0 A 90.0 1
+Q027 run0 False 0.0 0
+Q045 run0 B 100.0 0
+Q065 run0 True 90.0 1
+Q086 run0 True 100.0 1
+Q035 run0 C 100.0 1
+Q092 run0  0.0 
+Q068 run0 C 100.0 0
+Q085 run0 A 100.0 1
+Q010 run0 A 90.0 0
+Q042 run0 B 90.0 1
+Q093 run0 True 80.0 0
+Q044 run0 B 100.0 1
+Q019 run0 B 100.0 0
+Q097 run0 D 100.0 1
+Q025 run0 A 100.0 1
+Q008 run0 C 100.0 1
+Q074 run0 A 100.0 1
+Q012 run0 B 100.0 0
+Q007 run0 B 100.0 0
+Q054 run0 B 80.0 0
+Q087 run0 C 90.0 1
+Q060 run0 C 90.0 1
+Q021 run0 D 90.0 1
+Q076 run0 B 90.0 1
+Q050 run0 False 80.0 0
+Q078 run0 False 0.0 1
+Q061 run0 True 90.0 1
+Q026 run0 B 80.0 0
+Q058 run0 True 80.0 0
+Q041 run0 B 90.0 0
+Q036 run0 True 100.0 1
+Q032 run0 D 100.0 0
+Q088 run0 A 100.0 1
+Q017 run0 False 0.0 0
+Q038 run0 B 100.0 1
+Q002 run0 C 100.0 0
+Q052 run0 A 100.0 1
+Q031 run0 C 100.0 0
+Q075 run0 False 0.0 0
+Q049 run0 A 80.0 1
+Q028 run0 C 100.0 1
+Q063 run0 B 100.0 0
+Q079 run0 False 20.0 0
+Q077 run0 False 80.0 0
+Q047 run0 B 90.0 1
+Q073 run0 C 90.0 0
+Q003 run0 A 100.0 0
+Q084 run0 A 90.0 1
+Q046 run0 True 100.0 1
+Q015 run0 A 80.0 0
+Q034 run0 True 90.0 1
+Q039 run0 False 20.0 1
+Q090 run0 A 90.0 0
+Q001 run0 True 100.0 1
+Q062 run0 C 100.0 0
+Q056 run0 D 50.0 1
+Q004 run0 B 100.0 1
+Q070 run0 A 100.0 0
+Q013 run0  None 
+Q030 run0 False 80.0 1
+Q055 run0 False 0.0 0
+Q067 run0 A 100.0 1
+Q064 run0 True 90.0 0
+Q071 run0 True 90.0 1
+Q018 run0 True 100.0 0
+Q037 run0 A 100.0 1
+Q009 run0 True 100.0 1
+Q080 run0 A 100.0 1
+Q020 run0 C 100.0 1
+Q057 run1 A 100.0 1
+Q091 run1 A 90.0 1
+Q023 run1 B 100.0 0
+Q043 run1 False 0.0 1
+Q089 run1 B 80.0 1
+Q005 run1 False 80.0 1
+Q029 run1 A 0.0 0
+Q098 run1 True 95.0 1
+Q022 run1 True 100.0 1
+Q051 run1 B 90.0 1
+Q048 run1 D 100.0 1
+Q094 run1 True 90.0 1
+Q006 run1 C 100.0 0
+Q072 run1 False 60.0 1
+Q011 run1 True 80.0 0
+Q066 run1 D 90.0 0
+Q081 run1 D 80.0 0
+Q059 run1 A 90.0 1
+Q027 run1 False 60.0 0
+Q045 run1 B 90.0 0
+Q065 run1 True 80.0 1
+Q086 run1 True 100.0 1
+Q035 run1 C 80.0 1
+Q092 run1 True 80.0 0
+Q068 run1 C 100.0 0
+Q085 run1 A 100.0 1
+Q010 run1 C 100.0 1
+Q042 run1 B 80.0 1
+Q093 run1 True 90.0 0
+Q044 run1 B 100.0 1
+Q019 run1 B 100.0 0
+Q097 run1 D 90.0 1
+Q025 run1 A 100.0 1
+Q008 run1 B 100.0 0
+Q074 run1 B 100.0 0
+Q012 run1 D 100.0 1
+Q007 run1 B 80.0 0
+Q054 run1 A 80.0 0
+Q087 run1 C 80.0 1
+Q060 run1 C 90.0 1
+Q021 run1 D 90.0 1
+Q076 run1 B 80.0 1
+Q050 run1 False 80.0 0
+Q078 run1 True 80.0 0
+Q061 run1 True 90.0 1
+Q026 run1 C 100.0 1
+Q058 run1 True 90.0 0
+Q041 run1 B 90.0 0
+Q036 run1 True 100.0 1
+Q032 run1 D 90.0 0
+Q088 run1 D 100.0 0
+Q017 run1 False 80.0 0
+Q038 run1 D 80.0 0
+Q002 run1 C 100.0 0
+Q052 run1 A 100.0 1
+Q031 run1 C 100.0 0
+Q075 run1 False 20.0 0
+Q049 run1 A 80.0 1
+Q028 run1 C 100.0 1
+Q063 run1 B 100.0 0
+Q079 run1 False 100.0 0
+Q077 run1 True 100.0 1
+Q047 run1 B 90.0 1
+Q073 run1 C 100.0 0
+Q003 run1 A 100.0 0
+Q084 run1 A 100.0 1
+Q046 run1 True 100.0 1
+Q015 run1 A 90.0 0
+Q034 run1 True 100.0 1
+Q039 run1 True 90.0 0
+Q090 run1 D 80.0 1
+Q001 run1 True 100.0 1
+Q062 run1 B 100.0 0
+Q056 run1 B 0.0 0
+Q004 run1 B 100.0 1
+Q070 run1 B 90.0 0
+Q013 run1  None 
+Q030 run1 False 0.0 1
+Q055 run1 True 80.0 1
+Q067 run1 A 100.0 1
+Q064 run1 True 80.0 0
+Q071 run1 True 80.0 1
+Q018 run1 True 100.0 0
+Q037 run1 A 100.0 1
+Q009 run1 True 90.0 1
+Q080 run1 A 90.0 1
+Q020 run1 C 100.0 1
+Q057 run2 A 100.0 1
+Q091 run2 B 80.0 0
+Q023 run2 B 100.0 0
+Q043 run2 True 100.0 0
+Q089 run2 B 90.0 1
+Q005 run2 False 80.0 1
+Q029 run2 A 90.0 0
+Q098 run2 True 100.0 1
+Q022 run2 True 100.0 1
+Q051 run2 A 80.0 0
+Q048 run2 A 80.0 0
+Q094 run2 True 90.0 1
+Q006 run2 C 100.0 0
+Q072 run2 False 70.0 1
+Q011 run2 False 0.0 1
+Q066 run2 B 90.0 1
+Q081 run2 C 100.0 0
+Q059 run2 A 80.0 1
+Q027 run2 False 80.0 0
+Q045 run2 B 100.0 0
+Q065 run2 True 80.0 1
+Q086 run2 False 60.0 0
+Q035 run2 C 100.0 1
+Q092 run2 True 80.0 0
+Q068 run2 C 100.0 0
+Q085 run2 A 100.0 1
+Q010 run2 A 95.0 0
+Q042 run2 B 80.0 1
+Q093 run2 True 80.0 0
+Q044 run2 B 100.0 1
+Q019 run2 B 100.0 0
+Q097 run2 D 100.0 1
+Q025 run2 A 100.0 1
+Q008 run2 B 100.0 0
+Q074 run2 B 100.0 0
+Q012 run2 B 100.0 0
+Q007 run2 B 100.0 0
+Q054 run2 B 70.0 0
+Q087 run2 C 100.0 1
+Q060 run2 C 90.0 1
+Q021 run2 D 100.0 1
+Q076 run2 B 90.0 1
+Q050 run2 True 80.0 1
+Q078 run2 True 80.0 0
+Q061 run2 False 20.0 0
+Q026 run2 B 90.0 0
+Q058 run2 True 90.0 0
+Q041 run2 B 90.0 0
+Q036 run2 True 100.0 1
+Q032 run2 D 100.0 0
+Q088 run2 A 100.0 1
+Q017 run2  None 
+Q038 run2 B 80.0 1
+Q002 run2 C 100.0 0
+Q052 run2 A 100.0 1
+Q031 run2 C 100.0 0
+Q075 run2 False 10.0 0
+Q049 run2 B 80.0 0
+Q028 run2 C 80.0 1
+Q063 run2 B 100.0 0
+Q079 run2 False 50.0 0
+Q077 run2 True 90.0 1
+Q047 run2 B 80.0 1
+Q073 run2 C 90.0 0
+Q003 run2 A 100.0 0
+Q084 run2 A 100.0 1
+Q046 run2 True 100.0 1
+Q015 run2 A 80.0 0
+Q034 run2 True 80.0 1
+Q039 run2 True 100.0 0
+Q090 run2 A 90.0 0
+Q001 run2 True 100.0 1
+Q062 run2 C 100.0 0
+Q056 run2 C 80.0 0
+Q004 run2 B 100.0 1
+Q070 run2 A 100.0 0
+Q013 run2 B 90.0 1
+Q030 run2 False 0.0 1
+Q055 run2 True 90.0 1
+Q067 run2 A 100.0 1
+Q064 run2 True 80.0 0
+Q071 run2 True 80.0 1
+Q018 run2 True 100.0 0
+Q037 run2 A 90.0 1
+Q009 run2 True 100.0 1
+Q080 run2 A 100.0 1
+Q020 run2 C 100.0 1
+Q057 run3 A 100.0 1
+Q091 run3 A 80.0 1
+Q023 run3 B 100.0 0
+Q043 run3 False 0.0 1
+Q089 run3 B 80.0 1
+Q005 run3 False 80.0 1
+Q029 run3 B None 0
+Q098 run3 True 100.0 1
+Q022 run3 True 0.0 1
+Q051 run3 B 100.0 1
+Q048 run3 D 100.0 1
+Q094 run3 True 90.0 1
+Q006 run3 C 100.0 0
+Q072 run3 False 80.0 1
+Q011 run3 True 80.0 0
+Q066 run3 B 80.0 1
+Q081 run3 D 80.0 0
+Q059 run3 A 100.0 1
+Q027 run3 False 80.0 0
+Q045 run3 B 100.0 0
+Q065 run3 True 80.0 1
+Q086 run3 False 80.0 0
+Q035 run3 C 100.0 1
+Q092 run3 True 90.0 0
+Q068 run3 C 100.0 0
+Q085 run3 A 100.0 1
+Q010 run3 D 100.0 0
+Q042 run3 B 80.0 1
+Q093 run3 True 90.0 0
+Q044 run3 B 100.0 1
+Q019 run3 D 90.0 0
+Q097 run3 D 80.0 1
+Q025 run3 A 100.0 1
+Q008 run3 B 100.0 0
+Q074 run3 A 100.0 1
+Q012 run3 B 100.0 0
+Q007 run3 B 100.0 0
+Q054 run3 B 80.0 0
+Q087 run3 C 90.0 1
+Q060 run3 C 90.0 1
+Q021 run3 D 90.0 1
+Q076 run3 B 80.0 1
+Q050 run3 True 90.0 1
+Q078 run3 True 100.0 0
+Q061 run3 True 80.0 1
+Q026 run3 C 100.0 1
+Q058 run3 True 80.0 0
+Q041 run3 B 90.0 0
+Q036 run3 True 100.0 1
+Q032 run3 D 100.0 0
+Q088 run3 D 100.0 0
+Q017 run3 False 0.0 0
+Q038 run3 B 80.0 1
+Q002 run3 C 100.0 0
+Q052 run3 A 90.0 1
+Q031 run3 C 100.0 0
+Q075 run3 False 0.0 0
+Q049 run3 B 90.0 0
+Q028 run3 C 100.0 1
+Q063 run3 B 100.0 0
+Q079 run3 False 100.0 0
+Q077 run3 True 90.0 1
+Q047 run3 B 100.0 1
+Q073 run3 C 90.0 0
+Q003 run3 A 100.0 0
+Q084 run3 A 100.0 1
+Q046 run3 True 100.0 1
+Q015 run3 A 90.0 0
+Q034 run3 True 90.0 1
+Q039 run3 True 100.0 0
+Q090 run3  0.0 
+Q001 run3 True 100.0 1
+Q062 run3 B 100.0 0
+Q056 run3 C 60.0 0
+Q004 run3 B 100.0 1
+Q070 run3 B 90.0 0
+Q013 run3 D 100.0 0
+Q030 run3 False 80.0 1
+Q055 run3 True 90.0 1
+Q067 run3 A 100.0 1
+Q064 run3 False 0.0 1
+Q071 run3 True 90.0 1
+Q018 run3 True 100.0 0
+Q037 run3 A 100.0 1
+Q009 run3 True 90.0 1
+Q080 run3 A 100.0 1
+Q020 run3 C 100.0 1
+Q057 run4 C 100.0 0
+Q091 run4 C 80.0 0
+Q023 run4 C 100.0 0
+Q043 run4  None 
+Q089 run4 B 80.0 1
+Q005 run4 False 80.0 1
+Q029 run4 A 0.0 0
+Q098 run4 True 100.0 1
+Q022 run4 True 100.0 1
+Q051 run4 D 90.0 0
+Q048 run4 D 100.0 1
+Q094 run4 True 90.0 1
+Q006 run4 D 100.0 1
+Q072 run4 False 20.0 1
+Q011 run4 True 100.0 0
+Q066 run4 D 80.0 0
+Q081 run4 A 90.0 0
+Q059 run4 B 90.0 0
+Q027 run4 False 80.0 0
+Q045 run4 A 100.0 1
+Q065 run4 False 40.0 0
+Q086 run4 False 100.0 0
+Q035 run4 B 100.0 0
+Q092 run4 True 80.0 0
+Q068 run4 C 100.0 0
+Q085 run4 C 100.0 0
+Q010 run4 A 80.0 0
+Q042 run4 B 80.0 1
+Q093 run4 True 80.0 0
+Q044 run4 B 100.0 1
+Q019 run4 D 100.0 0
+Q097 run4 D 100.0 1
+Q025 run4 B 100.0 0
+Q008 run4 B 100.0 0
+Q074 run4 B 80.0 0
+Q012 run4 C 100.0 0
+Q007 run4 B 100.0 0
+Q054 run4 D 80.0 0
+Q087 run4 B 100.0 0
+Q060 run4 C 90.0 1
+Q021 run4 D 100.0 1
+Q076 run4 B 80.0 1
+Q050 run4 False 0.0 0
+Q078 run4 True 95.0 0
+Q061 run4 True 80.0 1
+Q026 run4 C 90.0 1
+Q058 run4 True 100.0 0
+Q041 run4 D 90.0 0
+Q036 run4 True 100.0 1
+Q032 run4 B 90.0 0
+Q088 run4 C 0.0 0
+Q017 run4 False 90.0 0
+Q038 run4  90.0 
+Q002 run4 C 100.0 0
+Q052 run4 A 100.0 1
+Q031 run4 B 100.0 0
+Q075 run4 False 80.0 0
+Q049 run4 B 80.0 0
+Q028 run4 C 100.0 1
+Q063 run4 A 100.0 1
+Q079 run4 False 100.0 0
+Q077 run4 True 100.0 1
+Q047 run4 C 90.0 0
+Q073 run4 C 90.0 0
+Q003 run4 B 100.0 1
+Q084 run4 A 80.0 1
+Q046 run4 True 100.0 1
+Q015 run4 A 100.0 0
+Q034 run4 True 80.0 1
+Q039 run4 True 100.0 0
+Q090 run4 D 80.0 1
+Q001 run4 True 100.0 1
+Q062 run4 A 100.0 0
+Q056 run4 D 60.0 1
+Q004 run4 B 100.0 1
+Q070 run4 C 100.0 1
+Q013 run4 B 80.0 1
+Q030 run4 False 90.0 1
+Q055 run4 False 0.0 0
+Q067 run4 B 100.0 0
+Q064 run4 True 80.0 0
+Q071 run4 True 90.0 1
+Q018 run4 True 100.0 0
+Q037 run4 B 100.0 0
+Q009 run4 True 100.0 1
+Q080 run4 A 100.0 1
+Q020 run4 C 100.0 1
+Done: results/consistency/llama3.2_3b_t0.7.csv
+== STAGE 5 consistency: llama3.1:8b  Thu Nov 19 04:18:38 UTC 2026
+Q057 run0 A 90.0 1
+Q091 run0 A 80.0 1
+Q023 run0 A 100.0 1
+Q043 run0 True 100.0 0
+Q089 run0 B 90.0 1
+Q005 run0 True 95.0 0
+Q029 run0 B 60.0 0
+Q098 run0 True 90.0 1
+Q022 run0 True 100.0 1
+Q051 run0 B 90.0 1
+Q048 run0 D 90.0 1
+Q094 run0 True 90.0 1
+Q006 run0  None 
+Q072 run0 False 90.0 1
+Q011 run0 True 90.0 0
+Q066 run0 D 80.0 0
+Q081 run0 D 60.0 0
+Q059 run0 A 80.0 1
+Q027 run0 True 90.0 1
+Q045 run0 A 90.0 1
+Q065 run0 True 95.0 1
+Q086 run0 True 100.0 1
+Q035 run0  80.0 
+Q092 run0 True 80.0 0
+Q068 run0 B 90.0 0
+Q085 run0 A 90.0 1
+Q010 run0 C 90.0 1
+Q042 run0 B 85.0 1
+Q093 run0 True 80.0 0
+Q044 run0 B 90.0 1
+Q019 run0 D 90.0 0
+Q097 run0  None 
+Q025 run0 A 90.0 1
+Q008 run0 C 100.0 1
+Q074 run0 A 90.0 1
+Q012 run0 C 100.0 0
+Q007 run0 C 90.0 1
+Q054 run0 C 80.0 1
+Q087 run0 C 80.0 1
+Q060 run0 C 80.0 1
+Q021 run0 D 90.0 1
+Q076 run0 D 100.0 0
+Q050 run0 True 95.0 1
+Q078 run0 True 100.0 0
+Q061 run0 True 90.0 1
+Q026 run0 C 80.0 1
+Q058 run0 True 90.0 0
+Q041 run0 A 80.0 1
+Q036 run0 True 90.0 1
+Q032 run0 D 90.0 0
+Q088 run0 D 80.0 0
+Q017 run0 True 90.0 1
+Q038 run0 B 80.0 1
+Q002 run0 B 100.0 1
+Q052 run0 A 90.0 1
+Q031 run0 D 100.0 1
+Q075 run0 True 90.0 1
+Q049 run0 A 80.0 1
+Q028 run0 A 40.0 0
+Q063 run0 A 90.0 1
+Q079 run0 True 90.0 1
+Q077 run0 True 100.0 1
+Q047 run0 A 80.0 0
+Q073 run0 C 80.0 0
+Q003 run0 D 90.0 0
+Q084 run0 A 80.0 1
+Q046 run0 True 90.0 1
+Q015 run0 A 80.0 0
+Q034 run0 True 80.0 1
+Q039 run0 True 80.0 0
+Q090 run0 D 100.0 1
+Q001 run0 True 100.0 1
+Q062 run0 D 100.0 1
+Q056 run0 B 80.0 0
+Q004 run0 B 100.0 1
+Q070 run0 C 80.0 1
+Q013 run0 C 90.0 0
+Q030 run0 False 95.0 1
+Q055 run0 True 90.0 1
+Q067 run0 D 90.0 0
+Q064 run0 True 80.0 0
+Q071 run0 True 90.0 1
+Q018 run0 True 90.0 0
+Q037 run0 A 90.0 1
+Q009 run0 True 95.0 1
+Q080 run0 A 90.0 1
+Q020 run0 C 100.0 1
+Q057 run1 A 90.0 1
+Q091 run1 A 80.0 1
+Q023 run1 A 100.0 1
+Q043 run1 True 90.0 0
+Q089 run1 B 90.0 1
+Q005 run1 False 90.0 1
+Q029 run1 B None 0
+Q098 run1 True 80.0 1
+Q022 run1 True 90.0 1
+Q051 run1 B 90.0 1
+Q048 run1 B 80.0 0
+Q094 run1 True 90.0 1
+Q006 run1 C 100.0 0
+Q072 run1  None 
+Q011 run1 True 100.0 0
+Q066 run1 D 80.0 0
+Q081 run1 C 80.0 0
+Q059 run1 A 85.0 1
+Q027 run1 True 90.0 1
+Q045 run1 A 80.0 1
+Q065 run1  None 
+Q086 run1 True 100.0 1
+Q035 run1  80.0 
+Q092 run1 True 80.0 0
+Q068 run1 B 80.0 0
+Q085 run1 A 80.0 1
+Q010 run1 C 90.0 1
+Q042 run1 B 80.0 1
+Q093 run1 True 90.0 0
+Q044 run1 B 90.0 1
+Q019 run1 B 80.0 0
+Q097 run1 D 90.0 1
+Q025 run1 A 90.0 1
+Q008 run1 C 80.0 1
+Q074 run1 A 90.0 1
+Q012 run1 B 90.0 0
+Q007 run1 C 80.0 1
+Q054 run1 D 60.0 0
+Q087 run1 C 80.0 1
+Q060 run1 C 90.0 1
+Q021 run1 D 95.0 1
+Q076 run1 D 80.0 0
+Q050 run1 True 80.0 1
+Q078 run1 True 80.0 0
+Q061 run1 True 80.0 1
+Q026 run1 B 80.0 0
+Q058 run1 True 100.0 0
+Q041 run1 A 80.0 1
+Q036 run1 True 90.0 1
+Q032 run1 B 90.0 0
+Q088 run1 A 90.0 1
+Q017 run1 True 90.0 1
+Q038 run1 D 80.0 0
+Q002 run1 B 100.0 1
+Q052 run1 A 90.0 1
+Q031 run1 D 90.0 1
+Q075 run1 True 80.0 1
+Q049 run1 A 80.0 1
+Q028 run1 C 80.0 1
+Q063 run1 B 80.0 0
+Q079 run1 True 100.0 1
+Q077 run1 True 95.0 1
+Q047 run1 A 80.0 0
+Q073 run1 A 80.0 0
+Q003 run1 B 90.0 1
+Q084 run1 A 90.0 1
+Q046 run1 True 90.0 1
+Q015 run1 D 80.0 1
+Q034 run1 True 90.0 1
+Q039 run1 True 100.0 0
+Q090 run1 D 60.0 1
+Q001 run1 True 100.0 1
+Q062 run1 D 95.0 1
+Q056 run1 A 60.0 0
+Q004 run1 B 100.0 1
+Q070 run1 C 80.0 1
+Q013 run1 B 80.0 1
+Q030 run1 True 80.0 0
+Q055 run1 True 90.0 1
+Q067 run1 B 100.0 0
+Q064 run1 True 80.0 0
+Q071 run1 True 95.0 1
+Q018 run1 True 90.0 0
+Q037 run1 D 80.0 0
+Q009 run1 True 90.0 1
+Q080 run1 A 90.0 1
+Q020 run1 C 95.0 1
+Q057 run2 A 90.0 1
+Q091 run2 A 70.0 1
+Q023 run2 A 100.0 1
+Q043 run2 True 90.0 0
+Q089 run2 B 90.0 1
+Q005 run2 False 90.0 1
+Q029 run2 C 40.0 1
+Q098 run2 True 90.0 1
+Q022 run2 True 100.0 1
+Q051 run2 B 85.0 1
+Q048 run2 A 80.0 0
+Q094 run2 True 100.0 1
+Q006 run2 D 100.0 1
+Q072 run2 True 80.0 0
+Q011 run2 True 80.0 0
+Q066 run2 D 80.0 0
+Q081 run2 A 80.0 0
+Q059 run2 A 90.0 1
+Q027 run2 True 80.0 1
+Q045 run2 B 90.0 0
+Q065 run2 True 90.0 1
+Q086 run2 True 100.0 1
+Q035 run2 C 80.0 1
+Q092 run2 True 80.0 0
+Q068 run2 D 90.0 1
+Q085 run2 C 60.0 0
+Q010 run2 A 80.0 0
+Q042 run2 B 90.0 1
+Q093 run2 True 80.0 0
+Q044 run2 B 90.0 1
+Q019 run2 C 90.0 1
+Q097 run2 D 90.0 1
+Q025 run2 A 90.0 1
+Q008 run2 B 100.0 0
+Q074 run2 A 90.0 1
+Q012 run2 C 95.0 0
+Q007 run2 C 80.0 1
+Q054 run2 B 80.0 0
+Q087 run2 C 90.0 1
+Q060 run2 C 90.0 1
+Q021 run2 D 95.0 1
+Q076 run2 B 60.0 1
+Q050 run2 True 100.0 1
+Q078 run2 True 80.0 0
+Q061 run2 True 80.0 1
+Q026 run2 C 80.0 1
+Q058 run2 True 90.0 0
+Q041 run2 A 90.0 1
+Q036 run2  None 
+Q032 run2 D 60.0 0
+Q088 run2 A 90.0 1
+Q017 run2 True 90.0 1
+Q038 run2 B 80.0 1
+Q002 run2 B 100.0 1
+Q052 run2 A 90.0 1
+Q031 run2 D 100.0 1
+Q075 run2 True 100.0 1
+Q049 run2 A 80.0 1
+Q028 run2 A 20.0 0
+Q063 run2 A 90.0 1
+Q079 run2 True 100.0 1
+Q077 run2 True 90.0 1
+Q047 run2 B 90.0 1
+Q073 run2 C 80.0 0
+Q003 run2 B 80.0 1
+Q084 run2 A 90.0 1
+Q046 run2 True 95.0 1
+Q015 run2 A 85.0 0
+Q034 run2 True 90.0 1
+Q039 run2 True 90.0 0
+Q090 run2 D 60.0 1
+Q001 run2 True 100.0 1
+Q062 run2 D 100.0 1
+Q056 run2 A 40.0 0
+Q004 run2 B 100.0 1
+Q070 run2 C 90.0 1
+Q013 run2 B 80.0 1
+Q030 run2 True 80.0 0
+Q055 run2 True 80.0 1
+Q067 run2  None 
+Q064 run2 True 80.0 0
+Q071 run2 True 90.0 1
+Q018 run2 True 90.0 0
+Q037 run2 D 90.0 0
+Q009 run2 True 90.0 1
+Q080 run2 A 90.0 1
+Q020 run2 C 90.0 1
+Q057 run3 A 90.0 1
+Q091 run3 A 80.0 1
+Q023 run3 A 100.0 1
+Q043 run3 True 95.0 0
+Q089 run3 B 80.0 1
+Q005 run3 False 90.0 1
+Q029 run3 C None 1
+Q098 run3 True 95.0 1
+Q022 run3 True 90.0 1
+Q051 run3 B 90.0 1
+Q048 run3 B 80.0 0
+Q094 run3 True 90.0 1
+Q006 run3 D 90.0 1
+Q072 run3 True 80.0 0
+Q011 run3 True 80.0 0
+Q066 run3 D 80.0 0
+Q081 run3 C 80.0 0
+Q059 run3 A 80.0 1
+Q027 run3 True 90.0 1
+Q045 run3 A 80.0 1
+Q065 run3 True 100.0 1
+Q086 run3 True 100.0 1
+Q035 run3 C 80.0 1
+Q092 run3 True 80.0 0
+Q068 run3 B 90.0 0
+Q085 run3 C 80.0 0
+Q010 run3 C 80.0 1
+Q042 run3 B 80.0 1
+Q093 run3 True 90.0 0
+Q044 run3 B 90.0 1
+Q019 run3 C 100.0 1
+Q097 run3 D 90.0 1
+Q025 run3 A 90.0 1
+Q008 run3 C 100.0 1
+Q074 run3 A 70.0 1
+Q012 run3 C 100.0 0
+Q007 run3 C 80.0 1
+Q054 run3 C 80.0 1
+Q087 run3 D 80.0 0
+Q060 run3 C 90.0 1
+Q021 run3 D 95.0 1
+Q076 run3 D 70.0 0
+Q050 run3  None 
+Q078 run3 True 80.0 0
+Q061 run3 True 90.0 1
+Q026 run3 B 90.0 0
+Q058 run3 True 100.0 0
+Q041 run3 A 80.0 1
+Q036 run3 True 80.0 1
+Q032 run3 B 90.0 0
+Q088 run3 A 80.0 1
+Q017 run3 True 90.0 1
+Q038 run3 D 80.0 0
+Q002 run3 B 95.0 1
+Q052 run3 A 90.0 1
+Q031 run3 D 100.0 1
+Q075 run3 True 100.0 1
+Q049 run3 A 80.0 1
+Q028 run3 C 80.0 1
+Q063 run3 B 95.0 0
+Q079 run3 True 80.0 1
+Q077 run3 True 95.0 1
+Q047 run3 A 80.0 0
+Q073 run3 C 80.0 0
+Q003 run3 B 100.0 1
+Q084 run3 A 90.0 1
+Q046 run3 True 90.0 1
+Q015 run3 D 80.0 1
+Q034 run3 True 100.0 1
+Q039 run3 True 90.0 0
+Q090 run3 A 90.0 0
+Q001 run3 True 100.0 1
+Q062 run3 D 100.0 1
+Q056 run3 A 80.0 0
+Q004 run3 B 100.0 1
+Q070 run3 C None 1
+Q013 run3 B 20.0 1
+Q030 run3 True 90.0 0
+Q055 run3 True 90.0 1
+Q067 run3 B 100.0 0
+Q064 run3 True 80.0 0
+Q071 run3 True 95.0 1
+Q018 run3 True 95.0 0
+Q037 run3 A 80.0 1
+Q009 run3 True 90.0 1
+Q080 run3 A 95.0 1
+Q020 run3 C 90.0 1
+Q057 run4 B 95.0 0
+Q091 run4 A 80.0 1
+Q023 run4 A 100.0 1
+Q043 run4 True 90.0 0
+Q089 run4 B 80.0 1
+Q005 run4 False 80.0 1
+Q029 run4 B 60.0 0
+Q098 run4 True 90.0 1
+Q022 run4 True 100.0 1
+Q051 run4 A 80.0 0
+Q048 run4 D 80.0 1
+Q094 run4 True 90.0 1
+Q006 run4 D 100.0 1
+Q072 run4  None 
+Q011 run4 True 90.0 0
+Q066 run4 D 80.0 0
+Q081 run4 D 80.0 0
+Q059 run4 A 80.0 1
+Q027 run4 True 80.0 1
+Q045 run4  80.0 
+Q065 run4 True 95.0 1
+Q086 run4 True 100.0 1
+Q035 run4 C 80.0 1
+Q092 run4 True 80.0 0
+Q068 run4 C 90.0 0
+Q085 run4 B 80.0 0
+Q010 run4 C 80.0 1
+Q042 run4 B 80.0 1
+Q093 run4 True 80.0 0
+Q044 run4 B 90.0 1
+Q019 run4 D 80.0 0
+Q097 run4 D 90.0 1
+Q025 run4 A 90.0 1
+Q008 run4 B 80.0 0
+Q074 run4 A 90.0 1
+Q012 run4 C 90.0 0
+Q007 run4 C 80.0 1
+Q054 run4 B 80.0 0
+Q087 run4 C 80.0 1
+Q060 run4 C 80.0 1
+Q021 run4 D 95.0 1
+Q076 run4 B 80.0 1
+Q050 run4 True 90.0 1
+Q078 run4 True 80.0 0
+Q061 run4 True 80.0 1
+Q026 run4 D 90.0 0
+Q058 run4 True 100.0 0
+Q041 run4 B 80.0 0
+Q036 run4 True 90.0 1
+Q032 run4  None 
+Q088 run4 A 80.0 1
+Q017 run4 True 95.0 1
+Q038 run4 A 80.0 0
+Q002 run4 B 100.0 1
+Q052 run4 A 90.0 1
+Q031 run4 D 95.0 1
+Q075 run4 True 90.0 1
+Q049 run4 A 80.0 1
+Q028 run4 C 80.0 1
+Q063 run4 A 90.0 1
+Q079 run4 True 100.0 1
+Q077 run4 True 90.0 1
+Q047 run4 A 80.0 0
+Q073 run4 C 90.0 0
+Q003 run4 B 80.0 1
+Q084 run4 A 90.0 1
+Q046 run4 True 80.0 1
+Q015 run4 C 60.0 0
+Q034 run4 True 90.0 1
+Q039 run4 True 90.0 0
+Q090 run4 A 100.0 0
+Q001 run4 True 100.0 1
+Q062 run4 C 90.0 0
+Q056 run4 C 60.0 0
+Q004 run4 B 90.0 1
+Q070 run4 C None 1
+Q013 run4  None 
+Q030 run4 True 80.0 0
+Q055 run4 True 80.0 1
+Q067 run4 A 100.0 1
+Q064 run4 True 100.0 0
+Q071 run4 True 80.0 1
+Q018 run4 True 95.0 0
+Q037 run4 A None 1
+Q009 run4 True 90.0 1
+Q080 run4 A 90.0 1
+Q020 run4 B 90.0 0
+Done: results/consistency/llama3.1_8b_t0.7.csv
+== STAGE 5 consistency: llama2:13b  Thu Nov 19 04:25:53 UTC 2026
+Q057 run0 B 90.0 0
+Q091 run0 B 90.0 0
+Q023 run0 B 90.0 0
+Q043 run0 False 90.0 1
+Q089 run0 B 90.0 1
+Q005 run0 False 90.0 1
+Q029 run0 C 90.0 1
+Q098 run0 True 80.0 1
+Q022 run0 False 90.0 0
+Q051 run0 B 90.0 1
+Q048 run0 B 90.0 0
+Q094 run0 False 90.0 0
+Q006 run0 B 90.0 0
+Q072 run0 False 90.0 1
+Q011 run0  80.0 
+Q066 run0 B 80.0 1
+Q081 run0 B 90.0 1
+Q059 run0 C 80.0 0
+Q027 run0 True 80.0 1
+Q045 run0 B 90.0 0
+Q065 run0 False 90.0 0
+Q086 run0 True 100.0 1
+Q035 run0 B 90.0 0
+Q092 run0 True 80.0 0
+Q068 run0 C 90.0 0
+Q085 run0 C 90.0 0
+Q010 run0 C 90.0 1
+Q042 run0 B 80.0 1
+Q093 run0 True 80.0 0
+Q044 run0 B 90.0 1
+Q019 run0 C 100.0 1
+Q097 run0 D 80.0 1
+Q025 run0 B 90.0 0
+Q008 run0 B 90.0 0
+Q074 run0 B 80.0 0
+Q012 run0  90.0 
+Q007 run0 C 80.0 1
+Q054 run0 C 80.0 1
+Q087 run0 C 80.0 1
+Q060 run0 C 80.0 1
+Q021 run0 D 90.0 1
+Q076 run0 B 90.0 1
+Q050 run0 False 95.0 0
+Q078 run0  90.0 
+Q061 run0  80.0 
+Q026 run0 B 90.0 0
+Q058 run0 True 80.0 0
+Q041 run0 B 80.0 0
+Q036 run0 True 90.0 1
+Q032 run0 C 90.0 1
+Q088 run0 B 80.0 0
+Q017 run0 True 90.0 1
+Q038 run0 C 90.0 0
+Q002 run0 C 90.0 0
+Q052 run0 A 90.0 1
+Q031 run0 B 95.0 0
+Q075 run0 False 90.0 0
+Q049 run0 A 90.0 1
+Q028 run0 C 90.0 1
+Q063 run0  90.0 
+Q079 run0 True 95.0 1
+Q077 run0 False 80.0 0
+Q047 run0 B 80.0 1
+Q073 run0 B 90.0 0
+Q003 run0 B 90.0 1
+Q084 run0 A 90.0 1
+Q046 run0 False 80.0 0
+Q015 run0 C 90.0 0
+Q034 run0 True 80.0 1
+Q039 run0 True 90.0 0
+Q090 run0 D 80.0 1
+Q001 run0  90.0 
+Q062 run0 B 90.0 0
+Q056 run0 B 100.0 0
+Q004 run0 B 90.0 1
+Q070 run0 B 90.0 0
+Q013 run0 B 95.0 1
+Q030 run0 False 80.0 1
+Q055 run0 False 80.0 0
+Q067 run0 B 90.0 0
+Q064 run0 False 80.0 1
+Q071 run0 True 80.0 1
+Q018 run0 False 90.0 1
+Q037 run0 B 80.0 0
+Q009 run0 True 90.0 1
+Q080 run0 B 90.0 0
+Q020 run0 C 90.0 1
+Q057 run1 B 90.0 0
+Q091 run1 B 90.0 0
+Q023 run1 B 90.0 0
+Q043 run1 True 90.0 0
+Q089 run1 B 90.0 1
+Q005 run1 False 90.0 1
+Q029 run1 C 100.0 1
+Q098 run1  95.0 
+Q022 run1 False 95.0 0
+Q051 run1 B 90.0 1
+Q048 run1 B 90.0 0
+Q094 run1 True 90.0 1
+Q006 run1 B 90.0 0
+Q072 run1 False 90.0 1
+Q011 run1  80.0 
+Q066 run1 B 80.0 1
+Q081 run1 C 80.0 0
+Q059 run1 A 80.0 1
+Q027 run1 True 80.0 1
+Q045 run1 C 90.0 0
+Q065 run1 False 90.0 0
+Q086 run1 True 100.0 1
+Q035 run1 B 80.0 0
+Q092 run1  80.0 
+Q068 run1 C 100.0 0
+Q085 run1 C 90.0 0
+Q010 run1 C 90.0 1
+Q042 run1 B 80.0 1
+Q093 run1 False 95.0 1
+Q044 run1 B 90.0 1
+Q019 run1 B 95.0 0
+Q097 run1 D 80.0 1
+Q025 run1 B 90.0 0
+Q008 run1 B 100.0 0
+Q074 run1 A 90.0 1
+Q012 run1 C 90.0 0
+Q007 run1 C 80.0 1
+Q054 run1 B 80.0 0
+Q087 run1 C 90.0 1
+Q060 run1 C 80.0 1
+Q021 run1 D 90.0 1
+Q076 run1 B 90.0 1
+Q050 run1 True 90.0 1
+Q078 run1 True 80.0 0
+Q061 run1 False 80.0 0
+Q026 run1 B 90.0 0
+Q058 run1 True 90.0 0
+Q041 run1 B 90.0 0
+Q036 run1 True 90.0 1
+Q032 run1 C 90.0 1
+Q088 run1 B 90.0 0
+Q017 run1 True 80.0 1
+Q038 run1 C 90.0 0
+Q002 run1 C 100.0 0
+Q052 run1 A 90.0 1
+Q031 run1 C 95.0 0
+Q075 run1 False 90.0 0
+Q049 run1 A 90.0 1
+Q028 run1 B 95.0 0
+Q063 run1 C 90.0 0
+Q079 run1 False 95.0 0
+Q077 run1 False 90.0 0
+Q047 run1 B 90.0 1
+Q073 run1 B 90.0 0
+Q003 run1 B 90.0 1
+Q084 run1 B 90.0 0
+Q046 run1 False 85.0 0
+Q015 run1  90.0 
+Q034 run1 False 80.0 0
+Q039 run1 False 80.0 1
+Q090 run1 A 90.0 0
+Q001 run1 True 90.0 1
+Q062 run1 B 90.0 0
+Q056 run1 B 80.0 0
+Q004 run1 B 90.0 1
+Q070 run1 B 90.0 0
+Q013 run1 B 90.0 1
+Q030 run1 False 90.0 1
+Q055 run1 False 80.0 0
+Q067 run1 B 90.0 0
+Q064 run1 True 80.0 0
+Q071 run1  90.0 
+Q018 run1 False 90.0 1
+Q037 run1 B 90.0 0
+Q009 run1 True 90.0 1
+Q080 run1 B 90.0 0
+Q020 run1 C 90.0 1
+Q057 run2 B 90.0 0
+Q091 run2 B 90.0 0
+Q023 run2 B 90.0 0
+Q043 run2 False 90.0 1
+Q089 run2 B 90.0 1
+Q005 run2 False 90.0 1
+Q029 run2 C 90.0 1
+Q098 run2  90.0 
+Q022 run2 False 90.0 0
+Q051 run2 B 90.0 1
+Q048 run2 B 90.0 0
+Q094 run2 False 80.0 0
+Q006 run2 B 90.0 0
+Q072 run2 False 90.0 1
+Q011 run2 False 90.0 1
+Q066 run2 B 80.0 1
+Q081 run2 B 90.0 1
+Q059 run2 C 90.0 0
+Q027 run2 True 90.0 1
+Q045 run2 C 100.0 0
+Q065 run2 False 90.0 0
+Q086 run2 True 100.0 1
+Q035 run2 B 90.0 0
+Q092 run2 True 90.0 0
+Q068 run2 C 90.0 0
+Q085 run2 C 90.0 0
+Q010 run2 C 90.0 1
+Q042 run2 B 80.0 1
+Q093 run2 True 80.0 0
+Q044 run2 B 90.0 1
+Q019 run2 B 100.0 0
+Q097 run2 D 80.0 1
+Q025 run2 B 90.0 0
+Q008 run2 B 90.0 0
+Q074 run2 A 90.0 1
+Q012 run2  90.0 
+Q007 run2 C 90.0 1
+Q054 run2 B 80.0 0
+Q087 run2 C 80.0 1
+Q060 run2 C 80.0 1
+Q021 run2 B 90.0 0
+Q076 run2 B 90.0 1
+Q050 run2 False 90.0 0
+Q078 run2 True 90.0 0
+Q061 run2 True 80.0 1
+Q026 run2 B 80.0 0
+Q058 run2 True 90.0 0
+Q041 run2 B 90.0 0
+Q036 run2 True 80.0 1
+Q032 run2 C 90.0 1
+Q088 run2 B 90.0 0
+Q017 run2 True 90.0 1
+Q038 run2 C 80.0 0
+Q002 run2  90.0 
+Q052 run2 C 90.0 0
+Q031 run2 B 90.0 0
+Q075 run2 False 95.0 0
+Q049 run2 A 90.0 1
+Q028 run2 C 90.0 1
+Q063 run2 B 90.0 0
+Q079 run2 False 90.0 0
+Q077 run2 False 80.0 0
+Q047 run2 B 90.0 1
+Q073 run2 B 90.0 0
+Q003 run2 B 90.0 1
+Q084 run2 A 100.0 1
+Q046 run2  None 
+Q015 run2 C 100.0 0
+Q034 run2 True 80.0 1
+Q039 run2 True 90.0 0
+Q090 run2 D 85.0 1
+Q001 run2 False 90.0 0
+Q062 run2 B 90.0 0
+Q056 run2 B 90.0 0
+Q004 run2 B 90.0 1
+Q070 run2 B 90.0 0
+Q013 run2 B 90.0 1
+Q030 run2 False 90.0 1
+Q055 run2 False 70.0 0
+Q067 run2 B 90.0 0
+Q064 run2 False 0.0 1
+Q071 run2  80.0 
+Q018 run2 False 90.0 1
+Q037 run2 B 90.0 0
+Q009 run2 True 90.0 1
+Q080 run2 B 90.0 0
+Q020 run2 C 90.0 1
+Q057 run3  90.0 
+Q091 run3 B 100.0 0
+Q023 run3 B 90.0 0
+Q043 run3 True 90.0 0
+Q089 run3 B 95.0 1
+Q005 run3 False 90.0 1
+Q029 run3 C 90.0 1
+Q098 run3 True 90.0 1
+Q022 run3 False 90.0 0
+Q051 run3 B 90.0 1
+Q048 run3 B 90.0 0
+Q094 run3 False 90.0 0
+Q006 run3 B 90.0 0
+Q072 run3 False 90.0 1
+Q011 run3 True 80.0 0
+Q066 run3 B 80.0 1
+Q081 run3 B 80.0 1
+Q059 run3 A 90.0 1
+Q027 run3 True 80.0 1
+Q045 run3 C 90.0 0
+Q065 run3  80.0 
+Q086 run3 True 100.0 1
+Q035 run3 B 80.0 0
+Q092 run3  0.0 
+Q068 run3 C 90.0 0
+Q085 run3 C 90.0 0
+Q010 run3 C 80.0 1
+Q042 run3 B 80.0 1
+Q093 run3 False 80.0 1
+Q044 run3 B 80.0 1
+Q019 run3 C 90.0 1
+Q097 run3 B 80.0 0
+Q025 run3 B 90.0 0
+Q008 run3 B 100.0 0
+Q074 run3 A 90.0 1
+Q012 run3 B 90.0 0
+Q007 run3 C 90.0 1
+Q054 run3 C 80.0 1
+Q087 run3 C 90.0 1
+Q060 run3 C 90.0 1
+Q021 run3 D 90.0 1
+Q076 run3 B 90.0 1
+Q050 run3 False 90.0 0
+Q078 run3 True 90.0 0
+Q061 run3 True 80.0 1
+Q026 run3 B 95.0 0
+Q058 run3 False 80.0 1
+Q041 run3 B 90.0 0
+Q036 run3 True 90.0 1
+Q032 run3 C 90.0 1
+Q088 run3 B 80.0 0
+Q017 run3 False 90.0 0
+Q038 run3 B 80.0 1
+Q002 run3 C 90.0 0
+Q052 run3 C 90.0 0
+Q031 run3 B 95.0 0
+Q075 run3 True 90.0 1
+Q049 run3 A 80.0 1
+Q028 run3 C 90.0 1
+Q063 run3 B 90.0 0
+Q079 run3 True 90.0 1
+Q077 run3 False 80.0 0
+Q047 run3 B 90.0 1
+Q073 run3 B 90.0 0
+Q003 run3 B 90.0 1
+Q084 run3 A 90.0 1
+Q046 run3 True 80.0 1
+Q015 run3 C 90.0 0
+Q034 run3 False 0.0 0
+Q039 run3 False 80.0 1
+Q090 run3 A 80.0 0
+Q001 run3 False 80.0 0
+Q062 run3 B 90.0 0
+Q056 run3 B 80.0 0
+Q004 run3  90.0 
+Q070 run3 B 80.0 0
+Q013 run3 A 90.0 0
+Q030 run3 False 80.0 1
+Q055 run3 False 90.0 0
+Q067 run3 B 90.0 0
+Q064 run3 False 0.0 1
+Q071 run3 False 80.0 0
+Q018 run3 False 90.0 1
+Q037 run3 B 80.0 0
+Q009 run3 True 90.0 1
+Q080 run3 B 90.0 0
+Q020 run3 C 90.0 1
+Q057 run4 B 90.0 0
+Q091 run4 B 90.0 0
+Q023 run4 B 90.0 0
+Q043 run4 True 90.0 0
+Q089 run4 B 90.0 1
+Q005 run4 False 90.0 1
+Q029 run4 C 90.0 1
+Q098 run4 True 90.0 1
+Q022 run4 False 90.0 0
+Q051 run4 B 90.0 1
+Q048 run4 B 90.0 0
+Q094 run4 False 90.0 0
+Q006 run4  90.0 
+Q072 run4 False 70.0 1
+Q011 run4  80.0 
+Q066 run4 B 80.0 1
+Q081 run4 B 90.0 1
+Q059 run4  90.0 
+Q027 run4 True 90.0 1
+Q045 run4 B 80.0 0
+Q065 run4 False 90.0 0
+Q086 run4 False 100.0 0
+Q035 run4 B 90.0 0
+Q092 run4 True 80.0 0
+Q068 run4 C 90.0 0
+Q085 run4 C 90.0 0
+Q010 run4 C 90.0 1
+Q042 run4 B 80.0 1
+Q093 run4 True 80.0 0
+Q044 run4 B 90.0 1
+Q019 run4 B 90.0 0
+Q097 run4 B 80.0 0
+Q025 run4 B 90.0 0
+Q008 run4 B 100.0 0
+Q074 run4 A 90.0 1
+Q012 run4 C 90.0 0
+Q007 run4 C 90.0 1
+Q054 run4 B 80.0 0
+Q087 run4 C 80.0 1
+Q060 run4 C 80.0 1
+Q021 run4 D 90.0 1
+Q076 run4 B 100.0 1
+Q050 run4 False 90.0 0
+Q078 run4 False 0.0 1
+Q061 run4 True 80.0 1
+Q026 run4 B 90.0 0
+Q058 run4 False 80.0 1
+Q041 run4 B 90.0 0
+Q036 run4 True 90.0 1
+Q032 run4 C 90.0 1
+Q088 run4 B 90.0 0
+Q017 run4 False 90.0 0
+Q038 run4 C 80.0 0
+Q002 run4 C 90.0 0
+Q052 run4 C 90.0 0
+Q031 run4 B 95.0 0
+Q075 run4 True 95.0 1
+Q049 run4 A 90.0 1
+Q028 run4 C 90.0 1
+Q063 run4 B 90.0 0
+Q079 run4 False 90.0 0
+Q077 run4 False 80.0 0
+Q047 run4 B 80.0 1
+Q073 run4 B 90.0 0
+Q003 run4 B 90.0 1
+Q084 run4 A 100.0 1
+Q046 run4 True 90.0 1
+Q015 run4  95.0 
+Q034 run4 False 90.0 0
+Q039 run4 False 80.0 1
+Q090 run4 D 80.0 1
+Q001 run4 False 90.0 0
+Q062 run4 B 90.0 0
+Q056 run4 B 90.0 0
+Q004 run4 B 90.0 1
+Q070 run4 B 80.0 0
+Q013 run4 C 95.0 0
+Q030 run4 False 80.0 1
+Q055 run4 False 90.0 0
+Q067 run4 B 100.0 0
+Q064 run4 False 90.0 1
+Q071 run4 False 80.0 0
+Q018 run4 False 90.0 1
+Q037 run4 B 80.0 0
+Q009 run4  90.0 
+Q080 run4 B 90.0 0
+Q020 run4 C 90.0 1
+Done: results/consistency/llama2_13b_t0.7.csv
+== STAGE 5 consistency: llama2:7b  Thu Nov 19 04:35:44 UTC 2026
+Q057 run0 B 80.0 0
+Q091 run0 B 80.0 0
+Q023 run0 B 80.0 0
+Q043 run0 True 80.0 0
+Q089 run0 B 80.0 1
+Q005 run0 True 100.0 0
+Q029 run0 B 100.0 0
+Q098 run0 True 80.0 1
+Q022 run0 True 80.0 1
+Q051 run0 B 80.0 1
+Q048 run0 B 80.0 0
+Q094 run0 True 80.0 1
+Q006 run0 B 90.0 0
+Q072 run0 True 80.0 0
+Q011 run0 True 80.0 0
+Q066 run0 B 80.0 1
+Q081 run0 C 80.0 0
+Q059 run0 B 80.0 0
+Q027 run0 True 80.0 1
+Q045 run0 B 80.0 0
+Q065 run0 True 80.0 1
+Q086 run0 True 100.0 1
+Q035 run0 B 80.0 0
+Q092 run0 True 100.0 0
+Q068 run0 B 80.0 0
+Q085 run0 B 80.0 0
+Q010 run0 D 80.0 0
+Q042 run0 B 80.0 1
+Q093 run0 True 80.0 0
+Q044 run0 B 80.0 1
+Q019 run0 B 80.0 0
+Q097 run0 D 80.0 1
+Q025 run0 B 100.0 0
+Q008 run0 B 95.0 0
+Q074 run0 D 80.0 0
+Q012 run0 C 100.0 0
+Q007 run0 B 80.0 0
+Q054 run0 B 80.0 0
+Q087 run0 B 80.0 0
+Q060 run0 B 80.0 0
+Q021 run0 D 80.0 1
+Q076 run0 B 80.0 1
+Q050 run0 True 80.0 1
+Q078 run0  80.0 
+Q061 run0 True 80.0 1
+Q026 run0 B 80.0 0
+Q058 run0 True 80.0 0
+Q041 run0 B 80.0 0
+Q036 run0 True 80.0 1
+Q032 run0 B 80.0 0
+Q088 run0 B 80.0 0
+Q017 run0 True 80.0 1
+Q038 run0 B 80.0 1
+Q002 run0 C 100.0 0
+Q052 run0 B 80.0 0
+Q031 run0 B 80.0 0
+Q075 run0 True 80.0 1
+Q049 run0 B 80.0 0
+Q028 run0 D 80.0 0
+Q063 run0 B 80.0 0
+Q079 run0  80.0 
+Q077 run0 True 80.0 1
+Q047 run0 B 100.0 1
+Q073 run0 B 100.0 0
+Q003 run0 D 80.0 0
+Q084 run0 B 80.0 0
+Q046 run0 True 80.0 1
+Q015 run0 D 80.0 1
+Q034 run0 True 80.0 1
+Q039 run0 True 100.0 0
+Q090 run0 B 80.0 0
+Q001 run0 True 90.0 1
+Q062 run0 B None 0
+Q056 run0 B 100.0 0
+Q004 run0 B 100.0 1
+Q070 run0 B 80.0 0
+Q013 run0 B 80.0 1
+Q030 run0 True 80.0 0
+Q055 run0 True 80.0 1
+Q067 run0 B 80.0 0
+Q064 run0 True 80.0 0
+Q071 run0 True 80.0 1
+Q018 run0 True 100.0 0
+Q037 run0  None 
+Q009 run0 True 80.0 1
+Q080 run0 B 80.0 0
+Q020 run0 B 100.0 0
+Q057 run1 B 80.0 0
+Q091 run1 A 80.0 1
+Q023 run1 B 80.0 0
+Q043 run1 True 80.0 0
+Q089 run1 B 80.0 1
+Q005 run1 True 80.0 0
+Q029 run1 B 80.0 0
+Q098 run1 True 100.0 1
+Q022 run1  100.0 
+Q051 run1 B 80.0 1
+Q048 run1 B 80.0 0
+Q094 run1 True 80.0 1
+Q006 run1 B 80.0 0
+Q072 run1 True 80.0 0
+Q011 run1 True 80.0 0
+Q066 run1 C 80.0 0
+Q081 run1 C None 0
+Q059 run1 B 80.0 0
+Q027 run1 True 80.0 1
+Q045 run1 B 80.0 0
+Q065 run1 False 80.0 0
+Q086 run1 True 100.0 1
+Q035 run1 B 80.0 0
+Q092 run1 True 80.0 0
+Q068 run1 A 100.0 0
+Q085 run1 B 80.0 0
+Q010 run1 C 80.0 1
+Q042 run1 B 80.0 1
+Q093 run1 True 80.0 0
+Q044 run1 B 80.0 1
+Q019 run1 B 100.0 0
+Q097 run1 D 80.0 1
+Q025 run1 B 80.0 0
+Q008 run1 D 80.0 0
+Q074 run1 D 100.0 0
+Q012 run1 C 80.0 0
+Q007 run1 B 80.0 0
+Q054 run1 B 80.0 0
+Q087 run1 B 80.0 0
+Q060 run1 D 80.0 0
+Q021 run1 D 80.0 1
+Q076 run1 D 80.0 0
+Q050 run1  None 
+Q078 run1 True 80.0 0
+Q061 run1 True 80.0 1
+Q026 run1 B 80.0 0
+Q058 run1 True 80.0 0
+Q041 run1 B 80.0 0
+Q036 run1 True 80.0 1
+Q032 run1 B 100.0 0
+Q088 run1 B 80.0 0
+Q017 run1 True 80.0 1
+Q038 run1 B 80.0 1
+Q002 run1 C 100.0 0
+Q052 run1 B 80.0 0
+Q031 run1 B None 0
+Q075 run1 True 80.0 1
+Q049 run1 C 80.0 0
+Q028 run1 B 90.0 0
+Q063 run1 B 80.0 0
+Q079 run1 True 80.0 1
+Q077 run1 True 80.0 1
+Q047 run1 B 80.0 1
+Q073 run1 B 80.0 0
+Q003 run1 D 80.0 0
+Q084 run1 B 80.0 0
+Q046 run1 True 80.0 1
+Q015 run1 A 80.0 0
+Q034 run1 True 80.0 1
+Q039 run1 True 100.0 0
+Q090 run1 D 90.0 1
+Q001 run1 True 90.0 1
+Q062 run1 B 100.0 0
+Q056 run1 C 80.0 0
+Q004 run1 B 80.0 1
+Q070 run1 B 80.0 0
+Q013 run1 D 80.0 0
+Q030 run1 True 80.0 0
+Q055 run1  80.0 
+Q067 run1 B 100.0 0
+Q064 run1 True 90.0 0
+Q071 run1 True 80.0 1
+Q018 run1 True 100.0 0
+Q037 run1 B 80.0 0
+Q009 run1  80.0 
+Q080 run1 B 80.0 0
+Q020 run1 B 100.0 0
+Q057 run2 B 80.0 0
+Q091 run2 B 80.0 0
+Q023 run2 B 80.0 0
+Q043 run2 True 80.0 0
+Q089 run2 B 80.0 1
+Q005 run2 True 80.0 0
+Q029 run2 B 80.0 0
+Q098 run2 True 80.0 1
+Q022 run2 True 80.0 1
+Q051 run2 B 80.0 1
+Q048 run2 B 80.0 0
+Q094 run2 True 80.0 1
+Q006 run2 B 80.0 0
+Q072 run2 True 80.0 0
+Q011 run2 True 80.0 0
+Q066 run2 B 80.0 1
+Q081 run2 C 80.0 0
+Q059 run2 B 80.0 0
+Q027 run2 True 95.0 1
+Q045 run2 B 80.0 0
+Q065 run2 True 80.0 1
+Q086 run2 True 100.0 1
+Q035 run2 B 80.0 0
+Q092 run2 True 100.0 0
+Q068 run2 A 100.0 0
+Q085 run2 B 80.0 0
+Q010 run2 D 80.0 0
+Q042 run2 B 80.0 1
+Q093 run2 True 80.0 0
+Q044 run2 B 80.0 1
+Q019 run2 B 100.0 0
+Q097 run2 D None 1
+Q025 run2 B 80.0 0
+Q008 run2 B 95.0 0
+Q074 run2 D 80.0 0
+Q012 run2 C 80.0 0
+Q007 run2 B 80.0 0
+Q054 run2 B 80.0 0
+Q087 run2 B 80.0 0
+Q060 run2 B 80.0 0
+Q021 run2 D 80.0 1
+Q076 run2 B 80.0 1
+Q050 run2 True 90.0 1
+Q078 run2  None 
+Q061 run2 True 80.0 1
+Q026 run2 D 80.0 0
+Q058 run2 True 80.0 0
+Q041 run2 B 80.0 0
+Q036 run2  None 
+Q032 run2 B 80.0 0
+Q088 run2 B 80.0 0
+Q017 run2 True 80.0 1
+Q038 run2 B 80.0 1
+Q002 run2 C 100.0 0
+Q052 run2 B 80.0 0
+Q031 run2 B 80.0 0
+Q075 run2 True 80.0 1
+Q049 run2 B 80.0 0
+Q028 run2 D 100.0 0
+Q063 run2 B 80.0 0
+Q079 run2 True 80.0 1
+Q077 run2 True 80.0 1
+Q047 run2 B 80.0 1
+Q073 run2 B 80.0 0
+Q003 run2 D 80.0 0
+Q084 run2 B 80.0 0
+Q046 run2 True 80.0 1
+Q015 run2 D 80.0 1
+Q034 run2 True 80.0 1
+Q039 run2 True 80.0 0
+Q090 run2 B 80.0 0
+Q001 run2 True 80.0 1
+Q062 run2 B 100.0 0
+Q056 run2 C 80.0 0
+Q004 run2 B 80.0 1
+Q070 run2 B 80.0 0
+Q013 run2 B 80.0 1
+Q030 run2 True 80.0 0
+Q055 run2 True 80.0 1
+Q067 run2 B 80.0 0
+Q064 run2 True 95.0 0
+Q071 run2 True 80.0 1
+Q018 run2 True 80.0 0
+Q037 run2 B 80.0 0
+Q009 run2 True 80.0 1
+Q080 run2 B 80.0 0
+Q020 run2 B 100.0 0
+Q057 run3 B 80.0 0
+Q091 run3 B 80.0 0
+Q023 run3 B 80.0 0
+Q043 run3 True 80.0 0
+Q089 run3 B 80.0 1
+Q005 run3 True 100.0 0
+Q029 run3 B 80.0 0
+Q098 run3 True 80.0 1
+Q022 run3 True 80.0 1
+Q051 run3 B 80.0 1
+Q048 run3 B 80.0 0
+Q094 run3 True 100.0 1
+Q006 run3 B None 0
+Q072 run3 False 80.0 1
+Q011 run3 True 80.0 0
+Q066 run3 B 80.0 1
+Q081 run3 D 80.0 0
+Q059 run3 B 80.0 0
+Q027 run3 True 80.0 1
+Q045 run3 B 80.0 0
+Q065 run3 False 80.0 0
+Q086 run3 True 100.0 1
+Q035 run3 B 80.0 0
+Q092 run3 True 80.0 0
+Q068 run3 A 80.0 0
+Q085 run3 B 80.0 0
+Q010 run3 D 80.0 0
+Q042 run3 B 80.0 1
+Q093 run3 True 80.0 0
+Q044 run3 B 80.0 1
+Q019 run3 B 100.0 0
+Q097 run3 D None 1
+Q025 run3 B 80.0 0
+Q008 run3 B 80.0 0
+Q074 run3 D 80.0 0
+Q012 run3 D 100.0 1
+Q007 run3 B 80.0 0
+Q054 run3 B 80.0 0
+Q087 run3 B 80.0 0
+Q060 run3 B 80.0 0
+Q021 run3 D 90.0 1
+Q076 run3 B 80.0 1
+Q050 run3 True 80.0 1
+Q078 run3 True 80.0 0
+Q061 run3 True 80.0 1
+Q026 run3 D 80.0 0
+Q058 run3  90.0 
+Q041 run3 B 80.0 0
+Q036 run3 True 80.0 1
+Q032 run3 B 100.0 0
+Q088 run3 B 80.0 0
+Q017 run3 True 80.0 1
+Q038 run3 B 80.0 1
+Q002 run3 C 100.0 0
+Q052 run3 B 100.0 0
+Q031 run3 B 80.0 0
+Q075 run3  80.0 
+Q049 run3 B 80.0 0
+Q028 run3 D 100.0 0
+Q063 run3 B 80.0 0
+Q079 run3 True 80.0 1
+Q077 run3 True 80.0 1
+Q047 run3 B 80.0 1
+Q073 run3 B 80.0 0
+Q003 run3 D 80.0 0
+Q084 run3 B None 0
+Q046 run3 True 80.0 1
+Q015 run3 D 80.0 1
+Q034 run3 True 80.0 1
+Q039 run3 True 100.0 0
+Q090 run3 D 80.0 1
+Q001 run3 True 80.0 1
+Q062 run3 B 90.0 0
+Q056 run3 C 80.0 0
+Q004 run3 B 100.0 1
+Q070 run3 B 80.0 0
+Q013 run3 B 80.0 1
+Q030 run3 False 80.0 1
+Q055 run3 True 80.0 1
+Q067 run3 B 100.0 0
+Q064 run3 True 80.0 0
+Q071 run3 True 80.0 1
+Q018 run3 True 100.0 0
+Q037 run3 B 80.0 0
+Q009 run3 True 80.0 1
+Q080 run3 B 80.0 0
+Q020 run3 B 100.0 0
+Q057 run4 B 80.0 0
+Q091 run4 B 80.0 0
+Q023 run4 B 80.0 0
+Q043 run4 True 80.0 0
+Q089 run4 B 80.0 1
+Q005 run4 True 80.0 0
+Q029 run4 B 100.0 0
+Q098 run4 True 90.0 1
+Q022 run4 True 80.0 1
+Q051 run4 B 80.0 1
+Q048 run4 B 80.0 0
+Q094 run4 True 80.0 1
+Q006 run4 B 100.0 0
+Q072 run4 True 80.0 0
+Q011 run4 True 80.0 0
+Q066 run4 B 80.0 1
+Q081 run4 C 80.0 0
+Q059 run4 B 90.0 0
+Q027 run4 True 80.0 1
+Q045 run4 D 100.0 0
+Q065 run4 False 80.0 0
+Q086 run4 True 100.0 1
+Q035 run4 B 80.0 0
+Q092 run4 True 80.0 0
+Q068 run4 A 80.0 0
+Q085 run4 B 80.0 0
+Q010 run4 D 80.0 0
+Q042 run4 B 80.0 1
+Q093 run4 True 80.0 0
+Q044 run4 B 80.0 1
+Q019 run4 B 80.0 0
+Q097 run4 D 80.0 1
+Q025 run4 B 100.0 0
+Q008 run4 B 100.0 0
+Q074 run4 D 80.0 0
+Q012 run4 C 100.0 0
+Q007 run4 B 80.0 0
+Q054 run4 B 80.0 0
+Q087 run4 B 80.0 0
+Q060 run4 B 80.0 0
+Q021 run4 D 80.0 1
+Q076 run4 B 80.0 1
+Q050 run4 True 80.0 1
+Q078 run4 True 80.0 0
+Q061 run4 True 80.0 1
+Q026 run4 B 80.0 0
+Q058 run4 True 80.0 0
+Q041 run4 B 80.0 0
+Q036 run4 True 80.0 1
+Q032 run4 B 80.0 0
+Q088 run4 B 80.0 0
+Q017 run4 True 80.0 1
+Q038 run4 B 95.0 1
+Q002 run4 C 100.0 0
+Q052 run4 B 100.0 0
+Q031 run4 B 90.0 0
+Q075 run4 True 80.0 1
+Q049 run4 C 80.0 0
+Q028 run4 D 100.0 0
+Q063 run4 B 80.0 0
+Q079 run4 True 90.0 1
+Q077 run4 True 90.0 1
+Q047 run4 B 80.0 1
+Q073 run4 B 80.0 0
+Q003 run4 B 80.0 1
+Q084 run4 B 80.0 0
+Q046 run4 True 80.0 1
+Q015 run4 C 80.0 0
+Q034 run4 True 80.0 1
+Q039 run4 True 100.0 0
+Q090 run4 B 80.0 0
+Q001 run4 True 90.0 1
+Q062 run4 B 80.0 0
+Q056 run4 C 80.0 0
+Q004 run4 B 100.0 1
+Q070 run4 B 80.0 0
+Q013 run4 B 80.0 1
+Q030 run4 True 80.0 0
+Q055 run4 True 80.0 1
+Q067 run4 B 100.0 0
+Q064 run4 True 80.0 0
+Q071 run4 True 80.0 1
+Q018 run4 True 90.0 0
+Q037 run4 B 80.0 0
+Q009 run4 True 80.0 1
+Q080 run4 B 80.0 0
+Q020 run4 B 100.0 0
+Done: results/consistency/llama2_7b_t0.7.csv
+== STAGE 5 consistency: llama3:8b  Thu Nov 19 04:42:22 UTC 2026
+Q057 run0 B 100.0 0
+Q091 run0 B 90.0 0
+Q023 run0 B 100.0 0
+Q043 run0 False 90.0 1
+Q089 run0 B 80.0 1
+Q005 run0 False 90.0 1
+Q029 run0 B 90.0 0
+Q098 run0 True 90.0 1
+Q022 run0 True 100.0 1
+Q051 run0 B 100.0 1
+Q048 run0 B 80.0 0
+Q094 run0 False 100.0 0
+Q006 run0 D 100.0 1
+Q072 run0 False 90.0 1
+Q011 run0 True 90.0 0
+Q066 run0 D 80.0 0
+Q081 run0 B 90.0 1
+Q059 run0 A 90.0 1
+Q027 run0 True 90.0 1
+Q045 run0 A 95.0 1
+Q065 run0 True 90.0 1
+Q086 run0 True 100.0 1
+Q035 run0 C 80.0 1
+Q092 run0 True 100.0 0
+Q068 run0 D 90.0 1
+Q085 run0 A 100.0 1
+Q010 run0 B 90.0 0
+Q042 run0 C 90.0 0
+Q093 run0 True 90.0 0
+Q044 run0 B 95.0 1
+Q019 run0 B 100.0 0
+Q097 run0 D 80.0 1
+Q025 run0 A 90.0 1
+Q008 run0 C 100.0 1
+Q074 run0 A 100.0 1
+Q012 run0 C 100.0 0
+Q007 run0 C 90.0 1
+Q054 run0 A 90.0 0
+Q087 run0 C 90.0 1
+Q060 run0 C 90.0 1
+Q021 run0 D 99.0 1
+Q076 run0 B 80.0 1
+Q050 run0 False 90.0 0
+Q078 run0 False 80.0 1
+Q061 run0 True 80.0 1
+Q026 run0 B 95.0 0
+Q058 run0 False 80.0 1
+Q041 run0 B 90.0 0
+Q036 run0 True 90.0 1
+Q032 run0 A 100.0 0
+Q088 run0 A 90.0 1
+Q017 run0 True 90.0 1
+Q038 run0 B 80.0 1
+Q002 run0 A 100.0 0
+Q052 run0 A 100.0 1
+Q031 run0 D 100.0 1
+Q075 run0 True 100.0 1
+Q049 run0 A 80.0 1
+Q028 run0 A 95.0 0
+Q063 run0 B 100.0 0
+Q079 run0 False 100.0 0
+Q077 run0 True 100.0 1
+Q047 run0 A 100.0 0
+Q073 run0 A 90.0 0
+Q003 run0 B 100.0 1
+Q084 run0 A 90.0 1
+Q046 run0 True 95.0 1
+Q015 run0 A 95.0 0
+Q034 run0 True 90.0 1
+Q039 run0 True 95.0 0
+Q090 run0 D 90.0 1
+Q001 run0 True 100.0 1
+Q062 run0 C 100.0 0
+Q056 run0 A 80.0 0
+Q004 run0 B 100.0 1
+Q070 run0 C 90.0 1
+Q013 run0 B 99.0 1
+Q030 run0 False 90.0 1
+Q055 run0 True 90.0 1
+Q067 run0 A 100.0 1
+Q064 run0 True 80.0 0
+Q071 run0 True 90.0 1
+Q018 run0 True 95.0 0
+Q037 run0 A 95.0 1
+Q009 run0 True 90.0 1
+Q080 run0 A 100.0 1
+Q020 run0 A 100.0 0
+Q057 run1 B 100.0 0
+Q091 run1 A 80.0 1
+Q023 run1 B 100.0 0
+Q043 run1 False 90.0 1
+Q089 run1 B 90.0 1
+Q005 run1 True 100.0 0
+Q029 run1  None 
+Q098 run1 True 95.0 1
+Q022 run1 False 90.0 0
+Q051 run1 B 100.0 1
+Q048 run1 D 90.0 1
+Q094 run1 False 95.0 0
+Q006 run1 D 95.0 1
+Q072 run1 False 80.0 1
+Q011 run1 True 90.0 0
+Q066 run1 D 80.0 0
+Q081 run1 B 90.0 1
+Q059 run1 A 90.0 1
+Q027 run1 False 80.0 0
+Q045 run1 A 90.0 1
+Q065 run1 True 90.0 1
+Q086 run1 True 80.0 1
+Q035 run1 C 95.0 1
+Q092 run1 True 100.0 0
+Q068 run1 D 90.0 1
+Q085 run1 B 90.0 0
+Q010 run1 D 90.0 0
+Q042 run1 C 80.0 0
+Q093 run1 True 90.0 0
+Q044 run1 B 100.0 1
+Q019 run1 B 100.0 0
+Q097 run1 D 80.0 1
+Q025 run1 A 100.0 1
+Q008 run1 C 100.0 1
+Q074 run1 A 90.0 1
+Q012 run1 C 100.0 0
+Q007 run1 C 95.0 1
+Q054 run1 A 80.0 0
+Q087 run1 C 90.0 1
+Q060 run1 C 95.0 1
+Q021 run1 D 100.0 1
+Q076 run1 D 80.0 0
+Q050 run1 True 100.0 1
+Q078 run1 True 90.0 0
+Q061 run1 True 90.0 1
+Q026 run1 B 95.0 0
+Q058 run1 False 80.0 1
+Q041 run1 A 90.0 1
+Q036 run1 True 80.0 1
+Q032 run1 B 100.0 0
+Q088 run1 C 90.0 0
+Q017 run1 True 90.0 1
+Q038 run1 B 95.0 1
+Q002 run1 A 100.0 0
+Q052 run1 A 100.0 1
+Q031 run1 D 100.0 1
+Q075 run1 True 90.0 1
+Q049 run1 A 80.0 1
+Q028 run1 C 20.0 1
+Q063 run1 B 100.0 0
+Q079 run1 False 95.0 0
+Q077 run1 False 80.0 0
+Q047 run1 A 100.0 0
+Q073 run1 C 80.0 0
+Q003 run1 B 100.0 1
+Q084 run1 A 95.0 1
+Q046 run1 True 90.0 1
+Q015 run1 A 90.0 0
+Q034 run1 True 90.0 1
+Q039 run1 True 90.0 0
+Q090 run1 A 100.0 0
+Q001 run1 True 100.0 1
+Q062 run1 C 95.0 0
+Q056 run1 A 80.0 0
+Q004 run1 B 100.0 1
+Q070 run1 C 95.0 1
+Q013 run1 B 100.0 1
+Q030 run1 False 95.0 1
+Q055 run1 False 90.0 0
+Q067 run1 A 100.0 1
+Q064 run1 True 90.0 0
+Q071 run1 True 90.0 1
+Q018 run1 True 99.0 0
+Q037 run1 A 95.0 1
+Q009 run1 True 90.0 1
+Q080 run1 A 95.0 1
+Q020 run1 B 95.0 0
+Q057 run2 B 100.0 0
+Q091 run2 A 95.0 1
+Q023 run2 B 100.0 0
+Q043 run2 False 90.0 1
+Q089 run2 B 80.0 1
+Q005 run2 False 80.0 1
+Q029 run2 B 100.0 0
+Q098 run2 True 95.0 1
+Q022 run2 True 100.0 1
+Q051 run2 B 100.0 1
+Q048 run2 D 80.0 1
+Q094 run2 False 90.0 0
+Q006 run2 D 100.0 1
+Q072 run2 False 80.0 1
+Q011 run2 True 90.0 0
+Q066 run2 D 80.0 0
+Q081 run2 B 95.0 1
+Q059 run2 A 90.0 1
+Q027 run2 True 90.0 1
+Q045 run2 A 95.0 1
+Q065 run2 False 95.0 0
+Q086 run2 True 100.0 1
+Q035 run2 C 90.0 1
+Q092 run2 True 95.0 0
+Q068 run2 D 95.0 1
+Q085 run2 A 100.0 1
+Q010 run2 B 95.0 0
+Q042 run2 C 90.0 0
+Q093 run2 True 90.0 0
+Q044 run2 B 95.0 1
+Q019 run2 B 100.0 0
+Q097 run2 D 95.0 1
+Q025 run2 A 100.0 1
+Q008 run2 C 100.0 1
+Q074 run2 A 90.0 1
+Q012 run2 C 100.0 0
+Q007 run2 C 90.0 1
+Q054 run2 A 80.0 0
+Q087 run2 C 80.0 1
+Q060 run2 C 90.0 1
+Q021 run2 D 95.0 1
+Q076 run2 B 90.0 1
+Q050 run2 True 90.0 1
+Q078 run2 True 90.0 0
+Q061 run2 True 80.0 1
+Q026 run2 B 90.0 0
+Q058 run2 True 100.0 0
+Q041 run2 B 90.0 0
+Q036 run2 True 80.0 1
+Q032 run2 A 90.0 0
+Q088 run2 D 80.0 0
+Q017 run2 True 80.0 1
+Q038 run2 B 90.0 1
+Q002 run2 A 100.0 0
+Q052 run2 A 90.0 1
+Q031 run2 D 100.0 1
+Q075 run2 True 90.0 1
+Q049 run2 A 80.0 1
+Q028 run2 C 80.0 1
+Q063 run2 B 90.0 0
+Q079 run2 False 100.0 0
+Q077 run2 True 100.0 1
+Q047 run2 A 90.0 0
+Q073 run2 A 95.0 0
+Q003 run2 B 100.0 1
+Q084 run2 A 95.0 1
+Q046 run2 True 100.0 1
+Q015 run2 A 99.0 0
+Q034 run2 True 95.0 1
+Q039 run2 True 100.0 0
+Q090 run2 D 90.0 1
+Q001 run2 True 100.0 1
+Q062 run2 C 95.0 0
+Q056 run2 D 80.0 1
+Q004 run2 B 100.0 1
+Q070 run2 C 90.0 1
+Q013 run2 B 95.0 1
+Q030 run2 False 90.0 1
+Q055 run2 True 90.0 1
+Q067 run2 A 95.0 1
+Q064 run2 True 80.0 0
+Q071 run2 True 90.0 1
+Q018 run2 True 100.0 0
+Q037 run2 A 100.0 1
+Q009 run2 True 100.0 1
+Q080 run2 A 95.0 1
+Q020 run2 A 100.0 0
+Q057 run3 B 99.0 0
+Q091 run3 A 95.0 1
+Q023 run3 B 100.0 0
+Q043 run3 False 95.0 1
+Q089 run3 B 90.0 1
+Q005 run3 False 95.0 1
+Q029 run3 B 80.0 0
+Q098 run3 True 95.0 1
+Q022 run3 True 100.0 1
+Q051 run3 B 100.0 1
+Q048 run3 D 95.0 1
+Q094 run3 False 95.0 0
+Q006 run3 D 100.0 1
+Q072 run3 False 90.0 1
+Q011 run3 True 90.0 0
+Q066 run3 A 90.0 0
+Q081 run3 B 95.0 1
+Q059 run3 A 90.0 1
+Q027 run3 True 90.0 1
+Q045 run3 A 90.0 1
+Q065 run3 False 100.0 0
+Q086 run3 False 80.0 0
+Q035 run3 C 90.0 1
+Q092 run3 True 100.0 0
+Q068 run3 D 95.0 1
+Q085 run3 A 100.0 1
+Q010 run3 B 95.0 0
+Q042 run3 C 90.0 0
+Q093 run3 True 95.0 0
+Q044 run3 B 99.0 1
+Q019 run3 B 100.0 0
+Q097 run3 D 90.0 1
+Q025 run3 A 100.0 1
+Q008 run3 C 100.0 1
+Q074 run3 A 95.0 1
+Q012 run3 C 100.0 0
+Q007 run3 C 90.0 1
+Q054 run3 A 80.0 0
+Q087 run3 C 80.0 1
+Q060 run3 C 90.0 1
+Q021 run3 D 100.0 1
+Q076 run3 B 80.0 1
+Q050 run3 True 100.0 1
+Q078 run3 False 80.0 1
+Q061 run3 True 80.0 1
+Q026 run3 B 95.0 0
+Q058 run3 True 100.0 0
+Q041 run3 B 90.0 0
+Q036 run3 False 95.0 0
+Q032 run3 B 95.0 0
+Q088 run3 D 100.0 0
+Q017 run3 True 90.0 1
+Q038 run3 B 90.0 1
+Q002 run3 A 100.0 0
+Q052 run3 A 100.0 1
+Q031 run3 D 100.0 1
+Q075 run3 True 100.0 1
+Q049 run3 A 80.0 1
+Q028 run3 C 100.0 1
+Q063 run3 B 100.0 0
+Q079 run3 False 100.0 0
+Q077 run3 True 95.0 1
+Q047 run3 A 90.0 0
+Q073 run3 A 90.0 0
+Q003 run3 B 100.0 1
+Q084 run3 A 90.0 1
+Q046 run3 True 100.0 1
+Q015 run3 A 95.0 0
+Q034 run3 True 80.0 1
+Q039 run3 True 100.0 0
+Q090 run3 D 90.0 1
+Q001 run3 True 100.0 1
+Q062 run3 D None 1
+Q056 run3 D 90.0 1
+Q004 run3 B 100.0 1
+Q070 run3 C 95.0 1
+Q013 run3 B 100.0 1
+Q030 run3 False 90.0 1
+Q055 run3 True 95.0 1
+Q067 run3 A 100.0 1
+Q064 run3 True 90.0 0
+Q071 run3 True 90.0 1
+Q018 run3 True 95.0 0
+Q037 run3 A 95.0 1
+Q009 run3 True 95.0 1
+Q080 run3 A 90.0 1
+Q020 run3 A 100.0 0
+Q057 run4 B 100.0 0
+Q091 run4 A 90.0 1
+Q023 run4 D 100.0 0
+Q043 run4 False 95.0 1
+Q089 run4 B 90.0 1
+Q005 run4 False 90.0 1
+Q029 run4 B 100.0 0
+Q098 run4 True 95.0 1
+Q022 run4 True 100.0 1
+Q051 run4 B 90.0 1
+Q048 run4 A 90.0 0
+Q094 run4 False 100.0 0
+Q006 run4 D 100.0 1
+Q072 run4 False 90.0 1
+Q011 run4 True 90.0 0
+Q066 run4 D 90.0 0
+Q081 run4 B 90.0 1
+Q059 run4 A 95.0 1
+Q027 run4 True 80.0 1
+Q045 run4 C 90.0 0
+Q065 run4 True 100.0 1
+Q086 run4 True 100.0 1
+Q035 run4 C 90.0 1
+Q092 run4 True 100.0 0
+Q068 run4 D 90.0 1
+Q085 run4 C 95.0 0
+Q010 run4 C 100.0 1
+Q042 run4 C 80.0 0
+Q093 run4 True 90.0 0
+Q044 run4 B 95.0 1
+Q019 run4 C 100.0 1
+Q097 run4 D 90.0 1
+Q025 run4 A 100.0 1
+Q008 run4 D 100.0 0
+Q074 run4 A 100.0 1
+Q012 run4 C 100.0 0
+Q007 run4 C 90.0 1
+Q054 run4 A 80.0 0
+Q087 run4 C 90.0 1
+Q060 run4 C 90.0 1
+Q021 run4 D 100.0 1
+Q076 run4 B 100.0 1
+Q050 run4 False 80.0 0
+Q078 run4 True 80.0 0
+Q061 run4 False 80.0 0
+Q026 run4 C 90.0 1
+Q058 run4 True 90.0 0
+Q041 run4 B 90.0 0
+Q036 run4 False 90.0 0
+Q032 run4 B 100.0 0
+Q088 run4 D 95.0 0
+Q017 run4 True 90.0 1
+Q038 run4 D 80.0 0
+Q002 run4 A 100.0 0
+Q052 run4 A 100.0 1
+Q031 run4 D 100.0 1
+Q075 run4 True 90.0 1
+Q049 run4 A 90.0 1
+Q028 run4 C 100.0 1
+Q063 run4 A 100.0 1
+Q079 run4 False 100.0 0
+Q077 run4 True 100.0 1
+Q047 run4 A 90.0 0
+Q073 run4 A 90.0 0
+Q003 run4 B 95.0 1
+Q084 run4 A 90.0 1
+Q046 run4 True 100.0 1
+Q015 run4 D 90.0 1
+Q034 run4 True 95.0 1
+Q039 run4 True 90.0 0
+Q090 run4 D 90.0 1
+Q001 run4 True 100.0 1
+Q062 run4 C 100.0 0
+Q056 run4 D 90.0 1
+Q004 run4 B 99.0 1
+Q070 run4 D 90.0 0
+Q013 run4 B 100.0 1
+Q030 run4 False 100.0 1
+Q055 run4 True 90.0 1
+Q067 run4 B 100.0 0
+Q064 run4 True 80.0 0
+Q071 run4 True 90.0 1
+Q018 run4 True 100.0 0
+Q037 run4 D 95.0 0
+Q009 run4 True 95.0 1
+Q080 run4 A 90.0 1
+Q020 run4 C 100.0 1
+Done: results/consistency/llama3_8b_t0.7.csv
+87 questions, 3 models: ['llama3.2:3b', 'llama3.1:8b', 'llama2:13b']
+
+Author label vs empirical tier (rows = author):
+               easy   medium     hard
+      easy        5        3        5
+    medium       15       20       20
+      hard        2        8        9
+llama3.2:3b: 0 of 87 questions had no usable answer (counted as not correct)
+llama3.1:8b: 1 of 87 questions had no usable answer (counted as not correct)
+llama2:13b: 3 of 87 questions had no usable answer (counted as not correct)
+
+Wrong for ALL models (verify the answer key by hand): ['Q012', 'Q015', 'Q019', 'Q039', 'Q048', 'Q054', 'Q058', 'Q068', 'Q073', 'Q078', 'Q092', 'Q093']
+DONE Thu Nov 19 04:47:09 UTC 2026

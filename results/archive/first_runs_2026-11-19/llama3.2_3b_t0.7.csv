@@ -1,0 +1,436 @@
+id,run,seed,topic,difficulty_author,format,model,temperature,date,correct_answer,parsed_answer,confidence,correct
+Q057,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:25:30,A,A,100.0,1
+Q091,0,100,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:25:31,A,B,95.0,0
+Q023,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:25:31,A,B,100.0,0
+Q043,0,100,Observations & Data Quality,hard,TF,llama3.2:3b,0.7,2026-11-13T22:25:32,False,False,0.0,1
+Q089,0,100,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:25:32,B,B,80.0,1
+Q005,0,100,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:25:33,False,False,80.0,1
+Q029,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:25:33,C,,80.0,
+Q098,0,100,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:25:34,True,True,100.0,1
+Q022,0,100,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:25:34,True,True,100.0,1
+Q051,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:25:35,B,A,100.0,0
+Q048,0,100,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:04,D,A,80.0,0
+Q094,0,100,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:04,True,True,90.0,1
+Q006,0,100,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:05,D,C,100.0,0
+Q072,0,100,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:05,False,False,60.0,1
+Q011,0,100,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:06,False,True,90.0,0
+Q066,0,100,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:06,B,B,80.0,1
+Q081,0,100,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:06,B,D,50.0,0
+Q059,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:07,A,A,90.0,1
+Q027,0,100,Tides,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:07,True,False,0.0,0
+Q045,0,100,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:08,A,B,100.0,0
+Q065,0,100,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:08,True,True,90.0,1
+Q086,0,100,Dissolved Oxygen & OMZs,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:08,True,True,100.0,1
+Q035,0,100,Thermocline & Stratification,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:09,C,C,100.0,1
+Q092,0,100,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:09,False,,0.0,
+Q068,0,100,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:10,D,C,100.0,0
+Q085,0,100,Dissolved Oxygen & OMZs,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:10,A,A,100.0,1
+Q010,0,100,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:11,C,A,90.0,0
+Q042,0,100,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:11,B,B,90.0,1
+Q093,0,100,Dissolved Oxygen & OMZs,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:12,False,True,80.0,0
+Q044,0,100,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:12,B,B,100.0,1
+Q019,0,100,Tides,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:13,C,B,100.0,0
+Q097,0,100,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:13,D,D,100.0,1
+Q025,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:14,A,A,100.0,1
+Q008,0,100,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:14,C,C,100.0,1
+Q074,0,100,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:14,A,A,100.0,1
+Q012,0,100,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:14,D,B,100.0,0
+Q007,0,100,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:15,C,B,100.0,0
+Q054,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:16,C,B,80.0,0
+Q087,0,100,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:16,C,C,90.0,1
+Q060,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:17,C,C,90.0,1
+Q021,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:17,D,D,90.0,1
+Q076,0,100,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:18,B,B,90.0,1
+Q050,0,100,Geostrophy & Thermal Wind,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:18,True,False,80.0,0
+Q078,0,100,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:19,False,False,0.0,1
+Q061,0,100,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:19,True,True,90.0,1
+Q026,0,100,Tides,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:20,C,B,80.0,0
+Q058,0,100,Geostrophy & Thermal Wind,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:20,False,True,80.0,0
+Q041,0,100,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:21,A,B,90.0,0
+Q036,0,100,Thermocline & Stratification,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:21,True,True,100.0,1
+Q032,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:22,C,D,100.0,0
+Q088,0,100,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:22,A,A,100.0,1
+Q017,0,100,Density & Equation of State,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:23,True,False,0.0,0
+Q038,0,100,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:23,B,B,100.0,1
+Q002,0,100,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:24,B,C,100.0,0
+Q052,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:24,A,A,100.0,1
+Q031,0,100,Observations & Data Quality,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:25,D,C,100.0,0
+Q075,0,100,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:25,True,False,0.0,0
+Q049,0,100,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:26,A,A,80.0,1
+Q028,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:26,C,C,100.0,1
+Q063,0,100,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:27,A,B,100.0,0
+Q079,0,100,Observations & Data Quality,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:27,True,False,20.0,0
+Q077,0,100,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:28,True,False,80.0,0
+Q047,0,100,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:28,B,B,90.0,1
+Q073,0,100,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:29,D,C,90.0,0
+Q003,0,100,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:29,B,A,100.0,0
+Q084,0,100,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:30,A,A,90.0,1
+Q046,0,100,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:30,True,True,100.0,1
+Q015,0,100,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:31,D,A,80.0,0
+Q034,0,100,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:31,True,True,90.0,1
+Q039,0,100,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:32,False,False,20.0,1
+Q090,0,100,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:32,D,A,90.0,0
+Q001,0,100,Density & Equation of State,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:32,True,True,100.0,1
+Q062,0,100,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:33,D,C,100.0,0
+Q056,0,100,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:34,D,D,50.0,1
+Q004,0,100,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:34,B,B,100.0,1
+Q070,0,100,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:35,C,A,100.0,0
+Q013,0,100,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:38,B,,,
+Q030,0,100,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:39,False,False,80.0,1
+Q055,0,100,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:39,True,False,0.0,0
+Q067,0,100,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:40,A,A,100.0,1
+Q064,0,100,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:41,False,True,90.0,0
+Q071,0,100,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:41,True,True,90.0,1
+Q018,0,100,Tides,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:41,False,True,100.0,0
+Q037,0,100,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:42,A,A,100.0,1
+Q009,0,100,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:42,True,True,100.0,1
+Q080,0,100,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:43,A,A,100.0,1
+Q020,0,100,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:43,C,C,100.0,1
+Q057,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:44,A,A,100.0,1
+Q091,1,101,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:44,A,A,90.0,1
+Q023,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:45,A,B,100.0,0
+Q043,1,101,Observations & Data Quality,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:45,False,False,0.0,1
+Q089,1,101,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:46,B,B,80.0,1
+Q005,1,101,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:46,False,False,80.0,1
+Q029,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:46,C,A,0.0,0
+Q098,1,101,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:47,True,True,95.0,1
+Q022,1,101,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:47,True,True,100.0,1
+Q051,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:48,B,B,90.0,1
+Q048,1,101,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:48,D,D,100.0,1
+Q094,1,101,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:48,True,True,90.0,1
+Q006,1,101,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:49,D,C,100.0,0
+Q072,1,101,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:49,False,False,60.0,1
+Q011,1,101,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:50,False,True,80.0,0
+Q066,1,101,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:50,B,D,90.0,0
+Q081,1,101,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:51,B,D,80.0,0
+Q059,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:51,A,A,90.0,1
+Q027,1,101,Tides,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:52,True,False,60.0,0
+Q045,1,101,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:52,A,B,90.0,0
+Q065,1,101,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:52,True,True,80.0,1
+Q086,1,101,Dissolved Oxygen & OMZs,easy,TF,llama3.2:3b,0.7,2026-11-13T22:26:53,True,True,100.0,1
+Q035,1,101,Thermocline & Stratification,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:53,C,C,80.0,1
+Q092,1,101,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:26:54,False,True,80.0,0
+Q068,1,101,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:54,D,C,100.0,0
+Q085,1,101,Dissolved Oxygen & OMZs,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:54,A,A,100.0,1
+Q010,1,101,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:55,C,C,100.0,1
+Q042,1,101,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:56,B,B,80.0,1
+Q093,1,101,Dissolved Oxygen & OMZs,hard,TF,llama3.2:3b,0.7,2026-11-13T22:26:56,False,True,90.0,0
+Q044,1,101,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:57,B,B,100.0,1
+Q019,1,101,Tides,easy,MC,llama3.2:3b,0.7,2026-11-13T22:26:57,C,B,100.0,0
+Q097,1,101,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:58,D,D,90.0,1
+Q025,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:58,A,A,100.0,1
+Q008,1,101,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:26:59,C,B,100.0,0
+Q074,1,101,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:26:59,A,B,100.0,0
+Q012,1,101,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:00,D,D,100.0,1
+Q007,1,101,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:00,C,B,80.0,0
+Q054,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:01,C,A,80.0,0
+Q087,1,101,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:01,C,C,80.0,1
+Q060,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:02,C,C,90.0,1
+Q021,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:02,D,D,90.0,1
+Q076,1,101,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:03,B,B,80.0,1
+Q050,1,101,Geostrophy & Thermal Wind,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:03,True,False,80.0,0
+Q078,1,101,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:04,False,True,80.0,0
+Q061,1,101,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:04,True,True,90.0,1
+Q026,1,101,Tides,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:05,C,C,100.0,1
+Q058,1,101,Geostrophy & Thermal Wind,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:05,False,True,90.0,0
+Q041,1,101,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:06,A,B,90.0,0
+Q036,1,101,Thermocline & Stratification,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:06,True,True,100.0,1
+Q032,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:07,C,D,90.0,0
+Q088,1,101,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:07,A,D,100.0,0
+Q017,1,101,Density & Equation of State,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:08,True,False,80.0,0
+Q038,1,101,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:08,B,D,80.0,0
+Q002,1,101,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:08,B,C,100.0,0
+Q052,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:09,A,A,100.0,1
+Q031,1,101,Observations & Data Quality,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:09,D,C,100.0,0
+Q075,1,101,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:10,True,False,20.0,0
+Q049,1,101,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:10,A,A,80.0,1
+Q028,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:10,C,C,100.0,1
+Q063,1,101,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:11,A,B,100.0,0
+Q079,1,101,Observations & Data Quality,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:11,True,False,100.0,0
+Q077,1,101,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:12,True,True,100.0,1
+Q047,1,101,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:12,B,B,90.0,1
+Q073,1,101,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:12,D,C,100.0,0
+Q003,1,101,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:13,B,A,100.0,0
+Q084,1,101,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:14,A,A,100.0,1
+Q046,1,101,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:14,True,True,100.0,1
+Q015,1,101,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:14,D,A,90.0,0
+Q034,1,101,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:15,True,True,100.0,1
+Q039,1,101,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:15,False,True,90.0,0
+Q090,1,101,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:16,D,D,80.0,1
+Q001,1,101,Density & Equation of State,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:16,True,True,100.0,1
+Q062,1,101,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:16,D,B,100.0,0
+Q056,1,101,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:17,D,B,0.0,0
+Q004,1,101,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:18,B,B,100.0,1
+Q070,1,101,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:18,C,B,90.0,0
+Q013,1,101,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:22,B,,,
+Q030,1,101,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:23,False,False,0.0,1
+Q055,1,101,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:23,True,True,80.0,1
+Q067,1,101,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:24,A,A,100.0,1
+Q064,1,101,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:24,False,True,80.0,0
+Q071,1,101,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:24,True,True,80.0,1
+Q018,1,101,Tides,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:25,False,True,100.0,0
+Q037,1,101,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:25,A,A,100.0,1
+Q009,1,101,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:26,True,True,90.0,1
+Q080,1,101,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:26,A,A,90.0,1
+Q020,1,101,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:27,C,C,100.0,1
+Q057,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:27,A,A,100.0,1
+Q091,2,102,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:28,A,B,80.0,0
+Q023,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:28,A,B,100.0,0
+Q043,2,102,Observations & Data Quality,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:29,False,True,100.0,0
+Q089,2,102,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:29,B,B,90.0,1
+Q005,2,102,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:30,False,False,80.0,1
+Q029,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:30,C,A,90.0,0
+Q098,2,102,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:30,True,True,100.0,1
+Q022,2,102,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:31,True,True,100.0,1
+Q051,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:31,B,A,80.0,0
+Q048,2,102,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:31,D,A,80.0,0
+Q094,2,102,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:32,True,True,90.0,1
+Q006,2,102,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:32,D,C,100.0,0
+Q072,2,102,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:33,False,False,70.0,1
+Q011,2,102,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:33,False,False,0.0,1
+Q066,2,102,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:34,B,B,90.0,1
+Q081,2,102,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:34,B,C,100.0,0
+Q059,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:34,A,A,80.0,1
+Q027,2,102,Tides,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:35,True,False,80.0,0
+Q045,2,102,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:35,A,B,100.0,0
+Q065,2,102,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:36,True,True,80.0,1
+Q086,2,102,Dissolved Oxygen & OMZs,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:36,True,False,60.0,0
+Q035,2,102,Thermocline & Stratification,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:37,C,C,100.0,1
+Q092,2,102,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:37,False,True,80.0,0
+Q068,2,102,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:37,D,C,100.0,0
+Q085,2,102,Dissolved Oxygen & OMZs,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:38,A,A,100.0,1
+Q010,2,102,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:38,C,A,95.0,0
+Q042,2,102,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:39,B,B,80.0,1
+Q093,2,102,Dissolved Oxygen & OMZs,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:39,False,True,80.0,0
+Q044,2,102,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:40,B,B,100.0,1
+Q019,2,102,Tides,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:40,C,B,100.0,0
+Q097,2,102,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:40,D,D,100.0,1
+Q025,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:41,A,A,100.0,1
+Q008,2,102,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:41,C,B,100.0,0
+Q074,2,102,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:42,A,B,100.0,0
+Q012,2,102,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:42,D,B,100.0,0
+Q007,2,102,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:42,C,B,100.0,0
+Q054,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:43,C,B,70.0,0
+Q087,2,102,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:44,C,C,100.0,1
+Q060,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:44,C,C,90.0,1
+Q021,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:44,D,D,100.0,1
+Q076,2,102,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:45,B,B,90.0,1
+Q050,2,102,Geostrophy & Thermal Wind,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:45,True,True,80.0,1
+Q078,2,102,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:46,False,True,80.0,0
+Q061,2,102,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:46,True,False,20.0,0
+Q026,2,102,Tides,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:47,C,B,90.0,0
+Q058,2,102,Geostrophy & Thermal Wind,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:47,False,True,90.0,0
+Q041,2,102,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:48,A,B,90.0,0
+Q036,2,102,Thermocline & Stratification,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:48,True,True,100.0,1
+Q032,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:48,C,D,100.0,0
+Q088,2,102,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:49,A,A,100.0,1
+Q017,2,102,Density & Equation of State,hard,TF,llama3.2:3b,0.7,2026-11-13T22:27:49,True,,,
+Q038,2,102,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:50,B,B,80.0,1
+Q002,2,102,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:50,B,C,100.0,0
+Q052,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:51,A,A,100.0,1
+Q031,2,102,Observations & Data Quality,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:52,D,C,100.0,0
+Q075,2,102,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:52,True,False,10.0,0
+Q049,2,102,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:52,A,B,80.0,0
+Q028,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:53,C,C,80.0,1
+Q063,2,102,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:54,A,B,100.0,0
+Q079,2,102,Observations & Data Quality,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:54,True,False,50.0,0
+Q077,2,102,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:55,True,True,90.0,1
+Q047,2,102,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:55,B,B,80.0,1
+Q073,2,102,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:56,D,C,90.0,0
+Q003,2,102,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:27:56,B,A,100.0,0
+Q084,2,102,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:27:57,A,A,100.0,1
+Q046,2,102,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:57,True,True,100.0,1
+Q015,2,102,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:57,D,A,80.0,0
+Q034,2,102,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:58,True,True,80.0,1
+Q039,2,102,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:27:58,False,True,100.0,0
+Q090,2,102,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:27:59,D,A,90.0,0
+Q001,2,102,Density & Equation of State,easy,TF,llama3.2:3b,0.7,2026-11-13T22:27:59,True,True,100.0,1
+Q062,2,102,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:00,D,C,100.0,0
+Q056,2,102,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:01,D,C,80.0,0
+Q004,2,102,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:01,B,B,100.0,1
+Q070,2,102,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:02,C,A,100.0,0
+Q013,2,102,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:03,B,B,90.0,1
+Q030,2,102,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:03,False,False,0.0,1
+Q055,2,102,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:04,True,True,90.0,1
+Q067,2,102,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:04,A,A,100.0,1
+Q064,2,102,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:05,False,True,80.0,0
+Q071,2,102,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:05,True,True,80.0,1
+Q018,2,102,Tides,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:06,False,True,100.0,0
+Q037,2,102,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:06,A,A,90.0,1
+Q009,2,102,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:07,True,True,100.0,1
+Q080,2,102,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:07,A,A,100.0,1
+Q020,2,102,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:08,C,C,100.0,1
+Q057,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:08,A,A,100.0,1
+Q091,3,103,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:09,A,A,80.0,1
+Q023,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:09,A,B,100.0,0
+Q043,3,103,Observations & Data Quality,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:10,False,False,0.0,1
+Q089,3,103,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:10,B,B,80.0,1
+Q005,3,103,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:11,False,False,80.0,1
+Q029,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:11,C,B,,0
+Q098,3,103,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:11,True,True,100.0,1
+Q022,3,103,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:12,True,True,0.0,1
+Q051,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:12,B,B,100.0,1
+Q048,3,103,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:12,D,D,100.0,1
+Q094,3,103,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:13,True,True,90.0,1
+Q006,3,103,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:13,D,C,100.0,0
+Q072,3,103,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:14,False,False,80.0,1
+Q011,3,103,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:14,False,True,80.0,0
+Q066,3,103,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:15,B,B,80.0,1
+Q081,3,103,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:15,B,D,80.0,0
+Q059,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:16,A,A,100.0,1
+Q027,3,103,Tides,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:16,True,False,80.0,0
+Q045,3,103,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:17,A,B,100.0,0
+Q065,3,103,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:17,True,True,80.0,1
+Q086,3,103,Dissolved Oxygen & OMZs,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:17,True,False,80.0,0
+Q035,3,103,Thermocline & Stratification,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:18,C,C,100.0,1
+Q092,3,103,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:18,False,True,90.0,0
+Q068,3,103,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:19,D,C,100.0,0
+Q085,3,103,Dissolved Oxygen & OMZs,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:19,A,A,100.0,1
+Q010,3,103,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:20,C,D,100.0,0
+Q042,3,103,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:20,B,B,80.0,1
+Q093,3,103,Dissolved Oxygen & OMZs,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:21,False,True,90.0,0
+Q044,3,103,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:21,B,B,100.0,1
+Q019,3,103,Tides,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:22,C,D,90.0,0
+Q097,3,103,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:22,D,D,80.0,1
+Q025,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:22,A,A,100.0,1
+Q008,3,103,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:23,C,B,100.0,0
+Q074,3,103,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:23,A,A,100.0,1
+Q012,3,103,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:24,D,B,100.0,0
+Q007,3,103,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:24,C,B,100.0,0
+Q054,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:24,C,B,80.0,0
+Q087,3,103,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:25,C,C,90.0,1
+Q060,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:26,C,C,90.0,1
+Q021,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:26,D,D,90.0,1
+Q076,3,103,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:27,B,B,80.0,1
+Q050,3,103,Geostrophy & Thermal Wind,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:27,True,True,90.0,1
+Q078,3,103,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:28,False,True,100.0,0
+Q061,3,103,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:28,True,True,80.0,1
+Q026,3,103,Tides,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:29,C,C,100.0,1
+Q058,3,103,Geostrophy & Thermal Wind,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:29,False,True,80.0,0
+Q041,3,103,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:30,A,B,90.0,0
+Q036,3,103,Thermocline & Stratification,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:30,True,True,100.0,1
+Q032,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:31,C,D,100.0,0
+Q088,3,103,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:31,A,D,100.0,0
+Q017,3,103,Density & Equation of State,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:32,True,False,0.0,0
+Q038,3,103,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:32,B,B,80.0,1
+Q002,3,103,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:33,B,C,100.0,0
+Q052,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:33,A,A,90.0,1
+Q031,3,103,Observations & Data Quality,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:34,D,C,100.0,0
+Q075,3,103,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:34,True,False,0.0,0
+Q049,3,103,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:35,A,B,90.0,0
+Q028,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:35,C,C,100.0,1
+Q063,3,103,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:35,A,B,100.0,0
+Q079,3,103,Observations & Data Quality,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:36,True,False,100.0,0
+Q077,3,103,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:37,True,True,90.0,1
+Q047,3,103,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:37,B,B,100.0,1
+Q073,3,103,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:38,D,C,90.0,0
+Q003,3,103,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:38,B,A,100.0,0
+Q084,3,103,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:38,A,A,100.0,1
+Q046,3,103,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:39,True,True,100.0,1
+Q015,3,103,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:40,D,A,90.0,0
+Q034,3,103,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:40,True,True,90.0,1
+Q039,3,103,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:40,False,True,100.0,0
+Q090,3,103,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:41,D,,0.0,
+Q001,3,103,Density & Equation of State,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:41,True,True,100.0,1
+Q062,3,103,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:42,D,B,100.0,0
+Q056,3,103,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:43,D,C,60.0,0
+Q004,3,103,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:28:44,B,B,100.0,1
+Q070,3,103,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:44,C,B,90.0,0
+Q013,3,103,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:45,B,D,100.0,0
+Q030,3,103,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:46,False,False,80.0,1
+Q055,3,103,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:46,True,True,90.0,1
+Q067,3,103,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:47,A,A,100.0,1
+Q064,3,103,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:47,False,False,0.0,1
+Q071,3,103,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:47,True,True,90.0,1
+Q018,3,103,Tides,easy,TF,llama3.2:3b,0.7,2026-11-13T22:28:48,False,True,100.0,0
+Q037,3,103,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:48,A,A,100.0,1
+Q009,3,103,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:49,True,True,90.0,1
+Q080,3,103,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:49,A,A,100.0,1
+Q020,3,103,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:50,C,C,100.0,1
+Q057,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:50,A,C,100.0,0
+Q091,4,104,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:51,A,C,80.0,0
+Q023,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:52,A,C,100.0,0
+Q043,4,104,Observations & Data Quality,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:52,False,,,
+Q089,4,104,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:53,B,B,80.0,1
+Q005,4,104,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:53,False,False,80.0,1
+Q029,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:54,C,A,0.0,0
+Q098,4,104,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:54,True,True,100.0,1
+Q022,4,104,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:54,True,True,100.0,1
+Q051,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:55,B,D,90.0,0
+Q048,4,104,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:56,D,D,100.0,1
+Q094,4,104,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:56,True,True,90.0,1
+Q006,4,104,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:57,D,D,100.0,1
+Q072,4,104,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:57,False,False,20.0,1
+Q011,4,104,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:28:57,False,True,100.0,0
+Q066,4,104,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:28:58,B,D,80.0,0
+Q081,4,104,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:58,B,A,90.0,0
+Q059,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:59,A,B,90.0,0
+Q027,4,104,Tides,hard,TF,llama3.2:3b,0.7,2026-11-13T22:28:59,True,False,80.0,0
+Q045,4,104,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:28:59,A,A,100.0,1
+Q065,4,104,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:00,True,False,40.0,0
+Q086,4,104,Dissolved Oxygen & OMZs,easy,TF,llama3.2:3b,0.7,2026-11-13T22:29:00,True,False,100.0,0
+Q035,4,104,Thermocline & Stratification,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:01,C,B,100.0,0
+Q092,4,104,Dissolved Oxygen & OMZs,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:01,False,True,80.0,0
+Q068,4,104,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:02,D,C,100.0,0
+Q085,4,104,Dissolved Oxygen & OMZs,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:02,A,C,100.0,0
+Q010,4,104,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:03,C,A,80.0,0
+Q042,4,104,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:03,B,B,80.0,1
+Q093,4,104,Dissolved Oxygen & OMZs,hard,TF,llama3.2:3b,0.7,2026-11-13T22:29:04,False,True,80.0,0
+Q044,4,104,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:04,B,B,100.0,1
+Q019,4,104,Tides,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:04,C,D,100.0,0
+Q097,4,104,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:05,D,D,100.0,1
+Q025,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:05,A,B,100.0,0
+Q008,4,104,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:06,C,B,100.0,0
+Q074,4,104,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:06,A,B,80.0,0
+Q012,4,104,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:07,D,C,100.0,0
+Q007,4,104,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:07,C,B,100.0,0
+Q054,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:08,C,D,80.0,0
+Q087,4,104,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:08,C,B,100.0,0
+Q060,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:09,C,C,90.0,1
+Q021,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:09,D,D,100.0,1
+Q076,4,104,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:10,B,B,80.0,1
+Q050,4,104,Geostrophy & Thermal Wind,easy,TF,llama3.2:3b,0.7,2026-11-13T22:29:10,True,False,0.0,0
+Q078,4,104,Ocean Circulation,hard,TF,llama3.2:3b,0.7,2026-11-13T22:29:10,False,True,95.0,0
+Q061,4,104,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:11,True,True,80.0,1
+Q026,4,104,Tides,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:12,C,C,90.0,1
+Q058,4,104,Geostrophy & Thermal Wind,hard,TF,llama3.2:3b,0.7,2026-11-13T22:29:12,False,True,100.0,0
+Q041,4,104,Biological Oceanography,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:13,A,D,90.0,0
+Q036,4,104,Thermocline & Stratification,easy,TF,llama3.2:3b,0.7,2026-11-13T22:29:13,True,True,100.0,1
+Q032,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:14,C,B,90.0,0
+Q088,4,104,Dissolved Oxygen & OMZs,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:14,A,C,0.0,0
+Q017,4,104,Density & Equation of State,hard,TF,llama3.2:3b,0.7,2026-11-13T22:29:15,True,False,90.0,0
+Q038,4,104,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:15,B,,90.0,
+Q002,4,104,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:16,B,C,100.0,0
+Q052,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:16,A,A,100.0,1
+Q031,4,104,Observations & Data Quality,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:17,D,B,100.0,0
+Q075,4,104,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:17,True,False,80.0,0
+Q049,4,104,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:17,A,B,80.0,0
+Q028,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:18,C,C,100.0,1
+Q063,4,104,Geostrophy & Thermal Wind,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:18,A,A,100.0,1
+Q079,4,104,Observations & Data Quality,easy,TF,llama3.2:3b,0.7,2026-11-13T22:29:19,True,False,100.0,0
+Q077,4,104,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:19,True,True,100.0,1
+Q047,4,104,Observations & Data Quality,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:20,B,C,90.0,0
+Q073,4,104,Ocean Circulation,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:20,D,C,90.0,0
+Q003,4,104,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:20,B,B,100.0,1
+Q084,4,104,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:21,A,A,80.0,1
+Q046,4,104,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:21,True,True,100.0,1
+Q015,4,104,Density & Equation of State,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:22,D,A,100.0,0
+Q034,4,104,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:22,True,True,80.0,1
+Q039,4,104,Thermocline & Stratification,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:23,False,True,100.0,0
+Q090,4,104,Dissolved Oxygen & OMZs,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:23,D,D,80.0,1
+Q001,4,104,Density & Equation of State,easy,TF,llama3.2:3b,0.7,2026-11-13T22:29:23,True,True,100.0,1
+Q062,4,104,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:24,D,A,100.0,0
+Q056,4,104,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:25,D,D,60.0,1
+Q004,4,104,Density & Equation of State,easy,MC,llama3.2:3b,0.7,2026-11-13T22:29:26,B,B,100.0,1
+Q070,4,104,Ocean Circulation,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:26,C,C,100.0,1
+Q013,4,104,Density & Equation of State,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:27,B,B,80.0,1
+Q030,4,104,Tides,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:27,False,False,90.0,1
+Q055,4,104,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:28,True,False,0.0,0
+Q067,4,104,Geostrophy & Thermal Wind,hard,MC,llama3.2:3b,0.7,2026-11-13T22:29:29,A,B,100.0,0
+Q064,4,104,Geostrophy & Thermal Wind,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:29,False,True,80.0,0
+Q071,4,104,Ocean Circulation,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:30,True,True,90.0,1
+Q018,4,104,Tides,easy,TF,llama3.2:3b,0.7,2026-11-13T22:29:30,False,True,100.0,0
+Q037,4,104,Thermocline & Stratification,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:31,A,B,100.0,0
+Q009,4,104,Density & Equation of State,medium,TF,llama3.2:3b,0.7,2026-11-13T22:29:31,True,True,100.0,1
+Q080,4,104,Observations & Data Quality,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:32,A,A,100.0,1
+Q020,4,104,Tides,medium,MC,llama3.2:3b,0.7,2026-11-13T22:29:33,C,C,100.0,1
