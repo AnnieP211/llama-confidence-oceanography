@@ -1,5 +1,5 @@
 """Shared helpers: talk to a local Ollama server and record run metadata."""
-import json, hashlib, subprocess, urllib.request, datetime, platform
+import json, hashlib, subprocess, urllib.request, datetime, platform, time
 
 URL = "http://localhost:11434"
 SETTINGS = {"temperature": 0, "seed": 42, "num_predict": 800}  # same for every model
@@ -12,6 +12,20 @@ def _post(path, body, timeout=300):
 def ask(model, prompt, settings=None):
     s = dict(SETTINGS); s.update(settings or {})
     return _post("/api/generate", {"model": model, "prompt": prompt, "stream": False, "options": s})["response"]
+
+def ask_timed(model, prompt, settings=None):
+    """Like ask(), but also returns timing. Ollama reports durations in nanoseconds.
+    wall_s = time we waited; total_s/load_s/gen_s come from Ollama (load_s is slow only on the first call after a model loads)."""
+    s = dict(SETTINGS); s.update(settings or {})
+    t0 = time.time()
+    r = _post("/api/generate", {"model": model, "prompt": prompt, "stream": False, "options": s})
+    wall = time.time() - t0
+    ns = lambda k: (r.get(k) or 0) / 1e9
+    toks, gen = r.get("eval_count") or 0, ns("eval_duration")
+    return {"response": r["response"], "wall_s": round(wall, 2), "total_s": round(ns("total_duration"), 2),
+            "load_s": round(ns("load_duration"), 2), "gen_s": round(gen, 2),
+            "prompt_tokens": r.get("prompt_eval_count") or 0, "output_tokens": toks,
+            "tokens_per_s": round(toks / gen, 1) if gen else ""}
 
 def safe(model):
     return model.replace(":", "_").replace("/", "_")

@@ -29,19 +29,24 @@ def main():
     if new:
         json.dump(common.metadata(a.model, [BANK], st), open(out.replace(".csv", ".meta.json"), "w"), indent=2)
     cols = ["id","topic","difficulty_author","format","model","date","correct_answer","parsed_answer",
-            "confidence","correct","response"]
-    f = open(out, "a", newline="", encoding="utf-8"); w = csv.DictWriter(f, fieldnames=cols)
+            "confidence","correct","response",
+            "wall_s","total_s","load_s","gen_s","prompt_tokens","output_tokens","tokens_per_s"]
+    if not new:   # older files have no timing columns: keep their header so rows stay aligned
+        cols = next(csv.reader(open(out, encoding="utf-8")))
+    f = open(out, "a", newline="", encoding="utf-8")
+    w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
     if new: w.writeheader()
     n = 0
     for r in rows:
         if r["id"] in done: continue
         if a.limit and n >= a.limit: break
-        resp = common.ask(a.model, r["full_prompt"], st); ans, conf = parse(resp, r["format"])
+        t = common.ask_timed(a.model, r["full_prompt"], st); resp = t["response"]; ans, conf = parse(resp, r["format"])
         ok = int(ans == r["correct_answer"]) if r["format"] in ("MC", "TF") and ans else ""
         w.writerow({"id": r["id"], "topic": r["topic"], "difficulty_author": r["difficulty"], "format": r["format"],
                     "model": a.model, "date": datetime.now().isoformat(timespec="seconds"),
                     "correct_answer": r["correct_answer"], "parsed_answer": ans, "confidence": conf,
-                    "correct": ok, "response": resp.replace("\n", " | ")})
+                    "correct": ok, "response": resp.replace("\n", " | "),
+                    **{k: v for k, v in t.items() if k != "response"}})
         f.flush(); n += 1; print(r["id"], r["format"], ans, conf, ok)
     f.close(); print("Done:", out)
 
