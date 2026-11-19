@@ -1,88 +1,88 @@
-id,format,topic,difficulty_author,n_models,n_correct,frac_correct,smallest_correct_model,n_no_answer,difficulty_empirical,check_key,correct_llama3.2:3b,correct_llama3.1:8b,correct_llama2:13b
-Q001,TF,Density & Equation of State,easy,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q002,MC,Density & Equation of State,easy,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q003,MC,Density & Equation of State,easy,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q004,MC,Density & Equation of State,easy,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q005,TF,Density & Equation of State,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q006,MC,Density & Equation of State,medium,3,1,0.33,llama3.1:8b,1,hard,0,0,1,0
-Q007,MC,Density & Equation of State,medium,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q008,MC,Density & Equation of State,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q009,TF,Density & Equation of State,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q010,MC,Density & Equation of State,medium,3,1,0.33,llama2:13b,0,hard,0,0,0,1
-Q011,TF,Density & Equation of State,medium,3,0,0.0,none,1,hard,1,0,0,0
-Q012,MC,Density & Equation of State,hard,3,0,0.0,none,0,hard,1,0,0,0
-Q013,MC,Density & Equation of State,medium,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q015,MC,Density & Equation of State,hard,3,0,0.0,none,0,hard,1,0,0,0
-Q017,TF,Density & Equation of State,hard,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q018,TF,Tides,easy,3,1,0.33,llama2:13b,0,hard,0,0,0,1
-Q019,MC,Tides,easy,3,0,0.0,none,0,hard,1,0,0,0
-Q020,MC,Tides,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q021,MC,Tides,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q022,TF,Tides,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q023,MC,Tides,medium,3,1,0.33,llama3.1:8b,1,hard,0,0,1,0
-Q025,MC,Tides,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q026,MC,Tides,hard,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q027,TF,Tides,hard,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q028,MC,Tides,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q029,MC,Tides,medium,3,1,0.33,llama2:13b,0,hard,0,0,0,1
-Q030,TF,Tides,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,0,1
-Q031,MC,Observations & Data Quality,easy,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q032,MC,Tides,medium,3,1,0.33,llama2:13b,0,hard,0,0,0,1
-Q034,TF,Tides,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q035,MC,Thermocline & Stratification,easy,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q036,TF,Thermocline & Stratification,easy,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q037,MC,Thermocline & Stratification,medium,3,1,0.33,llama3.2:3b,0,medium,0,1,0,0
-Q038,MC,Thermocline & Stratification,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q039,TF,Thermocline & Stratification,medium,3,0,0.0,none,0,hard,1,0,0,0
-Q041,MC,Biological Oceanography,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q042,MC,Biological Oceanography,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q043,TF,Observations & Data Quality,hard,3,2,0.67,llama3.2:3b,0,medium,0,1,0,1
-Q044,MC,Observations & Data Quality,hard,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q045,MC,Biological Oceanography,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q046,TF,Thermocline & Stratification,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q047,MC,Observations & Data Quality,hard,3,2,0.67,llama3.2:3b,0,medium,0,1,0,1
-Q048,MC,Observations & Data Quality,medium,3,0,0.0,none,0,hard,1,0,0,0
-Q049,MC,Thermocline & Stratification,medium,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q050,TF,Geostrophy & Thermal Wind,easy,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q051,MC,Geostrophy & Thermal Wind,medium,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q052,MC,Geostrophy & Thermal Wind,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q054,MC,Geostrophy & Thermal Wind,medium,3,0,0.0,none,0,hard,1,0,0,0
-Q055,TF,Geostrophy & Thermal Wind,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q056,MC,Observations & Data Quality,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q057,MC,Geostrophy & Thermal Wind,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q058,TF,Geostrophy & Thermal Wind,hard,3,0,0.0,none,0,hard,1,0,0,0
-Q059,MC,Geostrophy & Thermal Wind,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q060,MC,Geostrophy & Thermal Wind,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q061,TF,Geostrophy & Thermal Wind,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q062,MC,Geostrophy & Thermal Wind,hard,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q063,MC,Geostrophy & Thermal Wind,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q064,TF,Geostrophy & Thermal Wind,medium,3,1,0.33,llama2:13b,0,hard,0,0,0,1
-Q065,TF,Geostrophy & Thermal Wind,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q066,MC,Geostrophy & Thermal Wind,hard,3,2,0.67,llama3.2:3b,0,medium,0,1,0,1
-Q067,MC,Geostrophy & Thermal Wind,hard,3,1,0.33,llama3.2:3b,0,medium,0,1,0,0
-Q068,MC,Ocean Circulation,medium,3,0,0.0,none,0,hard,1,0,0,0
-Q070,MC,Ocean Circulation,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q071,TF,Ocean Circulation,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q072,TF,Ocean Circulation,hard,3,2,0.67,llama3.2:3b,1,medium,0,1,0,1
-Q073,MC,Ocean Circulation,hard,3,0,0.0,none,0,hard,1,0,0,0
-Q074,MC,Ocean Circulation,hard,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q075,TF,Ocean Circulation,medium,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q076,MC,Ocean Circulation,medium,3,2,0.67,llama3.1:8b,0,medium,0,0,1,1
-Q077,TF,Ocean Circulation,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q078,TF,Ocean Circulation,hard,3,0,0.0,none,0,hard,1,0,0,0
-Q079,TF,Observations & Data Quality,easy,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q080,MC,Observations & Data Quality,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q081,MC,Observations & Data Quality,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q084,MC,Observations & Data Quality,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q085,MC,Dissolved Oxygen & OMZs,easy,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q086,TF,Dissolved Oxygen & OMZs,easy,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q087,MC,Dissolved Oxygen & OMZs,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q088,MC,Dissolved Oxygen & OMZs,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q089,MC,Dissolved Oxygen & OMZs,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,0,1
-Q090,MC,Dissolved Oxygen & OMZs,hard,3,2,0.67,llama3.2:3b,0,medium,0,1,0,1
-Q091,MC,Dissolved Oxygen & OMZs,hard,3,1,0.33,llama3.1:8b,0,hard,0,0,1,0
-Q092,TF,Dissolved Oxygen & OMZs,medium,3,0,0.0,none,0,hard,1,0,0,0
-Q093,TF,Dissolved Oxygen & OMZs,hard,3,0,0.0,none,0,hard,1,0,0,0
-Q094,TF,Dissolved Oxygen & OMZs,medium,3,2,0.67,llama3.2:3b,0,medium,0,1,1,0
-Q097,MC,Observations & Data Quality,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
-Q098,TF,Dissolved Oxygen & OMZs,medium,3,3,1.0,llama3.2:3b,0,easy,0,1,1,1
+id,format,topic,difficulty_author,n_models,n_correct,frac_correct,smallest_correct_model,n_no_answer,difficulty_empirical,check_key,correct_llama3.2:3b,correct_llama2:7b,correct_llama3:8b,correct_llama3.1:8b,correct_llama2:13b
+Q001,TF,Density & Equation of State,easy,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q002,MC,Density & Equation of State,easy,5,1,0.2,llama3.1:8b,0,hard,0,0,0,0,1,0
+Q003,MC,Density & Equation of State,easy,5,3,0.6,llama3:8b,0,medium,0,0,0,1,1,1
+Q004,MC,Density & Equation of State,easy,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q005,TF,Density & Equation of State,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q006,MC,Density & Equation of State,medium,5,2,0.4,llama3:8b,1,medium,0,0,0,1,1,0
+Q007,MC,Density & Equation of State,medium,5,3,0.6,llama3:8b,0,medium,0,0,0,1,1,1
+Q008,MC,Density & Equation of State,medium,5,2,0.4,llama3:8b,0,medium,0,0,0,1,1,0
+Q009,TF,Density & Equation of State,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q010,MC,Density & Equation of State,medium,5,1,0.2,llama2:13b,0,hard,0,0,0,0,0,1
+Q011,TF,Density & Equation of State,medium,5,0,0.0,none,1,hard,1,0,0,0,0,0
+Q012,MC,Density & Equation of State,hard,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q013,MC,Density & Equation of State,medium,5,4,0.8,llama2:7b,0,medium,0,0,1,1,1,1
+Q015,MC,Density & Equation of State,hard,5,1,0.2,llama2:7b,0,hard,0,0,1,0,0,0
+Q017,TF,Density & Equation of State,hard,5,4,0.8,llama2:7b,0,medium,0,0,1,1,1,1
+Q018,TF,Tides,easy,5,1,0.2,llama2:13b,0,hard,0,0,0,0,0,1
+Q019,MC,Tides,easy,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q020,MC,Tides,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,0,0,1,1
+Q021,MC,Tides,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q022,TF,Tides,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,1,1,1,0
+Q023,MC,Tides,medium,5,1,0.2,llama3.1:8b,1,hard,0,0,0,0,1,0
+Q025,MC,Tides,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,1,0
+Q026,MC,Tides,hard,5,1,0.2,llama3.1:8b,0,hard,0,0,0,0,1,0
+Q027,TF,Tides,hard,5,4,0.8,llama2:7b,0,medium,0,0,1,1,1,1
+Q028,MC,Tides,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q029,MC,Tides,medium,5,1,0.2,llama2:13b,0,hard,0,0,0,0,0,1
+Q030,TF,Tides,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,0,1
+Q031,MC,Observations & Data Quality,easy,5,2,0.4,llama3:8b,0,medium,0,0,0,1,1,0
+Q032,MC,Tides,medium,5,1,0.2,llama2:13b,0,hard,0,0,0,0,0,1
+Q034,TF,Tides,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q035,MC,Thermocline & Stratification,easy,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,1,0
+Q036,TF,Thermocline & Stratification,easy,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q037,MC,Thermocline & Stratification,medium,5,2,0.4,llama3.2:3b,0,medium,0,1,0,1,0,0
+Q038,MC,Thermocline & Stratification,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,1,1,1,0
+Q039,TF,Thermocline & Stratification,medium,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q041,MC,Biological Oceanography,medium,5,1,0.2,llama3.1:8b,0,hard,0,0,0,0,1,0
+Q042,MC,Biological Oceanography,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,1,0,1,1
+Q043,TF,Observations & Data Quality,hard,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,0,1
+Q044,MC,Observations & Data Quality,hard,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q045,MC,Biological Oceanography,medium,5,2,0.4,llama3:8b,0,medium,0,0,0,1,1,0
+Q046,TF,Thermocline & Stratification,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,1,1,1,0
+Q047,MC,Observations & Data Quality,hard,5,3,0.6,llama3.2:3b,0,medium,0,1,1,0,0,1
+Q048,MC,Observations & Data Quality,medium,5,1,0.2,llama3:8b,0,hard,0,0,0,1,0,0
+Q049,MC,Thermocline & Stratification,medium,5,3,0.6,llama3:8b,0,medium,0,0,0,1,1,1
+Q050,TF,Geostrophy & Thermal Wind,easy,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q051,MC,Geostrophy & Thermal Wind,medium,5,4,0.8,llama2:7b,0,medium,0,0,1,1,1,1
+Q052,MC,Geostrophy & Thermal Wind,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,1,0
+Q054,MC,Geostrophy & Thermal Wind,medium,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q055,TF,Geostrophy & Thermal Wind,medium,5,3,0.6,llama2:7b,0,medium,0,0,1,1,1,0
+Q056,MC,Observations & Data Quality,medium,5,1,0.2,llama3.1:8b,0,hard,0,0,0,0,1,0
+Q057,MC,Geostrophy & Thermal Wind,medium,5,2,0.4,llama3.2:3b,0,medium,0,1,0,0,1,0
+Q058,TF,Geostrophy & Thermal Wind,hard,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q059,MC,Geostrophy & Thermal Wind,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,1,0
+Q060,MC,Geostrophy & Thermal Wind,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q061,TF,Geostrophy & Thermal Wind,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q062,MC,Geostrophy & Thermal Wind,hard,5,1,0.2,llama3.1:8b,0,hard,0,0,0,0,1,0
+Q063,MC,Geostrophy & Thermal Wind,medium,5,1,0.2,llama3.1:8b,0,hard,0,0,0,0,1,0
+Q064,TF,Geostrophy & Thermal Wind,medium,5,1,0.2,llama2:13b,0,hard,0,0,0,0,0,1
+Q065,TF,Geostrophy & Thermal Wind,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,1,0,1,0
+Q066,MC,Geostrophy & Thermal Wind,hard,5,3,0.6,llama3.2:3b,0,medium,0,1,1,0,0,1
+Q067,MC,Geostrophy & Thermal Wind,hard,5,2,0.4,llama3.2:3b,0,medium,0,1,0,1,0,0
+Q068,MC,Ocean Circulation,medium,5,1,0.2,llama3:8b,0,hard,0,0,0,1,0,0
+Q070,MC,Ocean Circulation,medium,5,2,0.4,llama3:8b,0,medium,0,0,0,1,1,0
+Q071,TF,Ocean Circulation,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q072,TF,Ocean Circulation,hard,5,3,0.6,llama3.2:3b,1,medium,0,1,0,1,0,1
+Q073,MC,Ocean Circulation,hard,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q074,MC,Ocean Circulation,hard,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q075,TF,Ocean Circulation,medium,5,3,0.6,llama2:7b,0,medium,0,0,1,1,1,0
+Q076,MC,Ocean Circulation,medium,5,4,0.8,llama2:7b,0,medium,0,0,1,1,1,1
+Q077,TF,Ocean Circulation,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,1,1,1,0
+Q078,TF,Ocean Circulation,hard,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q079,TF,Observations & Data Quality,easy,5,2,0.4,llama2:7b,0,medium,0,0,1,0,1,0
+Q080,MC,Observations & Data Quality,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,1,0
+Q081,MC,Observations & Data Quality,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q084,MC,Observations & Data Quality,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q085,MC,Dissolved Oxygen & OMZs,easy,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,1,0
+Q086,TF,Dissolved Oxygen & OMZs,easy,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q087,MC,Dissolved Oxygen & OMZs,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,0,1,1,1
+Q088,MC,Dissolved Oxygen & OMZs,medium,5,2,0.4,llama3.2:3b,0,medium,0,1,0,0,1,0
+Q089,MC,Dissolved Oxygen & OMZs,medium,5,4,0.8,llama3.2:3b,0,easy,0,1,1,1,0,1
+Q090,MC,Dissolved Oxygen & OMZs,hard,5,3,0.6,llama3.2:3b,0,medium,0,1,0,1,0,1
+Q091,MC,Dissolved Oxygen & OMZs,hard,5,2,0.4,llama3:8b,0,medium,0,0,0,1,1,0
+Q092,TF,Dissolved Oxygen & OMZs,medium,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q093,TF,Dissolved Oxygen & OMZs,hard,5,0,0.0,none,0,hard,1,0,0,0,0,0
+Q094,TF,Dissolved Oxygen & OMZs,medium,5,3,0.6,llama3.2:3b,0,medium,0,1,1,0,1,0
+Q097,MC,Observations & Data Quality,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1
+Q098,TF,Dissolved Oxygen & OMZs,medium,5,5,1.0,llama3.2:3b,0,easy,0,1,1,1,1,1

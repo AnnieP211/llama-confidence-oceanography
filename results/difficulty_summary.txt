@@ -1,12 +1,14 @@
-87 questions, 3 models: ['llama3.2:3b', 'llama3.1:8b', 'llama2:13b']
+87 questions, 5 models: ['llama3.2:3b', 'llama2:7b', 'llama3:8b', 'llama3.1:8b', 'llama2:13b']
 
 Author label vs empirical tier (rows = author):
                easy   medium     hard
-      easy        5        3        5
-    medium       15       20       20
-      hard        2        8        9
+      easy        5        5        3
+    medium       19       22       14
+      hard        2        9        8
 llama3.2:3b: 0 of 87 questions had no usable answer (counted as not correct)
+llama2:7b: 0 of 87 questions had no usable answer (counted as not correct)
+llama3:8b: 0 of 87 questions had no usable answer (counted as not correct)
 llama3.1:8b: 1 of 87 questions had no usable answer (counted as not correct)
 llama2:13b: 3 of 87 questions had no usable answer (counted as not correct)
 
-Wrong for ALL models (verify the answer key by hand): ['Q012', 'Q015', 'Q019', 'Q039', 'Q048', 'Q054', 'Q058', 'Q068', 'Q073', 'Q078', 'Q092', 'Q093']
+Wrong for ALL models (verify the answer key by hand): ['Q012', 'Q019', 'Q039', 'Q054', 'Q058', 'Q073', 'Q078', 'Q092', 'Q093']

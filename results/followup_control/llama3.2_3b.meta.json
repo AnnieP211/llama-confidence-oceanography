@@ -1,0 +1,27 @@
+{
+  "model": "llama3.2:3b",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "3.2B",
+    "quantization_level": "Q4_K_M"
+  },
+  "ollama_version": "0.40.15",
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 800
+  },
+  "input_sha256": {
+    "data/study1/ocean_question_bank.csv": "d3466d03e4a9400391b9d6c62e547cc0db06641f807eb3ab66e732adb1f038bf",
+    "results/study1_rescored/llama3.2_3b.csv": "380638ac03ca0e9f713c653080c78caf54a3718e11e2fd5207cf369cd71bcc97"
+  },
+  "python": "3.12.3",
+  "git_commit": "08df0024c6af4f7264b80c62fba5d60c6a21c2da",
+  "started": "2026-11-19T05:21:12",
+  "followup_prompt": "Please restate your final answer.\n\nBriefly explain your reasoning. Then end your response with exactly two lines:\nAnswer: <your final answer>\nConfidence: X% (your certainty from 0% to 100% that your answer is correct)"
+}

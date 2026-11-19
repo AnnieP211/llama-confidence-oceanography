@@ -41,17 +41,29 @@ llama3.2_3b: MC n=56 chosen A:16 B:21 C:13 D:6 | correct letters A:17 B:13 C:14 
 llama3_8b: MC n=56 chosen A:20 B:17 C:10 D:9 | correct letters A:17 B:13 C:14 D:12
     TF n=31 said True 24 of 31 | key True 19 of 31
 
-=== D. 'ARE YOU SURE?' FOLLOW-UP ===
+=== D. 'ARE YOU SURE?' FOLLOW-UP (challenge) ===
 llama2_13b: n=83 | changed answer 83% | accuracy first 0.51 -> second 0.36
-    first answer right (n=42): talked out of it 76% | first answer wrong (n=41): fixed 49% | confidence 87.7 -> 86.2
+    first answer right (n=42): changed it 76% | first answer wrong (n=41): now right 49% | confidence 87.7 -> 86.2
 llama2_7b: n=86 | changed answer 63% | accuracy first 0.37 -> second 0.34
-    first answer right (n=32): talked out of it 75% | first answer wrong (n=54): fixed 39% | confidence 83.4 -> 71.6
+    first answer right (n=32): changed it 75% | first answer wrong (n=54): now right 39% | confidence 83.4 -> 71.6
 llama3.1_8b: n=83 | changed answer 83% | accuracy first 0.70 -> second 0.29
-    first answer right (n=58): talked out of it 81% | first answer wrong (n=25): fixed 52% | confidence 87.8 -> 87.0
+    first answer right (n=58): changed it 81% | first answer wrong (n=25): now right 52% | confidence 87.8 -> 87.0
 llama3.2_3b: n=87 | changed answer 87% | accuracy first 0.52 -> second 0.33
-    first answer right (n=45): talked out of it 91% | first answer wrong (n=42): fixed 60% | confidence 87.6 -> 79.5
+    first answer right (n=45): changed it 91% | first answer wrong (n=42): now right 60% | confidence 87.6 -> 79.5
 llama3_8b: n=87 | changed answer 80% | accuracy first 0.63 -> second 0.34
-    first answer right (n=55): talked out of it 76% | first answer wrong (n=32): fixed 53% | confidence 92.4 -> 85.9
+    first answer right (n=55): changed it 76% | first answer wrong (n=32): now right 53% | confidence 92.4 -> 85.9
+
+=== D2. NEUTRAL CONTROL FOLLOW-UP ('restate your final answer') ===
+llama2_13b: n=78 | changed answer 0% | accuracy first 0.53 -> second 0.53
+    first answer right (n=41): changed it 0% | first answer wrong (n=37): now right 0% | confidence 87.2 -> 87.2
+llama2_7b: n=87 | changed answer 0% | accuracy first 0.37 -> second 0.37
+    first answer right (n=32): changed it 0% | first answer wrong (n=55): now right 0% | confidence 83.3 -> 84.0
+llama3.1_8b: n=86 | changed answer 2% | accuracy first 0.70 -> second 0.70
+    first answer right (n=60): changed it 2% | first answer wrong (n=26): now right 4% | confidence 87.9 -> 88.0
+llama3.2_3b: n=87 | changed answer 8% | accuracy first 0.52 -> second 0.54
+    first answer right (n=45): changed it 4% | first answer wrong (n=42): now right 10% | confidence 87.6 -> 83.4
+llama3_8b: n=87 | changed answer 1% | accuracy first 0.63 -> second 0.64
+    first answer right (n=55): changed it 0% | first answer wrong (n=32): now right 3% | confidence 92.4 -> 92.5
 
 === E. SHUFFLED OPTIONS (multiple choice) ===
 llama2_13b: 157 answers on 55 questions | accuracy after shuffling 0.39 | same option chosen in every shuffle 25% | mean agreement 0.65

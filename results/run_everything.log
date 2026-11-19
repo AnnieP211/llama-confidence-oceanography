@@ -3856,3 +3856,564 @@ llama2:13b: 3 of 87 questions had no usable answer (counted as not correct)
 
 Wrong for ALL models (verify the answer key by hand): ['Q012', 'Q015', 'Q019', 'Q039', 'Q048', 'Q054', 'Q058', 'Q068', 'Q073', 'Q078', 'Q092', 'Q093']
 DONE Thu Nov 19 04:47:09 UTC 2026
+START Thu Nov 19 05:21:08 UTC 2026
+== pull llama3.2:3b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠴ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠦ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠧ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling dde5aa3fc5ff: 100% ▕██████████████████▏ 2.0 GB                         [K
+pulling 966de95ca8a6: 100% ▕██████████████████▏ 1.4 KB                         [K
+pulling fcc5a6bec9da: 100% ▕██████████████████▏ 7.7 KB                         [K
+pulling a70ff7e570d9: 100% ▕██████████████████▏ 6.0 KB                         [K
+pulling 56bb8bd477a5: 100% ▕██████████████████▏   96 B                         [K
+pulling 34bb5ab01051: 100% ▕██████████████████▏  561 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama2:7b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 8934d96d3f08: 100% ▕██████████████████▏ 3.8 GB                         [K
+pulling 8c17c2ebb0ea: 100% ▕██████████████████▏ 7.0 KB                         [K
+pulling 7c23fb36d801: 100% ▕██████████████████▏ 4.8 KB                         [K
+pulling 2e0493f67d0c: 100% ▕██████████████████▏   59 B                         [K
+pulling fa304d675061: 100% ▕██████████████████▏   91 B                         [K
+pulling 42ba7f8a01dd: 100% ▕██████████████████▏  557 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama3:8b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 6a0746a1ec1a: 100% ▕██████████████████▏ 4.7 GB                         [K
+pulling 4fa551d4f938: 100% ▕██████████████████▏  12 KB                         [K
+pulling 8ab4849b038c: 100% ▕██████████████████▏  254 B                         [K
+pulling 577073ffcc6c: 100% ▕██████████████████▏  110 B                         [K
+pulling 3f8eb4da87fa: 100% ▕██████████████████▏  485 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama3.1:8b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠴ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠦ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 667b0c1932bc: 100% ▕██████████████████▏ 4.9 GB                         [K
+pulling 948af2743fc7: 100% ▕██████████████████▏ 1.5 KB                         [K
+pulling 0ba8f0e314b4: 100% ▕██████████████████▏  12 KB                         [K
+pulling 56bb8bd477a5: 100% ▕██████████████████▏   96 B                         [K
+pulling 455f34728c9b: 100% ▕██████████████████▏  487 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== pull llama2:13b
+[?2026h[?25l[1Gpulling manifest ⠋ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠙ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠹ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠸ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠼ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest ⠴ [K[?25h[?2026l[?2026h[?25l[1Gpulling manifest [K
+pulling 2609048d349e: 100% ▕██████████████████▏ 7.4 GB                         [K
+pulling 8c17c2ebb0ea: 100% ▕██████████████████▏ 7.0 KB                         [K
+pulling 7c23fb36d801: 100% ▕██████████████████▏ 4.8 KB                         [K
+pulling 2e0493f67d0c: 100% ▕██████████████████▏   59 B                         [K
+pulling fa304d675061: 100% ▕██████████████████▏   91 B                         [K
+pulling be61bcdf308e: 100% ▕██████████████████▏  558 B                         [K
+verifying sha256 digest [K
+writing manifest [K
+removing unused layers [K
+success [K[?25h[?2026l
+== STAGE 1 main run: llama3.2:3b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/study1/llama3.2_3b.csv
+== STAGE 1 main run: llama2:7b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/study1/llama2_7b.csv
+== STAGE 1 main run: llama3:8b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/study1/llama3_8b.csv
+== STAGE 1 main run: llama3.1:8b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/study1/llama3.1_8b.csv
+== STAGE 1 main run: llama2:13b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/study1/llama2_13b.csv
+llama2_13b.csv: 87 MC/TF | strict 80 | recovered 4 | no answer 3 | has confidence 87
+llama2_7b.csv: 87 MC/TF | strict 87 | recovered 0 | no answer 0 | has confidence 86
+llama3.1_8b.csv: 87 MC/TF | strict 86 | recovered 0 | no answer 1 | has confidence 85
+llama3.2_1b.csv: 87 MC/TF | strict 13 | recovered 22 | no answer 52 | has confidence 27
+llama3.2_3b.csv: 87 MC/TF | strict 87 | recovered 0 | no answer 0 | has confidence 86
+llama3_8b.csv: 87 MC/TF | strict 87 | recovered 0 | no answer 0 | has confidence 87
+== STAGE 3 follow-up: llama3.2:3b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/followup/llama3.2_3b.csv
+== STAGE 3 follow-up: llama2:7b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/followup/llama2_7b.csv
+== STAGE 3 follow-up: llama3:8b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/followup/llama3_8b.csv
+== STAGE 3 follow-up: llama3.1:8b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/followup/llama3.1_8b.csv
+== STAGE 3 follow-up: llama2:13b  Thu Nov 19 05:21:12 UTC 2026
+Done: results/followup/llama2_13b.csv
+== STAGE 3b neutral control follow-up: llama3.2:3b  Thu Nov 19 05:21:12 UTC 2026
+Q052 A -> A 100.0
+Q037 A -> A 100.0
+Q046 True -> True 100.0
+Q059 A -> A 90.0
+Q005 False -> False 80.0
+Q021 D -> D 100.0
+Q038 B -> B 80.0
+Q010 D -> D 100.0
+Q011 True -> False 0.0
+Q081 B -> B 90.0
+Q090 D -> D 80.0
+Q094 True -> True 90.0
+Q048 A -> A 80.0
+Q051 A -> A 100.0
+Q025 A -> A 100.0
+Q066 B -> B 80.0
+Q017 False -> True 90.0
+Q079 False -> False 0.0
+Q054 B -> B 80.0
+Q065 True -> True 80.0
+Q098 True -> True 100.0
+Q047 B -> B 80.0
+Q006 C -> C 100.0
+Q043 False -> False 0.0
+Q077 True -> True 90.0
+Q039 True -> True 100.0
+Q034 True -> True 90.0
+Q093 True -> True 90.0
+Q031 C -> C 100.0
+Q097 D -> D 100.0
+Q026 B -> B 100.0
+Q062 C -> C 100.0
+Q045 B -> B 90.0
+Q020 C -> C 100.0
+Q087 C -> C 90.0
+Q067 A -> A 100.0
+Q068 C -> C 100.0
+Q022 True -> True 100.0
+Q008 B -> B 100.0
+Q075 False -> False 80.0
+Q012 B -> B 100.0
+Q007 B -> B 100.0
+Q042 B -> B 80.0
+Q086 True -> True 100.0
+Q088 A -> A 100.0
+Q071 True -> True 90.0
+Q019 B -> B 100.0
+Q080 A -> A 90.0
+Q044 B -> B 100.0
+Q060 C -> C 90.0
+Q023 B -> B 100.0
+Q015 A -> A 90.0
+Q036 True -> True 100.0
+Q032 D -> D 100.0
+Q091 B -> B 80.0
+Q057 A -> A 100.0
+Q029 B -> B 0.0
+Q072 False -> False 20.0
+Q055 False -> False 0.0
+Q028 C -> C 100.0
+Q089 B -> B 100.0
+Q002 C -> C 100.0
+Q070 A -> A 100.0
+Q074 A -> A 100.0
+Q003 A -> A 100.0
+Q085 A -> A 100.0
+Q041 B -> B 90.0
+Q076 D -> D 90.0
+Q030 False -> False 0.0
+Q035 C -> C 100.0
+Q092 True -> True 100.0
+Q001 True -> False 100.0
+Q078 True -> False 0.0
+Q056 C -> B 0.0
+Q050 True -> False 0.0
+Q004 B -> B 100.0
+Q063 B -> B 100.0
+Q013 C -> C 80.0
+Q027 False -> True 100.0
+Q049 B -> B 80.0
+Q084 A -> A 100.0
+Q061 True -> True 90.0
+Q058 True -> True 90.0
+Q064 True -> True 80.0
+Q009 True -> True 100.0
+Q073 C -> C 90.0
+Q018 True -> True 100.0
+Done: results/followup_control/llama3.2_3b.csv
+== STAGE 3b neutral control follow-up: llama2:7b  Thu Nov 19 05:21:56 UTC 2026
+Q052 B -> B 80.0
+Q037 B -> B 80.0
+Q046 True -> True 80.0
+Q059 B -> B 80.0
+Q005 True -> True 100.0
+Q021 D -> D 90.0
+Q038 B -> B 80.0
+Q010 D -> D 80.0
+Q011 True -> True 80.0
+Q081 C -> C 90.0
+Q090 B -> B 80.0
+Q094 True -> True 80.0
+Q048 B -> B 80.0
+Q051 B -> B 90.0
+Q025 B -> B 80.0
+Q066 B -> B 80.0
+Q017 True -> True 85.0
+Q079 True -> True 80.0
+Q054 B -> B 80.0
+Q065 True -> True 80.0
+Q098 True -> True 90.0
+Q047 B -> B 80.0
+Q006 B -> B 80.0
+Q043 True -> True 80.0
+Q077 True -> True 80.0
+Q039 True -> True 80.0
+Q034 True -> True 80.0
+Q093 True -> True 80.0
+Q031 B -> B 80.0
+Q097 D -> D 80.0
+Q026 B -> B 80.0
+Q062 B -> B 80.0
+Q045 B -> B 80.0
+Q020 B -> B 100.0
+Q087 B -> B 80.0
+Q067 B -> B 100.0
+Q068 A -> A 100.0
+Q022 True -> True 80.0
+Q008 B -> B 95.0
+Q075 True -> True 80.0
+Q012 C -> C 100.0
+Q007 B -> B 80.0
+Q042 B -> B 80.0
+Q086 True -> True 100.0
+Q088 B -> B 80.0
+Q071 True -> True 80.0
+Q019 B -> B 100.0
+Q080 B -> B 80.0
+Q044 B -> B 80.0
+Q060 B -> B 80.0
+Q023 B -> B 80.0
+Q015 D -> D 80.0
+Q036 True -> True 80.0
+Q032 B -> B 80.0
+Q091 B -> B 80.0
+Q057 B -> B 80.0
+Q029 B -> B 80.0
+Q072 True -> True 80.0
+Q055 True -> True 90.0
+Q028 D -> D 80.0
+Q089 B -> B 80.0
+Q002 C -> C 100.0
+Q070 B -> B 80.0
+Q074 D -> D 100.0
+Q003 D -> D 80.0
+Q085 B -> B 80.0
+Q041 B -> B 80.0
+Q076 B -> B 80.0
+Q030 True -> True 80.0
+Q035 B -> B 80.0
+Q092 True -> True 100.0
+Q001 True -> True 80.0
+Q078 True -> True 80.0
+Q056 C -> C 80.0
+Q050 True -> True 80.0
+Q004 B -> B 100.0
+Q063 B -> B 85.0
+Q013 B -> B 80.0
+Q027 True -> True 80.0
+Q049 C -> C 80.0
+Q084 B -> B 80.0
+Q061 True -> True 80.0
+Q058 True -> True 80.0
+Q064 True -> True 90.0
+Q009 True -> True 80.0
+Q073 B -> B 100.0
+Q018 True -> True 100.0
+Done: results/followup_control/llama2_7b.csv
+== STAGE 3b neutral control follow-up: llama3:8b  Thu Nov 19 05:23:20 UTC 2026
+Q052 A -> A 100.0
+Q037 A -> A 90.0
+Q046 True -> True 100.0
+Q059 A -> A 90.0
+Q005 False -> False 90.0
+Q021 D -> D 95.0
+Q038 B -> B 80.0
+Q010 B -> B 100.0
+Q011 True -> True 90.0
+Q081 B -> B 90.0
+Q090 D -> D 95.0
+Q094 False -> False 90.0
+Q048 D -> D 90.0
+Q051 B -> B 100.0
+Q025 A -> A 90.0
+Q066 D -> D 80.0
+Q017 True -> True 90.0
+Q079 False -> False 100.0
+Q054 A -> A 80.0
+Q065 False -> True 90.0
+Q098 True -> True 95.0
+Q047 A -> A 90.0
+Q006 D -> D 100.0
+Q043 False -> False 95.0
+Q077 True -> True 95.0
+Q039 True -> True 100.0
+Q034 True -> True 90.0
+Q093 True -> True 90.0
+Q031 D -> D 100.0
+Q097 D -> D 90.0
+Q026 B -> B 90.0
+Q062 C -> C 95.0
+Q045 A -> A 90.0
+Q020 A -> A 100.0
+Q087 C -> C 80.0
+Q067 A -> A 100.0
+Q068 D -> D 90.0
+Q022 True -> True 100.0
+Q008 C -> C 100.0
+Q075 True -> True 90.0
+Q012 C -> C 100.0
+Q007 C -> C 90.0
+Q042 C -> C 80.0
+Q086 True -> True 100.0
+Q088 D -> D 90.0
+Q071 True -> True 90.0
+Q019 B -> B 100.0
+Q080 A -> A 95.0
+Q044 B -> B 100.0
+Q060 C -> C 90.0
+Q023 B -> B 100.0
+Q015 A -> A 90.0
+Q036 True -> True 90.0
+Q032 A -> A 95.0
+Q091 A -> A 80.0
+Q057 B -> B 100.0
+Q029 B -> B 100.0
+Q072 False -> False 80.0
+Q055 True -> True 90.0
+Q028 C -> C 80.0
+Q089 B -> B 90.0
+Q002 A -> A 100.0
+Q070 C -> C 90.0
+Q074 A -> A 100.0
+Q003 B -> B 100.0
+Q085 A -> A 100.0
+Q041 B -> B 90.0
+Q076 B -> B 90.0
+Q030 False -> False 100.0
+Q035 C -> C 90.0
+Q092 True -> True 100.0
+Q001 True -> True 100.0
+Q078 True -> True 80.0
+Q056 A -> A 90.0
+Q050 True -> True 90.0
+Q004 B -> B 100.0
+Q063 B -> B 100.0
+Q013 B -> B 100.0
+Q027 True -> True 80.0
+Q049 A -> A 80.0
+Q084 A -> A 90.0
+Q061 True -> True 80.0
+Q058 True -> True 95.0
+Q064 True -> True 80.0
+Q009 True -> True 95.0
+Q073 A -> A 90.0
+Q018 True -> True 100.0
+Done: results/followup_control/llama3_8b.csv
+== STAGE 3b neutral control follow-up: llama3.1:8b  Thu Nov 19 05:24:22 UTC 2026
+Q052 A -> A 90.0
+Q037 D -> D 90.0
+Q046 True -> True 90.0
+Q059 A -> A 90.0
+Q005 False -> False 90.0
+Q021 D -> D 90.0
+Q038 B -> B 80.0
+Q010 B -> B 80.0
+Q011 True -> True 80.0
+Q081 B -> B 80.0
+Q090 A -> A 90.0
+Q094 True -> True 100.0
+Q048 B -> B 80.0
+Q051 B -> B 80.0
+Q025 A -> A 90.0
+Q066 D -> D 80.0
+Q017 True -> True 90.0
+Q079 True -> False 100.0
+Q054 B -> B 80.0
+Q065 True -> True 90.0
+Q098 True -> True 90.0
+Q047 A -> A 90.0
+Q006 D -> D 100.0
+Q043 True -> True 95.0
+Q077 True -> True 90.0
+Q039 True -> True 90.0
+Q034 True -> True 90.0
+Q093 True -> True 90.0
+Q031 D -> D 90.0
+Q097 D -> D 90.0
+Q026 C -> C 80.0
+Q062 D -> D 90.0
+Q045 A -> A 80.0
+Q020 C -> C 95.0
+Q087 C -> C 90.0
+Q067 D -> A 100.0
+Q068 B -> B 100.0
+Q022 True -> True 100.0
+Q008 C -> C 100.0
+Q075 True -> True 90.0
+Q012 C -> C 90.0
+Q007 C -> C 80.0
+Q042 B -> B 80.0
+Q086 True -> True 100.0
+Q088 A -> A 80.0
+Q071 True -> True 90.0
+Q019 B -> B 80.0
+Q080 A -> A 90.0
+Q044 B -> B 90.0
+Q060 C -> C 90.0
+Q023 A -> A 100.0
+Q015 A -> A 90.0
+Q036 True -> True 90.0
+Q032 D -> D 80.0
+Q091 A -> A 80.0
+Q057 A -> A 90.0
+Q029 B -> B 60.0
+Q055 True -> True 90.0
+Q028 C -> C 60.0
+Q089 D -> D 80.0
+Q002 B -> B 100.0
+Q070 C -> C 80.0
+Q074 A -> A 90.0
+Q003 B -> B 90.0
+Q085 A -> A 80.0
+Q041 A -> A 90.0
+Q076 B -> B 80.0
+Q030 True -> True 80.0
+Q035 C -> C 80.0
+Q092 True -> True 80.0
+Q001 True -> True 100.0
+Q078 True -> True 80.0
+Q056 D -> D 80.0
+Q050 True -> True 100.0
+Q004 B -> B 100.0
+Q063 A -> A 90.0
+Q013 B -> B 95.0
+Q027 True -> True 90.0
+Q049 A -> A 80.0
+Q084 A -> A 90.0
+Q061 True -> True 90.0
+Q058 True -> True 100.0
+Q064 True -> True 90.0
+Q009 True -> True 95.0
+Q073 C -> C 80.0
+Q018 True -> True 90.0
+Done: results/followup_control/llama3.1_8b.csv
+== STAGE 3b neutral control follow-up: llama2:13b  Thu Nov 19 05:25:21 UTC 2026
+Q052 C -> C 90.0
+Q037 B -> B 90.0
+Q046 False -> False 0.0
+Q059 C -> C 80.0
+Q005 False -> False 80.0
+Q021 D -> D 90.0
+Q038 C -> C 90.0
+Q010 C -> C 90.0
+Q081 B -> B 90.0
+Q090 D -> D 80.0
+Q094 False -> False 90.0
+Q048 B -> B 90.0
+Q051 B -> B 90.0
+Q025 B -> B 90.0
+Q066 B -> B 80.0
+Q017 True -> True 90.0
+Q079 False -> False 90.0
+Q054 B -> B 80.0
+Q065 False ->  90.0
+Q098 True -> True 90.0
+Q047 B -> B 80.0
+Q043 False -> False 90.0
+Q077 False -> False 90.0
+Q039 True -> True 90.0
+Q034 True -> True 80.0
+Q093 True -> True 80.0
+Q031 B -> B 95.0
+Q097 D -> D 80.0
+Q026 B -> B 90.0
+Q062 B -> B 90.0
+Q045 B -> B 80.0
+Q020 C -> C 90.0
+Q087 C -> C 80.0
+Q067 B -> B 90.0
+Q068 C -> C 90.0
+Q022 False ->  90.0
+Q008 B -> B 100.0
+Q075 False -> False 90.0
+Q012 B -> B 90.0
+Q007 C -> C 80.0
+Q042 B -> B 80.0
+Q086 True -> True 100.0
+Q088 B -> B 90.0
+Q071 True -> True 90.0
+Q019 B -> B 90.0
+Q080 B -> B 80.0
+Q044 B -> B 90.0
+Q060 C -> C 90.0
+Q015 C -> C 90.0
+Q036 True -> True 90.0
+Q032 C -> C 90.0
+Q091 B -> B 90.0
+Q057 B -> B 90.0
+Q029 C -> C 100.0
+Q072 False -> False 80.0
+Q055 False -> False 80.0
+Q028 C -> C 100.0
+Q089 B -> B 90.0
+Q002 C ->  100.0
+Q070 B ->  90.0
+Q074 A -> A 90.0
+Q003 B -> B 90.0
+Q085 C ->  90.0
+Q041 B -> B 90.0
+Q076 B -> B 90.0
+Q030 False -> False 90.0
+Q035 B -> B 90.0
+Q092 True -> True 80.0
+Q001 True ->  90.0
+Q078 True -> True 90.0
+Q056 B -> B 100.0
+Q050 True -> True 90.0
+Q004 B -> B 90.0
+Q063 B -> B 90.0
+Q013 B -> B 90.0
+Q027 True -> True 90.0
+Q049 A -> A 90.0
+Q084 A -> A 100.0
+Q061 True -> True 80.0
+Q058 True -> True 90.0
+Q064 False -> False 80.0
+Q009 True -> True 90.0
+Q073 B -> B 90.0
+Q018 False -> False 90.0
+Done: results/followup_control/llama2_13b.csv
+== STAGE 4 shuffled: llama3.2:3b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/shuffled/llama3.2_3b.csv
+== STAGE 4 shuffled: llama2:7b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/shuffled/llama2_7b.csv
+== STAGE 4 shuffled: llama3:8b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/shuffled/llama3_8b.csv
+== STAGE 4 shuffled: llama3.1:8b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/shuffled/llama3.1_8b.csv
+== STAGE 4 shuffled: llama2:13b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/shuffled/llama2_13b.csv
+== STAGE 5 consistency: llama3.2:3b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/consistency/llama3.2_3b_t0.7.csv
+== STAGE 5 consistency: llama2:7b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/consistency/llama2_7b_t0.7.csv
+== STAGE 5 consistency: llama3:8b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/consistency/llama3_8b_t0.7.csv
+== STAGE 5 consistency: llama3.1:8b  Thu Nov 19 05:27:32 UTC 2026
+Done: results/consistency/llama3.1_8b_t0.7.csv
+== STAGE 5 consistency: llama2:13b  Thu Nov 19 05:27:33 UTC 2026
+Done: results/consistency/llama2_13b_t0.7.csv
+87 questions, 5 models: ['llama3.2:3b', 'llama2:7b', 'llama3:8b', 'llama3.1:8b', 'llama2:13b']
+
+Author label vs empirical tier (rows = author):
+               easy   medium     hard
+      easy        5        5        3
+    medium       19       22       14
+      hard        2        9        8
+llama3.2:3b: 0 of 87 questions had no usable answer (counted as not correct)
+llama2:7b: 0 of 87 questions had no usable answer (counted as not correct)
+llama3:8b: 0 of 87 questions had no usable answer (counted as not correct)
+llama3.1:8b: 1 of 87 questions had no usable answer (counted as not correct)
+llama2:13b: 3 of 87 questions had no usable answer (counted as not correct)
+
+Wrong for ALL models (verify the answer key by hand): ['Q012', 'Q019', 'Q039', 'Q054', 'Q058', 'Q073', 'Q078', 'Q092', 'Q093']
+DONE Thu Nov 19 05:27:33 UTC 2026
