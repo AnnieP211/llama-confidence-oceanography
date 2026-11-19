@@ -1,0 +1,6 @@
+# Models in the final Study 1 data collection (1B excluded: it did not follow the answer format).
+llama3.2:3b
+llama3.1:8b
+llama2:13b
+llama2:7b
+llama3:8b
